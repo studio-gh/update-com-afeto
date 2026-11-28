@@ -1,40 +1,51 @@
 {
-  "edition_date": "2026-11-27",
+  "edition_date": "2026-11-28",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-11-21",
-  "window_end": "2026-11-27",
+  "window_start": "2026-11-22",
+  "window_end": "2026-11-28",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Criatividade",
-      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
       "title": "Campanhas",
-      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Branding",
       "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://fastcompanybrasil.com/impacto/black-friday-quando-as-marcas-escolhem-nao-vender/",
+  "lead_url": "https://fastcompanybrasil.com/creators-tech/publicidade-digital-economia-da-atencao-ia/",
   "stories": [
     {
-      "title": "Black Friday: quando as marcas escolhem não vender | Fast Company Brasil",
-      "original_title": "Black Friday: quando as marcas escolhem não vender | Fast Company Brasil",
-      "summary": "Em vez de descontos, empresas apostam em consertos, trocas de produtos e campanhas ambientais para questionar o consumo desenfreado.",
+      "title": "Como a publicidade digital destruiu a economia da atenção",
+      "original_title": "Como a publicidade digital destruiu a economia da atenção",
+      "summary": "Como a publicidade digital prejudicou a economia da atenção e por que a IA pode agravar o problema ou ajudar a resolvê-lo.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "Fast Company Brasil",
-      "published_date": "2026-11-27",
-      "url": "https://fastcompanybrasil.com/impacto/black-friday-quando-as-marcas-escolhem-nao-vender/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/consumismo-sem-compras.jpg"
+      "published_date": "2026-11-28",
+      "url": "https://fastcompanybrasil.com/creators-tech/publicidade-digital-economia-da-atencao-ia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/economia-atencao-publicidade-digital-inteligencia-artificial-kv.jpg"
+    },
+    {
+      "title": "Como um e-mail \"frio\" levou ao filme \"Tudo pode ser visto\" | Fast Company Brasil",
+      "original_title": "Como um e-mail \"frio\" levou ao filme \"Tudo pode ser visto\" | Fast Company Brasil",
+      "summary": "A parceria entre dois cineastas começou com uma mensagem despretensiosa e mostra o potencial de conexões profissionais inesperadas.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-11-28",
+      "url": "https://fastcompanybrasil.com/creators-tech/como-um-e-mail-frio-levou-ao-filme-tudo-pode-ser-visto/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/cinema_tudo-pode-ser-visto.jpg"
     },
     {
       "title": "No Natal da Piracanjuba, menino autista pede ao Papai Noel um abraço para a mãe",
@@ -57,17 +68,6 @@
       "published_date": "2026-11-27",
       "url": "https://www.b9.com.br/ford-gt41-le-mans-zack-snyder-matt-damon-go-like-hell/",
       "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/ford-lemans.jpg"
-    },
-    {
-      "title": "Porque o PL dos Mercados Digitais importa para anunciantes | Fast Company Brasil",
-      "original_title": "Porque o PL dos Mercados Digitais importa para anunciantes | Fast Company Brasil",
-      "summary": "Quem depende economicamente de uma plataforma não deve ser obrigado a confiar apenas nos números que ela mesma produz.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-11-27",
-      "url": "https://fastcompanybrasil.com/tech/porque-o-pl-dos-mercados-digitais-importa-para-empreendedores-e-anunciantes/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/internet_legislacao_Mercados-Digitais.jpg"
     },
     {
       "title": "Holiday Gift Guide 2026: Kids + Pets - COOL HUNTING®",
@@ -103,37 +103,37 @@
       "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-31.jpg"
     },
     {
-      "title": "Na era dos vídeos curtos, uma marca ainda consegue falar com todo mundo?",
-      "original_title": "Na era dos vídeos curtos, uma marca ainda consegue falar com todo mundo?",
-      "summary": "A matéria aborda “Na era dos vídeos curtos, uma marca ainda consegue falar com todo mundo?”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "title": "PETA mostra animais solitários no Natal",
+      "original_title": "PETA mostra animais solitários no Natal",
+      "summary": "Filme \"Lonely This Christmas\", da Small Family Business, troca o choque por emoção e mostra animais separados de suas famílias na época das festas.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-11-26",
+      "url": "https://updateordie.com/2026/11/26/peta-mostra-animais-solitarios-no-natal/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-32.jpg"
+    },
+    {
+      "title": "Branding e planejamento estratégico em 2027",
+      "original_title": "Branding e planejamento estratégico em 2027",
+      "summary": "Branding e planejamento estratégico precisam dividir prioridades e orçamento. Veja como traduzir metas de negócio em desafios de marca no plano de 2027.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
       "category": "Branding",
-      "source": "Update or Die!",
+      "source": "Ana Couto",
       "published_date": "2026-11-25",
-      "url": "https://updateordie.com/2026/11/25/na-era-dos-videos-curtos-uma-marca-ainda-consegue-falar-com-todo-mundo/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/featured-megafone-cyan-1200x675-1.jpg"
+      "url": "https://anacouto.com.br/artigos/2026/11/25/marca-e-negocio-alinhar-planejamento-estrategico-2027/",
+      "image_url": "https://anacouto.com.br/wp-content/uploads/2026/11/cropped-artigo-ac-1.png"
     },
     {
-      "title": "GMD quer levar Luísa Sonza ao mundo dos games",
-      "original_title": "GMD quer levar Luísa Sonza ao mundo dos games",
-      "summary": "Agência terá a missão de desenvolver projetos envolvendo a imagem da cantora Luísa Sonza no ambiente dos eSports",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Meio & Mensagem",
+      "title": "IA no planejamento estratégico de 2027",
+      "original_title": "IA no planejamento estratégico de 2027",
+      "summary": "Como tratar a IA no planejamento estratégico: onde ela muda o negócio, como apoia o próprio plano e como priorizar iniciativas e recursos para 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Ana Couto",
       "published_date": "2026-11-25",
-      "url": "https://www.meioemensagem.com.br/comunicacao/gmd-quer-levar-luisa-sonza-ao-mundo-dos-games",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/luisa-souza-cred-reproducao.jpg"
-    },
-    {
-      "title": "Governo do Brasil lança jingle da Copa do Mundo feminina",
-      "original_title": "Governo do Brasil lança jingle da Copa do Mundo feminina",
-      "summary": "Com vídeo criado pela Fields, música tema terá mistura de funk e piseiro",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-11-25",
-      "url": "https://www.meioemensagem.com.br/comunicacao/copa-mais-brasileira-do-mundo-conheca-o-jingle-do-mundial",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/marca-brasil-para-copa-cred-reproducao-x-2-1280x852-1.jpg"
+      "url": "https://anacouto.com.br/artigos/2026/11/25/ia-no-planejamento-estrategico-2027/",
+      "image_url": "https://anacouto.com.br/wp-content/uploads/2026/11/cropped-artigo-ac-3.png"
     }
   ]
 }

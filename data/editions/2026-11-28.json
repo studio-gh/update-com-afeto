@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-11-28",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-11-22",
+  "window_end": "2026-11-28",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://fastcompanybrasil.com/creators-tech/publicidade-digital-economia-da-atencao-ia/",
+  "stories": [
+    {
+      "title": "Como a publicidade digital destruiu a economia da atenção",
+      "original_title": "Como a publicidade digital destruiu a economia da atenção",
+      "summary": "Como a publicidade digital prejudicou a economia da atenção e por que a IA pode agravar o problema ou ajudar a resolvê-lo.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-11-28",
+      "url": "https://fastcompanybrasil.com/creators-tech/publicidade-digital-economia-da-atencao-ia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/economia-atencao-publicidade-digital-inteligencia-artificial-kv.jpg"
+    },
+    {
+      "title": "Como um e-mail \"frio\" levou ao filme \"Tudo pode ser visto\" | Fast Company Brasil",
+      "original_title": "Como um e-mail \"frio\" levou ao filme \"Tudo pode ser visto\" | Fast Company Brasil",
+      "summary": "A parceria entre dois cineastas começou com uma mensagem despretensiosa e mostra o potencial de conexões profissionais inesperadas.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-11-28",
+      "url": "https://fastcompanybrasil.com/creators-tech/como-um-e-mail-frio-levou-ao-filme-tudo-pode-ser-visto/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/cinema_tudo-pode-ser-visto.jpg"
+    },
+    {
+      "title": "No Natal da Piracanjuba, menino autista pede ao Papai Noel um abraço para a mãe",
+      "original_title": "No Natal da Piracanjuba, menino autista pede ao Papai Noel um abraço para a mãe",
+      "summary": "\"O Presente\" acompanha os preparativos de fim de ano de uma família com um menino autista e continua o trabalho que a marca começou em abril nas embalagens",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "B9",
+      "published_date": "2026-11-27",
+      "url": "https://www.b9.com.br/piracanjuba-natal-2026-o-presente-autismo-almapbbdo/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/piracanjuba-natal.jpg"
+    },
+    {
+      "title": "Zack Snyder dirige e Matt Damon narra o filme da Ford para a volta a Le Mans",
+      "original_title": "Zack Snyder dirige e Matt Damon narra o filme da Ford para a volta a Le Mans",
+      "summary": "\"Go Like Hell\" apresenta o GT41, carro com que a Ford tenta sua primeira vitória geral nas 24 Horas desde 1969",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "B9",
+      "published_date": "2026-11-27",
+      "url": "https://www.b9.com.br/ford-gt41-le-mans-zack-snyder-matt-damon-go-like-hell/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/ford-lemans.jpg"
+    },
+    {
+      "title": "Holiday Gift Guide 2026: Kids + Pets - COOL HUNTING®",
+      "original_title": "Holiday Gift Guide 2026: Kids + Pets - COOL HUNTING®",
+      "summary": "We all know that finding that perfect present for a pet or little one can be tricky: there’s a lot to choose from, many products are poorly made and it’s just hard to know where to star…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-11-27",
+      "url": "https://coolhunting.com/design/holiday-gift-guide-2026-kids-pets/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/Googly-Eyes-Mini-Notebook-5.png"
+    },
+    {
+      "title": "Trackside Dining and Milanese Design at The Venetian - COOL HUNTING®",
+      "original_title": "Trackside Dining and Milanese Design at The Venetian - COOL HUNTING®",
+      "summary": "Formula 1 returned to the Las Vegas Strip for the 50-lap Grand Prix on Saturday, 21 November. The Venetian Resort Las Vegas sits at Turn 12, with views overlooking roughly a fifth of the circuit.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-11-27",
+      "url": "https://coolhunting.com/culture/trackside-dining-and-milanese-design-at-the-venetian/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/Velocity-Club-scaled.jpg"
+    },
+    {
+      "title": "Carrefour lança campanha de Natal pai e filha",
+      "original_title": "Carrefour lança campanha de Natal pai e filha",
+      "summary": "Criada pela Publicis Conseil, a ação aposta em clima de conto natalino, pratos típicos e suéteres de Natal para falar de generosidade e preços acessíveis nas festas.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-11-26",
+      "url": "https://updateordie.com/2026/11/26/carrefour-lanca-campanha-de-natal-pai-e-filha/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-31.jpg"
+    },
+    {
+      "title": "PETA mostra animais solitários no Natal",
+      "original_title": "PETA mostra animais solitários no Natal",
+      "summary": "Filme \"Lonely This Christmas\", da Small Family Business, troca o choque por emoção e mostra animais separados de suas famílias na época das festas.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-11-26",
+      "url": "https://updateordie.com/2026/11/26/peta-mostra-animais-solitarios-no-natal/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-32.jpg"
+    },
+    {
+      "title": "Branding e planejamento estratégico em 2027",
+      "original_title": "Branding e planejamento estratégico em 2027",
+      "summary": "Branding e planejamento estratégico precisam dividir prioridades e orçamento. Veja como traduzir metas de negócio em desafios de marca no plano de 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Ana Couto",
+      "published_date": "2026-11-25",
+      "url": "https://anacouto.com.br/artigos/2026/11/25/marca-e-negocio-alinhar-planejamento-estrategico-2027/",
+      "image_url": "https://anacouto.com.br/wp-content/uploads/2026/11/cropped-artigo-ac-1.png"
+    },
+    {
+      "title": "IA no planejamento estratégico de 2027",
+      "original_title": "IA no planejamento estratégico de 2027",
+      "summary": "Como tratar a IA no planejamento estratégico: onde ela muda o negócio, como apoia o próprio plano e como priorizar iniciativas e recursos para 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Ana Couto",
+      "published_date": "2026-11-25",
+      "url": "https://anacouto.com.br/artigos/2026/11/25/ia-no-planejamento-estrategico-2027/",
+      "image_url": "https://anacouto.com.br/wp-content/uploads/2026/11/cropped-artigo-ac-3.png"
+    }
+  ]
+}
