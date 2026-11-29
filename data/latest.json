@@ -1,51 +1,73 @@
 {
-  "edition_date": "2026-11-28",
+  "edition_date": "2026-11-29",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-11-22",
-  "window_end": "2026-11-28",
+  "window_start": "2026-11-23",
+  "window_end": "2026-11-29",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Campanhas",
-      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
       "title": "Branding",
-      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Criatividade",
-      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://fastcompanybrasil.com/creators-tech/publicidade-digital-economia-da-atencao-ia/",
+  "lead_url": "https://fastcompanybrasil.com/creators-tech/o-que-o-james-bond-tem-a-ensinar-a-marcas-e-longevidade/",
   "stories": [
     {
-      "title": "Como a publicidade digital destruiu a economia da atenção",
-      "original_title": "Como a publicidade digital destruiu a economia da atenção",
-      "summary": "Como a publicidade digital prejudicou a economia da atenção e por que a IA pode agravar o problema ou ajudar a resolvê-lo.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
+      "title": "Mudar de ambiente pode mudar quem você é | Fast Company Brasil",
+      "original_title": "Mudar de ambiente pode mudar quem você é | Fast Company Brasil",
+      "summary": "Estudos mostram como novas experiências culturais e profissionais influenciam a personalidade e reforçam características que já temos.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
       "source": "Fast Company Brasil",
-      "published_date": "2026-11-28",
-      "url": "https://fastcompanybrasil.com/creators-tech/publicidade-digital-economia-da-atencao-ia/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/economia-atencao-publicidade-digital-inteligencia-artificial-kv.jpg"
+      "published_date": "2026-11-29",
+      "url": "https://fastcompanybrasil.com/futuro-do-trabalho/mudar-de-ambiente-pode-mudar-quem-voce-e/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/personalidade_criatividade_duvida.jpg"
     },
     {
-      "title": "Como um e-mail \"frio\" levou ao filme \"Tudo pode ser visto\" | Fast Company Brasil",
-      "original_title": "Como um e-mail \"frio\" levou ao filme \"Tudo pode ser visto\" | Fast Company Brasil",
-      "summary": "A parceria entre dois cineastas começou com uma mensagem despretensiosa e mostra o potencial de conexões profissionais inesperadas.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
+      "title": "O que o James Bond tem a ensinar a marcas e longevidade? | Fast Company Brasil",
+      "original_title": "O que o James Bond tem a ensinar a marcas e longevidade? | Fast Company Brasil",
+      "summary": "A franquia atravessou gerações ao atualizar personagens, tecnologia e valores sem abrir mão dos elementos que definem sua identidade.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
       "source": "Fast Company Brasil",
-      "published_date": "2026-11-28",
-      "url": "https://fastcompanybrasil.com/creators-tech/como-um-e-mail-frio-levou-ao-filme-tudo-pode-ser-visto/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/cinema_tudo-pode-ser-visto.jpg"
+      "published_date": "2026-11-29",
+      "url": "https://fastcompanybrasil.com/creators-tech/o-que-o-james-bond-tem-a-ensinar-a-marcas-e-longevidade/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/James-Bond_007_branding.jpg"
+    },
+    {
+      "title": "Maxxing, mogging e humano: as palavras que definiram 2026",
+      "original_title": "Maxxing, mogging e humano: as palavras que definiram 2026",
+      "summary": "Da obsessão por desempenho ao medo do futuro, o que as escolhas dos dicionários revelam sobre o ano e as nossas bolhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "B9",
+      "published_date": "2026-11-29",
+      "url": "https://www.b9.com.br/braincast/maxxing-mogging-humano-palavras-2026/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/bcast_template-YT-1.png"
+    },
+    {
+      "title": "McCreath Canoe Collection Card - COOL HUNTING®",
+      "original_title": "McCreath Canoe Collection Card - COOL HUNTING®",
+      "summary": "A greeting card version of Canadian artist David Thauberger’s serene Summer Drift (2018), this card comes with a red envelope and compostable sleeve. Produced by Remai Modern in Saskatoon, it…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-11-29",
+      "url": "https://coolhunting.com/buy/mccreath-canoe-collection-card/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/Thauberger_Card_Oct2026.png"
     },
     {
       "title": "No Natal da Piracanjuba, menino autista pede ao Papai Noel um abraço para a mãe",
@@ -59,17 +81,6 @@
       "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/piracanjuba-natal.jpg"
     },
     {
-      "title": "Zack Snyder dirige e Matt Damon narra o filme da Ford para a volta a Le Mans",
-      "original_title": "Zack Snyder dirige e Matt Damon narra o filme da Ford para a volta a Le Mans",
-      "summary": "\"Go Like Hell\" apresenta o GT41, carro com que a Ford tenta sua primeira vitória geral nas 24 Horas desde 1969",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "B9",
-      "published_date": "2026-11-27",
-      "url": "https://www.b9.com.br/ford-gt41-le-mans-zack-snyder-matt-damon-go-like-hell/",
-      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/ford-lemans.jpg"
-    },
-    {
       "title": "Holiday Gift Guide 2026: Kids + Pets - COOL HUNTING®",
       "original_title": "Holiday Gift Guide 2026: Kids + Pets - COOL HUNTING®",
       "summary": "We all know that finding that perfect present for a pet or little one can be tricky: there’s a lot to choose from, many products are poorly made and it’s just hard to know where to star…",
@@ -79,17 +90,6 @@
       "published_date": "2026-11-27",
       "url": "https://coolhunting.com/design/holiday-gift-guide-2026-kids-pets/",
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/Googly-Eyes-Mini-Notebook-5.png"
-    },
-    {
-      "title": "Trackside Dining and Milanese Design at The Venetian - COOL HUNTING®",
-      "original_title": "Trackside Dining and Milanese Design at The Venetian - COOL HUNTING®",
-      "summary": "Formula 1 returned to the Las Vegas Strip for the 50-lap Grand Prix on Saturday, 21 November. The Venetian Resort Las Vegas sits at Turn 12, with views overlooking roughly a fifth of the circuit.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-11-27",
-      "url": "https://coolhunting.com/culture/trackside-dining-and-milanese-design-at-the-venetian/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/Velocity-Club-scaled.jpg"
     },
     {
       "title": "Carrefour lança campanha de Natal pai e filha",
