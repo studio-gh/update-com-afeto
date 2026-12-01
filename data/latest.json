@@ -1,15 +1,15 @@
 {
-  "edition_date": "2026-11-30",
+  "edition_date": "2026-12-01",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-11-24",
-  "window_end": "2026-11-30",
+  "window_start": "2026-11-25",
+  "window_end": "2026-12-01",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
       "title": "Campanhas",
-      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
@@ -18,13 +18,68 @@
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Experiência de marca",
-      "description": "1 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Cultura digital",
+      "description": "1 matéria(s) desta edição exploram cultura digital. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://www.meioemensagem.com.br/comunicacao/bauducco-leva-mariah-carey-a-campanha-de-natal-nos-eua",
+  "lead_url": "https://updateordie.com/2026/11/30/escala-assina-campanha-dos-90-anos-do-santos-dumont/",
   "stories": [
+    {
+      "title": "Google muda uma das maiores promessas de privacidade do Gmail | Fast Company Brasil",
+      "original_title": "Google muda uma das maiores promessas de privacidade do Gmail | Fast Company Brasil",
+      "summary": "Nova política permite usar dados de serviços conectados ao Gemini para personalizar publicidade pode comprometer a confiança dos usuários.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-01",
+      "url": "https://fastcompanybrasil.com/tech/google-muda-uma-das-maiores-promessas-de-privacidade-do-gmail/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/google_gmail_localizacao.jpg"
+    },
+    {
+      "title": "Slopaganda",
+      "original_title": "Slopaganda",
+      "summary": "Eleita a palavra do ano de 2026 pela Oxford, a expressão descreve a propaganda de baixa qualidade produzida por inteligência artificial generativa e amplamente disseminada na internet.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Update or Die!",
+      "published_date": "2026-12-01",
+      "url": "https://updateordie.com/2026/12/01/slopaganda/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/Definicao-de-Slopaganda.png"
+    },
+    {
+      "title": "Radar do Design: 225 especialidades para ampliar o olhar sobre a profissão | Fast Company Brasil",
+      "original_title": "Radar do Design: 225 especialidades para ampliar o olhar sobre a profissão | Fast Company Brasil",
+      "summary": "Do design gráfico ao desenvolvimento de sistemas complexos, plataforma propõe uma visão mais ampla sobre o papel do design no mercado.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-01",
+      "url": "https://fastcompanybrasil.com/design/radar-do-design-225-especialidades-para-ampliar-o-olhar-sobre-a-profissao/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/jovens_radar-do-design.jpg"
+    },
+    {
+      "title": "Hestra’s Gloves Reach Beyond Skiing - COOL HUNTING®",
+      "original_title": "Hestra’s Gloves Reach Beyond Skiing - COOL HUNTING®",
+      "summary": "In 1937 Martin Magnusson went skiing on a tiny backyard ski hill in rural Sweden called Isaberg Mountain. His hands froze in the rudimentary, ill-fitting work gloves he was wearing.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-01",
+      "url": "https://coolhunting.com/design/hestras-gloves-reach-beyond-skiing/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/glove_care_32950.webp"
+    },
+    {
+      "title": "Electronic Messages Umbrella - COOL HUNTING®",
+      "original_title": "Electronic Messages Umbrella - COOL HUNTING®",
+      "summary": "Inspired by Angelos Skourtis’ piece Electronic Messages (1999-2000), the “Electronic Messages” umbrella from Athens’ impressive ΕΜΣΤ Museum features the words “ESY ME …",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-01",
+      "url": "https://coolhunting.com/buy/electronic-messages-umbrella/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/e73c3e_6faf918640a2459ea0c0a337a900dca7mv2.png"
+    },
     {
       "title": "W+Black provoca mercado sobre representatividade racial",
       "original_title": "W+Black provoca mercado sobre representatividade racial",
@@ -37,37 +92,15 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/wblack-credreproducao-1280x852-1.jpg"
     },
     {
-      "title": "Smirnoff transforma ofertas “OFF” da Black Friday",
-      "original_title": "Smirnoff transforma ofertas “OFF” da Black Friday",
-      "summary": "Campanha da AlmapBBDO troca qualquer cupom com a palavra \"OFF\" por desconto em Smirnoff Vodka e Smirnoff Ice, em ação de um dia no Brasil.",
+      "title": "Escala assina campanha dos 90 anos do Santos Dumont",
+      "original_title": "Escala assina campanha dos 90 anos do Santos Dumont",
+      "summary": "Com o ator Nelson Freitas como porta-voz, o filme celebra a relação afetiva entre o terminal e a paisagem carioca, em veiculação até 16/12.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "Update or Die!",
       "published_date": "2026-11-30",
-      "url": "https://updateordie.com/2026/11/30/smirnoff-transforma-ofertas-off-da-black-friday/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-35.jpg"
-    },
-    {
-      "title": "Star Wars: Starfighter ganha segundo teaser com Ryan Gosling",
-      "original_title": "Star Wars: Starfighter ganha segundo teaser com Ryan Gosling",
-      "summary": "Ryan Gosling, Matt Smith e Mia Goth aparecem no novo teaser do próximo filme da Lucasfilm para os cinemas, com estreia marcada para 2027.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-11-30",
-      "url": "https://updateordie.com/2026/11/30/star-wars-starfighter-ganha-segundo-teaser-trailer/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/futuristic_male_character_scene.webp"
-    },
-    {
-      "title": "PlayStation Plus terá Tony Hawk, Dragon Ball e Amnesia em dezembro | Fast Company Brasil",
-      "original_title": "PlayStation Plus terá Tony Hawk, Dragon Ball e Amnesia em dezembro | Fast Company Brasil",
-      "summary": "Lista mensal do PlayStation Plus combina franquias conhecidas e experiências de ação, esporte e terror; confira na íntegra.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
-      "category": "Experiência de marca",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-11-30",
-      "url": "https://fastcompanybrasil.com/games/playstation-plus-tony-hawk-dragon-ball-amnesia-dezembro/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/jogos-ps-plus.jpg"
+      "url": "https://updateordie.com/2026/11/30/escala-assina-campanha-dos-90-anos-do-santos-dumont/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-36.jpg"
     },
     {
       "title": "Bauducco leva Mariah Carey à campanha de Natal nos EUA",
@@ -81,17 +114,6 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/MC_BAUDUCCO_STILL.jpg"
     },
     {
-      "title": "Netflix recebe novos filmes, séries e documentários em dezembro | Fast Company Brasil",
-      "original_title": "Netflix recebe novos filmes, séries e documentários em dezembro | Fast Company Brasil",
-      "summary": "Produções com Brad Pitt, Cameron Diaz e novas versões de histórias conhecidas estão entre os destaques do mês da Netflix.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-11-30",
-      "url": "https://fastcompanybrasil.com/tech/netflix-recebe-novos-filmes-series-documentarios-dezembro/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/Netflix-dezembrp.jpg"
-    },
-    {
       "title": "Boticário troca o conflito pela saudade no Natal de 2026",
       "original_title": "Boticário troca o conflito pela saudade no Natal de 2026",
       "summary": "Em \"Memórias\", criado pela AlmapBBDO, uma menina tenta reconstruir os Natais lotados da família que só conhece de ouvir falar",
@@ -101,28 +123,6 @@
       "published_date": "2026-11-30",
       "url": "https://www.b9.com.br/boticario-natal-2026-memorias-almapbbdo/",
       "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/BOTI_MEMORIAS_ONLINE_NACIONAL_16x9.00_01_13_16.Still023.jpg"
-    },
-    {
-      "title": "Anal Kisses Apron - COOL HUNTING®",
-      "original_title": "Anal Kisses Apron - COOL HUNTING®",
-      "summary": "Inspired by Belgian artist Wim Delvoye’s 1999 artwork Anal Kisses (hotel stationery “kissed” with lipstick not applied to a mouth), which was once exhibited at Hobart’s Mona, this…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-11-30",
-      "url": "https://coolhunting.com/buy/anal-kisses-apron/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/53381179793_239bf5dc07_o_1024x1024@2x.png"
-    },
-    {
-      "title": "SingleThread Adds a Second Inn and a Seasonal Cookbook - COOL HUNTING®",
-      "original_title": "SingleThread Adds a Second Inn and a Seasonal Cookbook - COOL HUNTING®",
-      "summary": "Ten years after opening SingleThread in Healdsburg, Chef Kyle and Katina Connaughton are expanding with a new property and looking back on the decade in a book. A cookbook organized by the seasons …",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-11-30",
-      "url": "https://coolhunting.com/food-drink/singlethread-adds-a-second-inn-and-a-seasonal-cookbook/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/SingleThread-Austin-©joshrubin-2-scaled.jpg"
     },
     {
       "title": "Por que nos coçamos?",
