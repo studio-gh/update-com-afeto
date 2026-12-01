@@ -8,33 +8,110 @@
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Criatividade",
-      "description": "5 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
       "title": "Campanhas",
-      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Comportamento",
-      "description": "1 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Criatividade",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Experiência de marca",
+      "description": "1 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://updateordie.com/2026/11/26/carrefour-lanca-campanha-de-natal-pai-e-filha/",
+  "lead_url": "https://www.meioemensagem.com.br/comunicacao/bauducco-leva-mariah-carey-a-campanha-de-natal-nos-eua",
   "stories": [
     {
-      "title": "IA já avalia até a simpatia de trabalhadores de fast-food | Fast Company Brasil",
-      "original_title": "IA já avalia até a simpatia de trabalhadores de fast-food | Fast Company Brasil",
-      "summary": "Sistemas de IA transformam o comportamento dos funcionários em pontuações e rankings, ampliando a vigilância no ambiente de trabalho.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
+      "title": "W+Black provoca mercado sobre representatividade racial",
+      "original_title": "W+Black provoca mercado sobre representatividade racial",
+      "summary": "Campanha “É Quente”, do W+Black, transforma a temperatura em metáfora para destacar a potência da criatividade negra em meio aos retrocessos da diversidade no mercado",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-11-30",
+      "url": "https://www.meioemensagem.com.br/comunicacao/wblack-provoca-mercado-sobre-representatividade-racial",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/wblack-credreproducao-1280x852-1.jpg"
+    },
+    {
+      "title": "Smirnoff transforma ofertas “OFF” da Black Friday",
+      "original_title": "Smirnoff transforma ofertas “OFF” da Black Friday",
+      "summary": "Campanha da AlmapBBDO troca qualquer cupom com a palavra \"OFF\" por desconto em Smirnoff Vodka e Smirnoff Ice, em ação de um dia no Brasil.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-11-30",
+      "url": "https://updateordie.com/2026/11/30/smirnoff-transforma-ofertas-off-da-black-friday/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-35.jpg"
+    },
+    {
+      "title": "Star Wars: Starfighter ganha segundo teaser com Ryan Gosling",
+      "original_title": "Star Wars: Starfighter ganha segundo teaser com Ryan Gosling",
+      "summary": "Ryan Gosling, Matt Smith e Mia Goth aparecem no novo teaser do próximo filme da Lucasfilm para os cinemas, com estreia marcada para 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-11-30",
+      "url": "https://updateordie.com/2026/11/30/star-wars-starfighter-ganha-segundo-teaser-trailer/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/futuristic_male_character_scene.webp"
+    },
+    {
+      "title": "PlayStation Plus terá Tony Hawk, Dragon Ball e Amnesia em dezembro | Fast Company Brasil",
+      "original_title": "PlayStation Plus terá Tony Hawk, Dragon Ball e Amnesia em dezembro | Fast Company Brasil",
+      "summary": "Lista mensal do PlayStation Plus combina franquias conhecidas e experiências de ação, esporte e terror; confira na íntegra.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
       "source": "Fast Company Brasil",
       "published_date": "2026-11-30",
-      "url": "https://fastcompanybrasil.com/ia/ia-ja-avalia-ate-a-simpatia-de-trabalhadores-de-fast-food/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/monitoramento-de-funcionarios-por-inteligencia-artificial.jpg"
+      "url": "https://fastcompanybrasil.com/games/playstation-plus-tony-hawk-dragon-ball-amnesia-dezembro/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/jogos-ps-plus.jpg"
+    },
+    {
+      "title": "Bauducco leva Mariah Carey à campanha de Natal nos EUA",
+      "original_title": "Bauducco leva Mariah Carey à campanha de Natal nos EUA",
+      "summary": "A Bauducco lançou nesta segunda-feira (30) uma campanha de Natal protagonizada por Mariah Carey para promover o Chocottone no mercado norte-americano. Sob",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-11-30",
+      "url": "https://www.meioemensagem.com.br/comunicacao/bauducco-leva-mariah-carey-a-campanha-de-natal-nos-eua",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/MC_BAUDUCCO_STILL.jpg"
+    },
+    {
+      "title": "Netflix recebe novos filmes, séries e documentários em dezembro | Fast Company Brasil",
+      "original_title": "Netflix recebe novos filmes, séries e documentários em dezembro | Fast Company Brasil",
+      "summary": "Produções com Brad Pitt, Cameron Diaz e novas versões de histórias conhecidas estão entre os destaques do mês da Netflix.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-11-30",
+      "url": "https://fastcompanybrasil.com/tech/netflix-recebe-novos-filmes-series-documentarios-dezembro/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/Netflix-dezembrp.jpg"
+    },
+    {
+      "title": "Boticário troca o conflito pela saudade no Natal de 2026",
+      "original_title": "Boticário troca o conflito pela saudade no Natal de 2026",
+      "summary": "Em \"Memórias\", criado pela AlmapBBDO, uma menina tenta reconstruir os Natais lotados da família que só conhece de ouvir falar",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "B9",
+      "published_date": "2026-11-30",
+      "url": "https://www.b9.com.br/boticario-natal-2026-memorias-almapbbdo/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/BOTI_MEMORIAS_ONLINE_NACIONAL_16x9.00_01_13_16.Still023.jpg"
+    },
+    {
+      "title": "Anal Kisses Apron - COOL HUNTING®",
+      "original_title": "Anal Kisses Apron - COOL HUNTING®",
+      "summary": "Inspired by Belgian artist Wim Delvoye’s 1999 artwork Anal Kisses (hotel stationery “kissed” with lipstick not applied to a mouth), which was once exhibited at Hobart’s Mona, this…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-11-30",
+      "url": "https://coolhunting.com/buy/anal-kisses-apron/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/53381179793_239bf5dc07_o_1024x1024@2x.png"
     },
     {
       "title": "SingleThread Adds a Second Inn and a Seasonal Cookbook - COOL HUNTING®",
@@ -48,28 +125,6 @@
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/SingleThread-Austin-©joshrubin-2-scaled.jpg"
     },
     {
-      "title": "EP/BC–1 Professional CD Player - COOL HUNTING®",
-      "original_title": "EP/BC–1 Professional CD Player - COOL HUNTING®",
-      "summary": "Teenage Engineering’s EP/BC–1 is their first CD player and the latest in its BC (Broadcast Series) lineup. The series aims to bring classic audio formats to a new generation, alongside the in…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-11-30",
-      "url": "https://coolhunting.com/buy/ep-bc-1-professional-cd-player/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/teenage-engineering-pa-systems-speakers-teenage-engineering-broadcast-series-bc-01-cd-player-teenage-engineering-broadcast-series-bc-01-cd-player-te036as030-1268519224.jpeg"
-    },
-    {
-      "title": "De vídeos virais às paradas: o poder do TikTok na música | Fast Company Brasil",
-      "original_title": "De vídeos virais às paradas: o poder do TikTok na música | Fast Company Brasil",
-      "summary": "Estudo do TikTok revela que músicas que viralizam na rede social ficam quatro vezes mais tempo nas paradas da Billboard.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
-      "category": "Cultura digital",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-11-30",
-      "url": "https://fastcompanybrasil.com/creators-tech/de-videos-virais-as-paradas-o-poder-do-tiktok-na-musica/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/musica_viral_TikTok.jpg"
-    },
-    {
       "title": "Por que nos coçamos?",
       "original_title": "Por que nos coçamos?",
       "summary": "A matéria aborda “Por que nos coçamos?”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
@@ -79,61 +134,6 @@
       "published_date": "2026-11-30",
       "url": "https://www.b9.com.br/naruhodo/por-que-nos-cocamos/",
       "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/naruhodo-capa-retangulo-480.png"
-    },
-    {
-      "title": "Maxxing, mogging e humano: as palavras que definiram 2026",
-      "original_title": "Maxxing, mogging e humano: as palavras que definiram 2026",
-      "summary": "Da obsessão por desempenho ao medo do futuro, o que as escolhas dos dicionários revelam sobre o ano e as nossas bolhas",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "B9",
-      "published_date": "2026-11-29",
-      "url": "https://www.b9.com.br/braincast/maxxing-mogging-humano-palavras-2026/",
-      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/bcast_template-YT-1.png"
-    },
-    {
-      "title": "ALERTA SPOILER!",
-      "original_title": "ALERTA SPOILER!",
-      "summary": "A matéria aborda “ALERTA SPOILER!”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Float Vibes",
-      "published_date": "2026-11-28",
-      "url": "https://floatvibes.substack.com/p/alerta-spoiler",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!f2S1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f843978-8271-4e51-a5e8-0e2c362285f2_1600x1068.webp"
-    },
-    {
-      "title": "Carrefour lança campanha de Natal pai e filha",
-      "original_title": "Carrefour lança campanha de Natal pai e filha",
-      "summary": "Criada pela Publicis Conseil, a ação aposta em clima de conto natalino, pratos típicos e suéteres de Natal para falar de generosidade e preços acessíveis nas festas.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-11-26",
-      "url": "https://updateordie.com/2026/11/26/carrefour-lanca-campanha-de-natal-pai-e-filha/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-31.jpg"
-    },
-    {
-      "title": "The Best Campaigns This Week #171",
-      "original_title": "The Best Campaigns This Week #171",
-      "summary": "Your weekly hit of inspo from the universe of creative brand marketing",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Famous Campaigns",
-      "published_date": "2026-11-26",
-      "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-171",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!k4fG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.562!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F218e1176-ae17-4e60-a0c3-308c0d4f4331_789x617.jpeg"
-    },
-    {
-      "title": "#311 | Guia de Presentes",
-      "original_title": "#311 | Guia de Presentes",
-      "summary": "A matéria aborda “#311 | Guia de Presentes”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Bits to Brands",
-      "published_date": "2026-11-26",
-      "url": "https://bitstobrands.substack.com/p/guia-de-presentes-2026",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!AE_X!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e8d63d-4c05-441e-9aff-2ec7b062ddd7_500x394.webp"
     }
   ]
 }
