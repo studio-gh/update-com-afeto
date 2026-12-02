@@ -8,13 +8,13 @@
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Campanhas",
-      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Criatividade",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Criatividade",
-      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Campanhas",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
@@ -25,6 +25,28 @@
   ],
   "lead_url": "https://updateordie.com/2026/11/30/escala-assina-campanha-dos-90-anos-do-santos-dumont/",
   "stories": [
+    {
+      "title": "Tom Friedman’s UFO, Peeing Fountain and Decades of Studio Detritus Across Two New York Spaces - COOL HUNTING®",
+      "original_title": "Tom Friedman’s UFO, Peeing Fountain and Decades of Studio Detritus Across Two New York Spaces - COOL HUNTING®",
+      "summary": "Tom Friedman has spent close to 40 years turning ordinary materials into work that rewards slow looking, from a piece of paper stared at for a cumulative 1,000 hours, now in the permanent collectio…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-02",
+      "url": "https://coolhunting.com/culture/tom-friedmans-ufo-peeing-fountain-and-decades-of-studio-detritus-across-two-new-york-spaces/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/T.F-Red-hook-41-scaled.jpg"
+    },
+    {
+      "title": "Neo Headphones - COOL HUNTING®",
+      "original_title": "Neo Headphones - COOL HUNTING®",
+      "summary": "Gone are the days of lugging both a travel speaker and headphones on a trip. TDM.’s new headphones, Neo, are a revolutionary design that combines the best of both worlds: wear them like a reg…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-02",
+      "url": "https://coolhunting.com/buy/neo-headphones/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/TDM.NEO-SS-SPK-0002_2dcd1fc4-e475-494e-b2c6-670dad0daf8e.webp"
+    },
     {
       "title": "Como é a preparação das agências para o Natal?",
       "original_title": "Como é a preparação das agências para o Natal?",
@@ -79,28 +101,6 @@
       "published_date": "2026-12-01",
       "url": "https://fastcompanybrasil.com/worklife/saude-qualidade-de-vida-pesam-decisao-permanecer-emprego/",
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/bem-estar-trabalho.jpg"
-    },
-    {
-      "title": "Mini Handmade Ceramics - COOL HUNTING®",
-      "original_title": "Mini Handmade Ceramics - COOL HUNTING®",
-      "summary": "Four icons of the Melbourne Museum (Phar Lap the racehorse, Horridus the Triceratops, Bong Su the elephant and the Snow Leopard) have been reimagined by artist Min Pin as mini ceramics, each indivi…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-01",
-      "url": "https://coolhunting.com/buy/mini-handmade-ceramics/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/417_MV268086_MinPinCeramics_Landscape_1_2048x2048.png"
-    },
-    {
-      "title": "Hestra’s Gloves Reach Beyond Skiing - COOL HUNTING®",
-      "original_title": "Hestra’s Gloves Reach Beyond Skiing - COOL HUNTING®",
-      "summary": "In 1937 Martin Magnusson went skiing on a tiny backyard ski hill in rural Sweden called Isaberg Mountain. His hands froze in the rudimentary, ill-fitting work gloves he was wearing.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-01",
-      "url": "https://coolhunting.com/design/hestras-gloves-reach-beyond-skiing/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/glove_care_32950.webp"
     },
     {
       "title": "Links do Ep. #392 - RESUMIDO",
