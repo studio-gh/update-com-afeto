@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-02",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-11-26",
+  "window_end": "2026-12-02",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Cultura digital",
+      "description": "1 matéria(s) desta edição exploram cultura digital. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://updateordie.com/2026/11/30/escala-assina-campanha-dos-90-anos-do-santos-dumont/",
+  "stories": [
+    {
+      "title": "Como é a preparação das agências para o Natal?",
+      "original_title": "Como é a preparação das agências para o Natal?",
+      "summary": "Em uma época com inúmeros estímulos e campanhas, marcas querem se destacar e conversar diretamente com os consumidores",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-01",
+      "url": "https://www.meioemensagem.com.br/comunicacao/como-e-a-preparacao-das-agencias-para-o-natal",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/natal-piracanjuba-cred-reproducao-2-1280x852-1.jpg"
+    },
+    {
+      "title": "Taís Araujo dá vida aos dilemas de presentear na Renner",
+      "original_title": "Taís Araujo dá vida aos dilemas de presentear na Renner",
+      "summary": "A Renner apresenta sua campanha de Natal de 2026, protagonizada por Taís Araujo, embaixadora da marca desde 2025. A comunicação combina emoção, humor e",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-01",
+      "url": "https://www.meioemensagem.com.br/comunicacao/tais-araujo-da-vida-aos-dilemas-de-presentear-na-renner",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/Campanha-de-Natal-Divulgacao-Renner-7-1.jpg"
+    },
+    {
+      "title": "Slopaganda",
+      "original_title": "Slopaganda",
+      "summary": "Eleita a palavra do ano de 2026 pela Oxford, a expressão descreve a propaganda de baixa qualidade produzida por inteligência artificial generativa e amplamente disseminada na internet.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Update or Die!",
+      "published_date": "2026-12-01",
+      "url": "https://updateordie.com/2026/12/01/slopaganda/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/Definicao-de-Slopaganda.png"
+    },
+    {
+      "title": "Prime Video recebe ficção científica de Spielberg e novos filmes em dezembro | Fast Company Brasil",
+      "original_title": "Prime Video recebe ficção científica de Spielberg e novos filmes em dezembro | Fast Company Brasil",
+      "summary": "Com ficção científica, histórias natalinas e suspense, programação da Prime Video reúne estreias para diferentes públicos.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-01",
+      "url": "https://fastcompanybrasil.com/tech/prime-video-ficcao-cientifica-spielberg-filmes-dezembro/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/prime-video.jpg"
+    },
+    {
+      "title": "Saúde e qualidade de vida pesam na decisão de permanecer em um emprego | Fast Company Brasil",
+      "original_title": "Saúde e qualidade de vida pesam na decisão de permanecer em um emprego | Fast Company Brasil",
+      "summary": "Brasil lidera ranking de países em que funcionários consideram o bem-estar um fator decisivo para permanecer na empresa.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-01",
+      "url": "https://fastcompanybrasil.com/worklife/saude-qualidade-de-vida-pesam-decisao-permanecer-emprego/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/bem-estar-trabalho.jpg"
+    },
+    {
+      "title": "Mini Handmade Ceramics - COOL HUNTING®",
+      "original_title": "Mini Handmade Ceramics - COOL HUNTING®",
+      "summary": "Four icons of the Melbourne Museum (Phar Lap the racehorse, Horridus the Triceratops, Bong Su the elephant and the Snow Leopard) have been reimagined by artist Min Pin as mini ceramics, each indivi…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-01",
+      "url": "https://coolhunting.com/buy/mini-handmade-ceramics/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/417_MV268086_MinPinCeramics_Landscape_1_2048x2048.png"
+    },
+    {
+      "title": "Hestra’s Gloves Reach Beyond Skiing - COOL HUNTING®",
+      "original_title": "Hestra’s Gloves Reach Beyond Skiing - COOL HUNTING®",
+      "summary": "In 1937 Martin Magnusson went skiing on a tiny backyard ski hill in rural Sweden called Isaberg Mountain. His hands froze in the rudimentary, ill-fitting work gloves he was wearing.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-01",
+      "url": "https://coolhunting.com/design/hestras-gloves-reach-beyond-skiing/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/11/glove_care_32950.webp"
+    },
+    {
+      "title": "Links do Ep. #392 - RESUMIDO",
+      "original_title": "Links do Ep. #392 - RESUMIDO",
+      "summary": "A matéria aborda “Links do Ep. #392 - RESUMIDO”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Resumido",
+      "published_date": "2026-12-01",
+      "url": "https://resumido.cc/2026/12/01/links-do-ep-392/",
+      "image_url": ""
+    },
+    {
+      "title": "Escala assina campanha dos 90 anos do Santos Dumont",
+      "original_title": "Escala assina campanha dos 90 anos do Santos Dumont",
+      "summary": "Com o ator Nelson Freitas como porta-voz, o filme celebra a relação afetiva entre o terminal e a paisagem carioca, em veiculação até 16/12.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-11-30",
+      "url": "https://updateordie.com/2026/11/30/escala-assina-campanha-dos-90-anos-do-santos-dumont/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/11/maxresdefault-36.jpg"
+    },
+    {
+      "title": "Boticário troca o conflito pela saudade no Natal de 2026",
+      "original_title": "Boticário troca o conflito pela saudade no Natal de 2026",
+      "summary": "Em \"Memórias\", criado pela AlmapBBDO, uma menina tenta reconstruir os Natais lotados da família que só conhece de ouvir falar",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "B9",
+      "published_date": "2026-11-30",
+      "url": "https://www.b9.com.br/boticario-natal-2026-memorias-almapbbdo/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/BOTI_MEMORIAS_ONLINE_NACIONAL_16x9.00_01_13_16.Still023.jpg"
+    }
+  ]
+}
