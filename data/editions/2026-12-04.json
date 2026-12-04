@@ -8,88 +8,88 @@
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
+      "title": "Campanhas",
+      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
       "title": "Criatividade",
       "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Campanhas",
-      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Comportamento",
-      "description": "2 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Experiência de marca",
+      "description": "1 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://www.meioemensagem.com.br/comunicacao/do-buzz-ao-case-como-e-o-processo-criativo-do-burger-king",
+  "lead_url": "https://updateordie.com/2026/12/04/caloi-resgata-carta-de-papai-noel-em-campanha/",
   "stories": [
     {
-      "title": "M3 Monochrom Camera - COOL HUNTING®",
-      "original_title": "M3 Monochrom Camera - COOL HUNTING®",
-      "summary": "The Leica M3 Monochrom camera features a 60 megapixel monochrome sensor and an APO-Summicron 43mm f/2 fixed-lens that answers every color question with a firm no. With the color filter array remove…",
+      "title": "Epic Games Store: 7 jogos gratuitos para conhecer e jogar | Fast Company Brasil",
+      "original_title": "Epic Games Store: 7 jogos gratuitos para conhecer e jogar | Fast Company Brasil",
+      "summary": "Plataforma reúne experiências de ação, estratégia, exploração e sobrevivência para quem busca novos jogos sem gastar.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-04",
+      "url": "https://fastcompanybrasil.com/games/epic-games-store-7-jogos-gratuitos-jogar/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/epic-games.jpg"
+    },
+    {
+      "title": "Caloi resgata carta de Papai Noel em campanha",
+      "original_title": "Caloi resgata carta de Papai Noel em campanha",
+      "summary": "Vídeo para redes sociais e YouTube transforma a saudade de quem não ganhou uma bicicleta na infância em um lembrete aos pais de hoje, com a D'OM na criação.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-04",
+      "url": "https://updateordie.com/2026/12/04/caloi-resgata-carta-de-papai-noel-em-campanha/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-7.jpg"
+    },
+    {
+      "title": "Creator ou influenciador? A resposta está na campanha | Fast Company Brasil",
+      "original_title": "Creator ou influenciador? A resposta está na campanha | Fast Company Brasil",
+      "summary": "Fama e número de seguidores são dois números que não dizem nada sobre a relação do criador com sua audiência.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-04",
+      "url": "https://fastcompanybrasil.com/creators-tech/creator-ou-influenciador-a-resposta-esta-no-que-acontece-entre-as-campanhas/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/creator-ou-influenciador_marketing-de-influencia.jpg"
+    },
+    {
+      "title": "Heinz lança barba “Cavanheinz” com corte grátis",
+      "original_title": "Heinz lança barba “Cavanheinz” com corte grátis",
+      "summary": "Criado pela Africa Creative, o estilo de barba inspirado no keystone do logo promete acabar com o ketchup nos pelos do rosto e ganha ativação em barbearia de São Paulo, com vagas limitadas.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-04",
+      "url": "https://updateordie.com/2026/12/04/heinz-lanca-barba-cavanheinz-com-corte-gratis/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-6.jpg"
+    },
+    {
+      "title": "Holiday Gift Guide 2026: Museum Shops - COOL HUNTING®",
+      "original_title": "Holiday Gift Guide 2026: Museum Shops - COOL HUNTING®",
+      "summary": "Artists and designers add beauty to our world, challenge how we see it and inspire how we live in it every day. We’ve always believed in supporting art institutions—large and small—but federa…",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
       "source": "Cool Hunting",
       "published_date": "2026-12-04",
-      "url": "https://coolhunting.com/buy/m3-monochrom-camera/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/9AC903F2-3AD3-4AC0-ADAB-6059391E4F8C_1_201_a.jpeg"
+      "url": "https://coolhunting.com/design/holiday-gift-guide-2026-museum-shops/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/2025_10_13MuseumChristmasitesm_64786_pic_EugeneHyland_1_2048x2048.jpg"
     },
     {
-      "title": "Subway hipnotiza australianos com seus cookies",
-      "original_title": "Subway hipnotiza australianos com seus cookies",
-      "summary": "A Publicis Australia criou \"Join the Cookie\", campanha que usa hipnose para transformar a paixão local pelos cookies da rede em plataforma criativa contínua, com novos sabores e formatos.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-12-03",
-      "url": "https://updateordie.com/2026/12/03/subway-hipnotiza-australianos-com-seus-cookies/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/subway_cookie_advertisement.webp"
-    },
-    {
-      "title": "Volkswagen usa saudade do câmbio manual no Natal",
-      "original_title": "Volkswagen usa saudade do câmbio manual no Natal",
-      "summary": "Em filme bem-humorado, a marca alemã usa um homem que não para de \"trocar marchas\" na ceia para lançar uma edição limitada do Golf GTI com transmissão manual.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-12-03",
-      "url": "https://updateordie.com/2026/12/03/volkswagen-usa-saudade-do-cambio-manual-no-natal/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-2.jpg"
-    },
-    {
-      "title": "IKEA aposta em design dos anos 1970 para nova caixa de som Bluetooth | Fast Company Brasil",
-      "original_title": "IKEA aposta em design dos anos 1970 para nova caixa de som Bluetooth | Fast Company Brasil",
-      "summary": "Inspirada na estética das capas de discos e na cultura musical dos anos 1970, novidade transforma ondas sonoras em objeto de decoração.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-03",
-      "url": "https://fastcompanybrasil.com/design/ikea-aposta-design-anos-1970-caixa-de-som-bluetooth/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/caixa-de-som-ikea.jpg"
-    },
-    {
-      "title": "Fenômeno El Niño pode prolongar extremos climáticos até 2027, diz ONU | Fast Company Brasil",
-      "original_title": "Fenômeno El Niño pode prolongar extremos climáticos até 2027, diz ONU | Fast Company Brasil",
-      "summary": "ONU estima que mudanças climáticas associadas ao El Niño podem agravar a insegurança alimentar de milhões de pessoas até o fim de 2027.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-03",
-      "url": "https://fastcompanybrasil.com/impacto/fenomeno-el-nino-prolongar-extremos-climaticos-2027-onu/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/temperatura-el-nino.jpg"
-    },
-    {
-      "title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast - COOL HUNTING®",
-      "original_title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast - COOL HUNTING®",
-      "summary": "One year after Meta brought Alan Dye and Billy Sorrentino over from Apple, the design studio they built from scratch has put its first object into people’s hands. Muse Charm is a keychain-siz…",
+      "title": "Apple’s (RED) Collection Turns 20 - COOL HUNTING®",
+      "original_title": "Apple’s (RED) Collection Turns 20 - COOL HUNTING®",
+      "summary": "Five products with signature red touches mark two decades of funding the fight against AIDS. HomePod mini 2 ($149) comes wrapped in red mesh with a matching woven cord.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
       "source": "Cool Hunting",
-      "published_date": "2026-12-03",
-      "url": "https://coolhunting.com/tech/slow-is-smooth-how-metas-future-design-studio-built-muse-charm-fast/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Muse-Charm-Otis-joshrubin-1-scaled.jpeg"
+      "published_date": "2026-12-04",
+      "url": "https://coolhunting.com/buy/apples-red-collection-turns-20/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Apple-RED-product-lineup-square-scaled.jpg"
     },
     {
       "title": "Do buzz a campanha: Como é o processo de criação do BK?",
