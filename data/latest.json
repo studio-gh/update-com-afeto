@@ -1,15 +1,15 @@
 {
-  "edition_date": "2026-12-03",
+  "edition_date": "2026-12-04",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-11-27",
-  "window_end": "2026-12-03",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-04",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
       "title": "Criatividade",
-      "description": "5 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
@@ -18,13 +18,24 @@
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Cultura digital",
-      "description": "1 matéria(s) desta edição exploram cultura digital. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Comportamento",
+      "description": "2 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
   "lead_url": "https://www.meioemensagem.com.br/comunicacao/do-buzz-ao-case-como-e-o-processo-criativo-do-burger-king",
   "stories": [
+    {
+      "title": "M3 Monochrom Camera - COOL HUNTING®",
+      "original_title": "M3 Monochrom Camera - COOL HUNTING®",
+      "summary": "The Leica M3 Monochrom camera features a 60 megapixel monochrome sensor and an APO-Summicron 43mm f/2 fixed-lens that answers every color question with a firm no. With the color filter array remove…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-04",
+      "url": "https://coolhunting.com/buy/m3-monochrom-camera/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/9AC903F2-3AD3-4AC0-ADAB-6059391E4F8C_1_201_a.jpeg"
+    },
     {
       "title": "Subway hipnotiza australianos com seus cookies",
       "original_title": "Subway hipnotiza australianos com seus cookies",
@@ -34,7 +45,7 @@
       "source": "Update or Die!",
       "published_date": "2026-12-03",
       "url": "https://updateordie.com/2026/12/03/subway-hipnotiza-australianos-com-seus-cookies/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-3.jpg"
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/subway_cookie_advertisement.webp"
     },
     {
       "title": "Volkswagen usa saudade do câmbio manual no Natal",
@@ -48,48 +59,37 @@
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-2.jpg"
     },
     {
-      "title": "Recebeu um link suspeito? Veja como checar antes de abrir | Fast Company Brasil",
-      "original_title": "Recebeu um link suspeito? Veja como checar antes de abrir | Fast Company Brasil",
-      "summary": "Ferramenta gratuita da Malwarebytes analisa endereços da internet em segundos e ajuda a identificar páginas suspeitas.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
-      "category": "Cultura digital",
+      "title": "IKEA aposta em design dos anos 1970 para nova caixa de som Bluetooth | Fast Company Brasil",
+      "original_title": "IKEA aposta em design dos anos 1970 para nova caixa de som Bluetooth | Fast Company Brasil",
+      "summary": "Inspirada na estética das capas de discos e na cultura musical dos anos 1970, novidade transforma ondas sonoras em objeto de decoração.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-03",
-      "url": "https://fastcompanybrasil.com/tech/recebeu-um-link-suspeito-veja-como-checar-antes-de-abrir/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/seguranca-digital_link_busca.jpg"
+      "url": "https://fastcompanybrasil.com/design/ikea-aposta-design-anos-1970-caixa-de-som-bluetooth/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/caixa-de-som-ikea.jpg"
     },
     {
-      "title": "Paris Photo 2026 Embraces Change - COOL HUNTING®",
-      "original_title": "Paris Photo 2026 Embraces Change - COOL HUNTING®",
-      "summary": "Paris Photo’s 29th edition, held at the Grand Palais this November, approached photography’s bicentenary as an opportunity to examine both its history and its changing forms. Across six sectors, th…",
+      "title": "Fenômeno El Niño pode prolongar extremos climáticos até 2027, diz ONU | Fast Company Brasil",
+      "original_title": "Fenômeno El Niño pode prolongar extremos climáticos até 2027, diz ONU | Fast Company Brasil",
+      "summary": "ONU estima que mudanças climáticas associadas ao El Niño podem agravar a insegurança alimentar de milhões de pessoas até o fim de 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-03",
+      "url": "https://fastcompanybrasil.com/impacto/fenomeno-el-nino-prolongar-extremos-climaticos-2027-onu/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/temperatura-el-nino.jpg"
+    },
+    {
+      "title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast - COOL HUNTING®",
+      "original_title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast - COOL HUNTING®",
+      "summary": "One year after Meta brought Alan Dye and Billy Sorrentino over from Apple, the design studio they built from scratch has put its first object into people’s hands. Muse Charm is a keychain-siz…",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
       "source": "Cool Hunting",
       "published_date": "2026-12-03",
-      "url": "https://coolhunting.com/culture/paris-photo-2026-embraces-change/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Grand-Palais-Paris-Photo-2-scaled.jpg"
-    },
-    {
-      "title": "Plasma God Soccer Ball - COOL HUNTING®",
-      "original_title": "Plasma God Soccer Ball - COOL HUNTING®",
-      "summary": "Designed by LA-based FriendsWithYou (artists Samuel Borkson and Arturo Sandoval III) exclusively for the Seattle Art Museum, this limited-edition soccer ball embodies the duo’s trademark play…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-03",
-      "url": "https://coolhunting.com/buy/plasma-god-soccer-ball/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/sam-shop-fwy-soccer-ball-4_740x.png"
-    },
-    {
-      "title": "Brain stacking: será que empilhar tarefas faz bem ao cérebro? | Fast Company Brasil",
-      "original_title": "Brain stacking: será que empilhar tarefas faz bem ao cérebro? | Fast Company Brasil",
-      "summary": "De leitura a sudoku, a novidade incentiva atividades longe das telas. Mas pesquisadores questionam os benefícios de práticas de treinamento.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-03",
-      "url": "https://fastcompanybrasil.com/worklife/bem-estar/brain-stacking-sera-que-empilhar-tarefas-faz-bem-ao-cerebro/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/quebra-cabecas_vicio_passatempo.jpg"
+      "url": "https://coolhunting.com/tech/slow-is-smooth-how-metas-future-design-studio-built-muse-charm-fast/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Muse-Charm-Otis-joshrubin-1-scaled.jpeg"
     },
     {
       "title": "Do buzz a campanha: Como é o processo de criação do BK?",

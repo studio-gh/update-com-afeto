@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-04",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-04",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Criatividade",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Campanhas",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Comportamento",
+      "description": "2 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://www.meioemensagem.com.br/comunicacao/do-buzz-ao-case-como-e-o-processo-criativo-do-burger-king",
+  "stories": [
+    {
+      "title": "M3 Monochrom Camera - COOL HUNTING®",
+      "original_title": "M3 Monochrom Camera - COOL HUNTING®",
+      "summary": "The Leica M3 Monochrom camera features a 60 megapixel monochrome sensor and an APO-Summicron 43mm f/2 fixed-lens that answers every color question with a firm no. With the color filter array remove…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-04",
+      "url": "https://coolhunting.com/buy/m3-monochrom-camera/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/9AC903F2-3AD3-4AC0-ADAB-6059391E4F8C_1_201_a.jpeg"
+    },
+    {
+      "title": "Subway hipnotiza australianos com seus cookies",
+      "original_title": "Subway hipnotiza australianos com seus cookies",
+      "summary": "A Publicis Australia criou \"Join the Cookie\", campanha que usa hipnose para transformar a paixão local pelos cookies da rede em plataforma criativa contínua, com novos sabores e formatos.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-03",
+      "url": "https://updateordie.com/2026/12/03/subway-hipnotiza-australianos-com-seus-cookies/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/subway_cookie_advertisement.webp"
+    },
+    {
+      "title": "Volkswagen usa saudade do câmbio manual no Natal",
+      "original_title": "Volkswagen usa saudade do câmbio manual no Natal",
+      "summary": "Em filme bem-humorado, a marca alemã usa um homem que não para de \"trocar marchas\" na ceia para lançar uma edição limitada do Golf GTI com transmissão manual.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-03",
+      "url": "https://updateordie.com/2026/12/03/volkswagen-usa-saudade-do-cambio-manual-no-natal/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-2.jpg"
+    },
+    {
+      "title": "IKEA aposta em design dos anos 1970 para nova caixa de som Bluetooth | Fast Company Brasil",
+      "original_title": "IKEA aposta em design dos anos 1970 para nova caixa de som Bluetooth | Fast Company Brasil",
+      "summary": "Inspirada na estética das capas de discos e na cultura musical dos anos 1970, novidade transforma ondas sonoras em objeto de decoração.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-03",
+      "url": "https://fastcompanybrasil.com/design/ikea-aposta-design-anos-1970-caixa-de-som-bluetooth/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/caixa-de-som-ikea.jpg"
+    },
+    {
+      "title": "Fenômeno El Niño pode prolongar extremos climáticos até 2027, diz ONU | Fast Company Brasil",
+      "original_title": "Fenômeno El Niño pode prolongar extremos climáticos até 2027, diz ONU | Fast Company Brasil",
+      "summary": "ONU estima que mudanças climáticas associadas ao El Niño podem agravar a insegurança alimentar de milhões de pessoas até o fim de 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-03",
+      "url": "https://fastcompanybrasil.com/impacto/fenomeno-el-nino-prolongar-extremos-climaticos-2027-onu/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/temperatura-el-nino.jpg"
+    },
+    {
+      "title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast - COOL HUNTING®",
+      "original_title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast - COOL HUNTING®",
+      "summary": "One year after Meta brought Alan Dye and Billy Sorrentino over from Apple, the design studio they built from scratch has put its first object into people’s hands. Muse Charm is a keychain-siz…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-03",
+      "url": "https://coolhunting.com/tech/slow-is-smooth-how-metas-future-design-studio-built-muse-charm-fast/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Muse-Charm-Otis-joshrubin-1-scaled.jpeg"
+    },
+    {
+      "title": "Do buzz a campanha: Como é o processo de criação do BK?",
+      "original_title": "Do buzz a campanha: Como é o processo de criação do BK?",
+      "summary": "Executivos da AlmapBBDO e da marca explicam como identificam assuntos virais, avaliam oportunidades e transformam conversas em campanhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-02",
+      "url": "https://www.meioemensagem.com.br/comunicacao/do-buzz-ao-case-como-e-o-processo-criativo-do-burger-king",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/ce536792-3cdc-40ab-8ff4-ea3d013ecf4d.jpg"
+    },
+    {
+      "title": "Como é a preparação das agências para o Natal?",
+      "original_title": "Como é a preparação das agências para o Natal?",
+      "summary": "Em uma época com inúmeros estímulos e campanhas, marcas querem se destacar e conversar diretamente com os consumidores",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-01",
+      "url": "https://www.meioemensagem.com.br/comunicacao/como-e-a-preparacao-das-agencias-para-o-natal",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/natal-piracanjuba-cred-reproducao-2-1280x852-1.jpg"
+    },
+    {
+      "title": "Links do Ep. #392 - RESUMIDO",
+      "original_title": "Links do Ep. #392 - RESUMIDO",
+      "summary": "A matéria aborda “Links do Ep. #392 - RESUMIDO”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Resumido",
+      "published_date": "2026-12-01",
+      "url": "https://resumido.cc/2026/12/01/links-do-ep-392/",
+      "image_url": ""
+    },
+    {
+      "title": "Boticário troca o conflito pela saudade no Natal de 2026",
+      "original_title": "Boticário troca o conflito pela saudade no Natal de 2026",
+      "summary": "Em \"Memórias\", criado pela AlmapBBDO, uma menina tenta reconstruir os Natais lotados da família que só conhece de ouvir falar",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "B9",
+      "published_date": "2026-11-30",
+      "url": "https://www.b9.com.br/boticario-natal-2026-memorias-almapbbdo/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/BOTI_MEMORIAS_ONLINE_NACIONAL_16x9.00_01_13_16.Still023.jpg"
+    }
+  ]
+}
