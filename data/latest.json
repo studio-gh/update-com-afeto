@@ -1,40 +1,62 @@
 {
-  "edition_date": "2026-12-04",
+  "edition_date": "2026-12-05",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-11-28",
-  "window_end": "2026-12-04",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-05",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
-    {
-      "title": "Campanhas",
-      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
     {
       "title": "Criatividade",
       "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Experiência de marca",
-      "description": "1 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Campanhas",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://updateordie.com/2026/12/04/caloi-resgata-carta-de-papai-noel-em-campanha/",
+  "lead_url": "https://fastcompanybrasil.com/worklife/bem-estar/voce-gosta-mesmo-de-refrigerante-ou-foi-condicionado-pela-marca/",
   "stories": [
     {
-      "title": "Epic Games Store: 7 jogos gratuitos para conhecer e jogar | Fast Company Brasil",
-      "original_title": "Epic Games Store: 7 jogos gratuitos para conhecer e jogar | Fast Company Brasil",
-      "summary": "Plataforma reúne experiências de ação, estratégia, exploração e sobrevivência para quem busca novos jogos sem gastar.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
-      "category": "Experiência de marca",
+      "title": "Você gosta mesmo de refrigerante ou foi condicionado pela marca? | Fast Company Brasil",
+      "original_title": "Você gosta mesmo de refrigerante ou foi condicionado pela marca? | Fast Company Brasil",
+      "summary": "Pesquisa com 160 jovens adultos mostra que a associação entre açúcar e identidade visual pode desencadear respostas automáticas no cérebro.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
       "source": "Fast Company Brasil",
-      "published_date": "2026-12-04",
-      "url": "https://fastcompanybrasil.com/games/epic-games-store-7-jogos-gratuitos-jogar/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/epic-games.jpg"
+      "published_date": "2026-12-05",
+      "url": "https://fastcompanybrasil.com/worklife/bem-estar/voce-gosta-mesmo-de-refrigerante-ou-foi-condicionado-pela-marca/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/cerebro_condicionamento_acucar_refrigerante.jpg"
+    },
+    {
+      "title": "Como a Nike perdeu a guerra dos tênis | Fast Company Brasil",
+      "original_title": "Como a Nike perdeu a guerra dos tênis | Fast Company Brasil",
+      "summary": "A marca que dominou o mercado de tênis por décadas perdeu espaço para rivais e agora precisa reconstruir sua capacidade de inovar.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-05",
+      "url": "https://fastcompanybrasil.com/design/como-a-nike-perdeu-a-guerra-dos-tenis/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Nike_guerra-do-stenis.jpg"
+    },
+    {
+      "title": "Wispr Flow: o jeito mais prático e completo de interagir com sua IA",
+      "original_title": "Wispr Flow: o jeito mais prático e completo de interagir com sua IA",
+      "summary": "Veja o que é o Wispr Flow, como configurar atalhos, quanto custa, os limites do plano grátis, o uso em português e os cuidados com privacidade.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-05",
+      "url": "https://updateordie.com/2026/12/05/wispr-flow-guia-ditado-por-voz/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/Ik1eby2jioAuVEDE5LGY8019o.avif"
     },
     {
       "title": "Caloi resgata carta de Papai Noel em campanha",
@@ -46,28 +68,6 @@
       "published_date": "2026-12-04",
       "url": "https://updateordie.com/2026/12/04/caloi-resgata-carta-de-papai-noel-em-campanha/",
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-7.jpg"
-    },
-    {
-      "title": "Creator ou influenciador? A resposta está na campanha | Fast Company Brasil",
-      "original_title": "Creator ou influenciador? A resposta está na campanha | Fast Company Brasil",
-      "summary": "Fama e número de seguidores são dois números que não dizem nada sobre a relação do criador com sua audiência.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-04",
-      "url": "https://fastcompanybrasil.com/creators-tech/creator-ou-influenciador-a-resposta-esta-no-que-acontece-entre-as-campanhas/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/creator-ou-influenciador_marketing-de-influencia.jpg"
-    },
-    {
-      "title": "Heinz lança barba “Cavanheinz” com corte grátis",
-      "original_title": "Heinz lança barba “Cavanheinz” com corte grátis",
-      "summary": "Criado pela Africa Creative, o estilo de barba inspirado no keystone do logo promete acabar com o ketchup nos pelos do rosto e ganha ativação em barbearia de São Paulo, com vagas limitadas.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-12-04",
-      "url": "https://updateordie.com/2026/12/04/heinz-lanca-barba-cavanheinz-com-corte-gratis/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-6.jpg"
     },
     {
       "title": "Holiday Gift Guide 2026: Museum Shops - COOL HUNTING®",
@@ -92,6 +92,28 @@
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Apple-RED-product-lineup-square-scaled.jpg"
     },
     {
+      "title": "The Best Campaigns This Week #172",
+      "original_title": "The Best Campaigns This Week #172",
+      "summary": "Your weekly hit of inspo from the universe of creative brand marketing",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Famous Campaigns",
+      "published_date": "2026-12-03",
+      "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-172",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!QF2D!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F858b117b-ac0e-4e83-ab52-79269b39e2ce_6000x3375.png"
+    },
+    {
+      "title": "REALISMO FLEXÍVEL",
+      "original_title": "REALISMO FLEXÍVEL",
+      "summary": "A matéria aborda “REALISMO FLEXÍVEL”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Float Vibes",
+      "published_date": "2026-12-03",
+      "url": "https://floatvibes.substack.com/p/realismo-flexivel",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7SJA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01979044-7cc0-4d5d-a531-8493fddbd930_2240x1260.png"
+    },
+    {
       "title": "Do buzz a campanha: Como é o processo de criação do BK?",
       "original_title": "Do buzz a campanha: Como é o processo de criação do BK?",
       "summary": "Executivos da AlmapBBDO e da marca explicam como identificam assuntos virais, avaliam oportunidades e transformam conversas em campanhas",
@@ -112,28 +134,6 @@
       "published_date": "2026-12-01",
       "url": "https://www.meioemensagem.com.br/comunicacao/como-e-a-preparacao-das-agencias-para-o-natal",
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/11/natal-piracanjuba-cred-reproducao-2-1280x852-1.jpg"
-    },
-    {
-      "title": "Links do Ep. #392 - RESUMIDO",
-      "original_title": "Links do Ep. #392 - RESUMIDO",
-      "summary": "A matéria aborda “Links do Ep. #392 - RESUMIDO”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Resumido",
-      "published_date": "2026-12-01",
-      "url": "https://resumido.cc/2026/12/01/links-do-ep-392/",
-      "image_url": ""
-    },
-    {
-      "title": "Boticário troca o conflito pela saudade no Natal de 2026",
-      "original_title": "Boticário troca o conflito pela saudade no Natal de 2026",
-      "summary": "Em \"Memórias\", criado pela AlmapBBDO, uma menina tenta reconstruir os Natais lotados da família que só conhece de ouvir falar",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "B9",
-      "published_date": "2026-11-30",
-      "url": "https://www.b9.com.br/boticario-natal-2026-memorias-almapbbdo/",
-      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/11/BOTI_MEMORIAS_ONLINE_NACIONAL_16x9.00_01_13_16.Still023.jpg"
     }
   ]
 }
