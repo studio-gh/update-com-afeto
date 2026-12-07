@@ -41,7 +41,15 @@ jobs:
         run: pip install requests beautifulsoup4
 
       - name: Research, curate and validate edition
-        run: python scripts/build_edition.py
+        run: |
+          for attempt in 1 2 3; do
+            if python scripts/build_edition.py; then
+              exit 0
+            fi
+            echo "Research attempt $attempt failed; preserving validation requirements."
+            if [ "$attempt" -lt 3 ]; then sleep 30; fi
+          done
+          exit 1
 
       - name: Commit validated edition
         run: |
