@@ -1,30 +1,85 @@
 {
-  "edition_date": "2026-12-09",
+  "edition_date": "2026-12-10",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-03",
-  "window_end": "2026-12-09",
+  "window_start": "2026-12-04",
+  "window_end": "2026-12-10",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Campanhas",
-      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Comportamento",
-      "description": "3 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
       "title": "Criatividade",
-      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "5 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://updateordie.com/2026/12/09/canva-lanca-cora-agente-de-ia-que-cria-campanhas/",
+  "lead_url": "https://fastcompanybrasil.com/design/o-que-sobra-de-uma-marca-quando-voce-tira-o-logo/",
   "stories": [
+    {
+      "title": "O que sobra de uma marca quando você tira o logo? | Fast Company Brasil",
+      "original_title": "O que sobra de uma marca quando você tira o logo? | Fast Company Brasil",
+      "summary": "Rebrandings precisam preservar os códigos, gestos e experiências que fazem uma marca ser reconhecida e lembrada.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-10",
+      "url": "https://fastcompanybrasil.com/design/o-que-sobra-de-uma-marca-quando-voce-tira-o-logo/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/marcas_logotipos_branding_marketing.jpg"
+    },
+    {
+      "title": "Miro: o que é, preços e como usar o quadro colaborativo com IA",
+      "original_title": "Miro: o que é, preços e como usar o quadro colaborativo com IA",
+      "summary": "Guia da Miro: quadro online com IA para equipes. Veja planos, preços em dólar, limites do plano grátis e como começar.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-10",
+      "url": "https://updateordie.com/2026/12/10/miro-o-que-e-precos-como-usar/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/brainstorming_session_miro_board.webp"
+    },
+    {
+      "title": "Marcel Dzama Invites Miami Into a Surreal Lunar World - COOL HUNTING®",
+      "original_title": "Marcel Dzama Invites Miami Into a Surreal Lunar World - COOL HUNTING®",
+      "summary": "The Moon has a mouth, and it’s inviting you in. For “Who Loves the Moon?,” a new immersive installation by Marcel Dzama, the celestial body becomes an oversized architectural portal, it…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-10",
+      "url": "https://coolhunting.com/culture/marcel-dzama-invites-miami-into-a-surreal-lunar-world/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Who-Loves-the-Moon-by-Marcel-Dzama_Capital-One-and-The-Cultivist-2026_29-scaled.jpg"
+    },
+    {
+      "title": "Dawner Vest - COOL HUNTING®",
+      "original_title": "Dawner Vest - COOL HUNTING®",
+      "summary": "A vest is the most versatile piece of outwear you can own. We like the Dawner because it’s insanely lightweight, cuts wind and its insulation provides just enough warmth to wear as a mid-layer unde…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-10",
+      "url": "https://coolhunting.com/buy/dawner-vest/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/200757-010-7_df16759c-4f99-42ab-8510-34c9ee764f0e.png"
+    },
+    {
+      "title": "Por que a gente ganha gás quando o prazo está acabando? | Fast Company Brasil",
+      "original_title": "Por que a gente ganha gás quando o prazo está acabando? | Fast Company Brasil",
+      "summary": "Pesquisa identifica um mecanismo cerebral que faz o esforço parecer mais recompensador quando estamos perto de perder um prazo.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-10",
+      "url": "https://fastcompanybrasil.com/worklife/por-que-a-gente-ganha-gas-quando-o-prazo-esta-acabando/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/tempo_procrastinacao.jpg"
+    },
     {
       "title": "Orçamento de marketing 2027: como prever investimentos",
       "original_title": "Orçamento de marketing 2027: como prever investimentos",
@@ -37,70 +92,15 @@
       "image_url": "https://anacouto.com.br/wp-content/uploads/2026/12/cropped-artigo_ac_001-scaled-1-2048x1074.png"
     },
     {
-      "title": "Canva lança Cora, agente de IA que cria campanhas a partir de um briefing",
-      "original_title": "Canva lança Cora, agente de IA que cria campanhas a partir de um briefing",
+      "title": "Canva troca Agente de IA e lança o Cora",
+      "original_title": "Canva troca Agente de IA e lança o Cora",
       "summary": "O novo agente do Canva monta folhetos, posts, landing pages e e-mails numa só conversa, usa templates de designers e, segundo a empresa, custa mais de 90% menos para entregar.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
       "source": "Update or Die!",
       "published_date": "2026-12-09",
       "url": "https://updateordie.com/2026/12/09/canva-lanca-cora-agente-de-ia-que-cria-campanhas/",
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/canva-cora-meet-cora-rosa.jpg"
-    },
-    {
-      "title": "Infância à base de performance",
-      "original_title": "Infância à base de performance",
-      "summary": "Um smartwatch da Barbie que contabiliza passos e calorias ajuda a entender como a cultura da produtividade e do automonitoramento começa a ocupar espaços cada vez mais precoces da vida.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
-      "source": "Update or Die!",
-      "published_date": "2026-12-09",
-      "url": "https://updateordie.com/2026/12/09/infancia-a-base-de-performance/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/barbie_banner_uod.png"
-    },
-    {
-      "title": "Emicida e cultura: por que cultivar é essencial para inovar",
-      "original_title": "Emicida e cultura: por que cultivar é essencial para inovar",
-      "summary": "Emicida e cultura: entenda como o rapper relaciona saberes ancestrais, inovação, economia criativa e IA ao futuro do Brasil.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-09",
-      "url": "https://fastcompanybrasil.com/impacto/emicida-cultura-inovacao-economia-criativa/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/emicida-cultura-inovacao-conferencia-esg-racial-kv.jpg"
-    },
-    {
-      "title": "Os dez projetos de design de produtos que se destacaram em 2026 | Fast Company Brasil",
-      "original_title": "Os dez projetos de design de produtos que se destacaram em 2026 | Fast Company Brasil",
-      "summary": "Lista destaca peças que combinam funcionalidade, materiais inovadores e referências da arquitetura, da natureza e da cultura urbana.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-09",
-      "url": "https://fastcompanybrasil.com/design/dez-projetos-design-produtos-destacaram-2026/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/designs-2026.jpg"
-    },
-    {
-      "title": "Ember Foldable Fire Pit - COOL HUNTING®",
-      "original_title": "Ember Foldable Fire Pit - COOL HUNTING®",
-      "summary": "PACKFIRE’s collapsible fire pits are some of the smartest smokeless designs we’ve seen, thanks to a patent-pending, fold-flat design and efficient backpack carry solution. While we love…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-09",
-      "url": "https://coolhunting.com/buy/ember-foldable-fire-pit/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSC_1105_f745b3e4-ec7c-4adb-af60-63ba0115667f.png"
-    },
-    {
-      "title": "String Ridge VST Tent - COOL HUNTING®",
-      "original_title": "String Ridge VST Tent - COOL HUNTING®",
-      "summary": "Bike packers and lightweight-focused campers demand compact design. The String Ridge VST is that, fitting into a 14.25 x 3.75-inch stuff sack.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-09",
-      "url": "https://coolhunting.com/buy/string-ridge-vst-tent/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/String-Ridge-VST-1.5-02-scaled.jpg"
     },
     {
       "title": "Déia Freitas estrela campanha da retrospectiva do Spotify",
