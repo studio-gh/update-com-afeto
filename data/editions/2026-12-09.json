@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-09",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-03",
+  "window_end": "2026-12-09",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Comportamento",
+      "description": "3 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://updateordie.com/2026/12/09/canva-lanca-cora-agente-de-ia-que-cria-campanhas/",
+  "stories": [
+    {
+      "title": "Orçamento de marketing 2027: como prever investimentos",
+      "original_title": "Orçamento de marketing 2027: como prever investimentos",
+      "summary": "Como montar o orçamento de marketing 2027 a partir das escolhas do negócio, justificar o investimento em branding e preparar um bom briefing de proposta.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Ana Couto",
+      "published_date": "2026-12-09",
+      "url": "https://anacouto.com.br/artigos/2026/12/09/orcamento-de-marketing-2027-investimento-em-branding/",
+      "image_url": "https://anacouto.com.br/wp-content/uploads/2026/12/cropped-artigo_ac_001-scaled-1-2048x1074.png"
+    },
+    {
+      "title": "Canva lança Cora, agente de IA que cria campanhas a partir de um briefing",
+      "original_title": "Canva lança Cora, agente de IA que cria campanhas a partir de um briefing",
+      "summary": "O novo agente do Canva monta folhetos, posts, landing pages e e-mails numa só conversa, usa templates de designers e, segundo a empresa, custa mais de 90% menos para entregar.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-09",
+      "url": "https://updateordie.com/2026/12/09/canva-lanca-cora-agente-de-ia-que-cria-campanhas/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/canva-cora-meet-cora-rosa.jpg"
+    },
+    {
+      "title": "Infância à base de performance",
+      "original_title": "Infância à base de performance",
+      "summary": "Um smartwatch da Barbie que contabiliza passos e calorias ajuda a entender como a cultura da produtividade e do automonitoramento começa a ocupar espaços cada vez mais precoces da vida.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Update or Die!",
+      "published_date": "2026-12-09",
+      "url": "https://updateordie.com/2026/12/09/infancia-a-base-de-performance/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/barbie_banner_uod.png"
+    },
+    {
+      "title": "Emicida e cultura: por que cultivar é essencial para inovar",
+      "original_title": "Emicida e cultura: por que cultivar é essencial para inovar",
+      "summary": "Emicida e cultura: entenda como o rapper relaciona saberes ancestrais, inovação, economia criativa e IA ao futuro do Brasil.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-09",
+      "url": "https://fastcompanybrasil.com/impacto/emicida-cultura-inovacao-economia-criativa/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/emicida-cultura-inovacao-conferencia-esg-racial-kv.jpg"
+    },
+    {
+      "title": "Os dez projetos de design de produtos que se destacaram em 2026 | Fast Company Brasil",
+      "original_title": "Os dez projetos de design de produtos que se destacaram em 2026 | Fast Company Brasil",
+      "summary": "Lista destaca peças que combinam funcionalidade, materiais inovadores e referências da arquitetura, da natureza e da cultura urbana.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-09",
+      "url": "https://fastcompanybrasil.com/design/dez-projetos-design-produtos-destacaram-2026/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/designs-2026.jpg"
+    },
+    {
+      "title": "Ember Foldable Fire Pit - COOL HUNTING®",
+      "original_title": "Ember Foldable Fire Pit - COOL HUNTING®",
+      "summary": "PACKFIRE’s collapsible fire pits are some of the smartest smokeless designs we’ve seen, thanks to a patent-pending, fold-flat design and efficient backpack carry solution. While we love…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-09",
+      "url": "https://coolhunting.com/buy/ember-foldable-fire-pit/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSC_1105_f745b3e4-ec7c-4adb-af60-63ba0115667f.png"
+    },
+    {
+      "title": "String Ridge VST Tent - COOL HUNTING®",
+      "original_title": "String Ridge VST Tent - COOL HUNTING®",
+      "summary": "Bike packers and lightweight-focused campers demand compact design. The String Ridge VST is that, fitting into a 14.25 x 3.75-inch stuff sack.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-09",
+      "url": "https://coolhunting.com/buy/string-ridge-vst-tent/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/String-Ridge-VST-1.5-02-scaled.jpg"
+    },
+    {
+      "title": "Déia Freitas estrela campanha da retrospectiva do Spotify",
+      "original_title": "Déia Freitas estrela campanha da retrospectiva do Spotify",
+      "summary": "Criadora do Não Inviabilize celebra um ano de conquistas, compartilha os artistas que marcaram seu 2026 e indica cinco podcasts para o público",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-08",
+      "url": "https://www.meioemensagem.com.br/comunicacao/deia-freitas-estrela-campanha-da-retrospectiva-do-spotify",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/deia-credito-Arthur-Nobre.jpg"
+    },
+    {
+      "title": "McDonald’s e Perdigão transformam caixinha em enfeite de Natal",
+      "original_title": "McDonald’s e Perdigão transformam caixinha em enfeite de Natal",
+      "summary": "Iniciativa faz parte da campanha que anuncia Chester Club, primeiro sanduiche natalino da rede de fast food",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-08",
+      "url": "https://www.meioemensagem.com.br/comunicacao/chester-club-mcdonalds-e-perdigao-divulgam-combo-natalino",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/McDonalds.jpg"
+    },
+    {
+      "title": "Links do Ep. #393 - RESUMIDO",
+      "original_title": "Links do Ep. #393 - RESUMIDO",
+      "summary": "A matéria aborda “Links do Ep. #393 - RESUMIDO”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Resumido",
+      "published_date": "2026-12-08",
+      "url": "https://resumido.cc/2026/12/08/links-do-ep-393/",
+      "image_url": ""
+    }
+  ]
+}
