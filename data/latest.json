@@ -1,40 +1,73 @@
 {
-  "edition_date": "2026-12-10",
+  "edition_date": "2026-12-11",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-10",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-11",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
       "title": "Criatividade",
-      "description": "5 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Branding",
-      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Estratégia & negócios",
+      "description": "3 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Campanhas",
-      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "1 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://fastcompanybrasil.com/design/o-que-sobra-de-uma-marca-quando-voce-tira-o-logo/",
+  "lead_url": "https://www.meioemensagem.com.br/comunicacao/folha-de-s-paulo-entrega-conta-de-publicidade-a-lolatbwa",
   "stories": [
     {
-      "title": "O que sobra de uma marca quando você tira o logo? | Fast Company Brasil",
-      "original_title": "O que sobra de uma marca quando você tira o logo? | Fast Company Brasil",
-      "summary": "Rebrandings precisam preservar os códigos, gestos e experiências que fazem uma marca ser reconhecida e lembrada.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
+      "title": "Folha de S.Paulo entrega conta de publicidade à Lola\\TBWA",
+      "original_title": "Folha de S.Paulo entrega conta de publicidade à Lola\\TBWA",
+      "summary": "Agência LolaTBWA terá a missão de cuidar do posicionamento institucional da Folha e de conduzir as campanhas publicitárias",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-10",
+      "url": "https://www.meioemensagem.com.br/comunicacao/folha-de-s-paulo-entrega-conta-de-publicidade-a-lolatbwa",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Folha-Lola-credito-Divulgacao.jpg"
+    },
+    {
+      "title": "Meta amplia experiência do Instagram para TVs com Reels, Stories e canais personalizados | Fast Company Brasil",
+      "original_title": "Meta amplia experiência do Instagram para TVs com Reels, Stories e canais personalizados | Fast Company Brasil",
+      "summary": "Instagram para TV amplia o acesso aos Reels e permite acompanhar conteúdos da rede social em uma tela maior.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-10",
-      "url": "https://fastcompanybrasil.com/design/o-que-sobra-de-uma-marca-quando-voce-tira-o-logo/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/marcas_logotipos_branding_marketing.jpg"
+      "url": "https://fastcompanybrasil.com/tech/meta-experiencia-instagram-tvs-reels-stories-canais-personalizados/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/instagram-tv.jpg"
+    },
+    {
+      "title": "Agency Scope aponta líderes de marketing e de agências mais admirados",
+      "original_title": "Agency Scope aponta líderes de marketing e de agências mais admirados",
+      "summary": "Recém-concluída, a 11a edição do relatório bianual Agency Scope, da Scopen, aponta os profissionais mais admirados do mercado brasileiro de comunicação e",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-10",
+      "url": "https://www.meioemensagem.com.br/comunicacao/agency-scope-aponta-lideres-de-marketing-e-de-agencias-mais-admirados",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/renata-gomide-felipe-bartholomeu-cred-maquinadafoto-1280x8532-1.jpg"
+    },
+    {
+      "title": "Nvidia emite novos alertas sobre problemas que podem afetar seus negócios | Fast Company Brasil",
+      "original_title": "Nvidia emite novos alertas sobre problemas que podem afetar seus negócios | Fast Company Brasil",
+      "summary": "Nvidia reconhece novos desafios em mercados internacionais e admite que problemas internos podem afetar futuros resultados financeiros.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-10",
+      "url": "https://fastcompanybrasil.com/ia/nvidia-alertas-sobre-problemas-podem-afetar-negocios/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/NVIDIA-alerta.jpg"
     },
     {
       "title": "Miro: o que é, preços e como usar o quadro colaborativo com IA",
@@ -48,6 +81,17 @@
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/brainstorming_session_miro_board.webp"
     },
     {
+      "title": "Scout Bike Alarm & Finder - COOL HUNTING®",
+      "original_title": "Scout Bike Alarm & Finder - COOL HUNTING®",
+      "summary": "If you’ve lived through bike theft (as we have), you know it’s not something you want to go through again. Knog’s Scout alarm and tracker can mitigate that possibility.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-10",
+      "url": "https://coolhunting.com/buy/scout-bike-alarm-finder/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/knog_scout_bike_12998_feature_3.png"
+    },
+    {
       "title": "Marcel Dzama Invites Miami Into a Surreal Lunar World - COOL HUNTING®",
       "original_title": "Marcel Dzama Invites Miami Into a Surreal Lunar World - COOL HUNTING®",
       "summary": "The Moon has a mouth, and it’s inviting you in. For “Who Loves the Moon?,” a new immersive installation by Marcel Dzama, the celestial body becomes an oversized architectural portal, it…",
@@ -57,28 +101,6 @@
       "published_date": "2026-12-10",
       "url": "https://coolhunting.com/culture/marcel-dzama-invites-miami-into-a-surreal-lunar-world/",
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Who-Loves-the-Moon-by-Marcel-Dzama_Capital-One-and-The-Cultivist-2026_29-scaled.jpg"
-    },
-    {
-      "title": "Dawner Vest - COOL HUNTING®",
-      "original_title": "Dawner Vest - COOL HUNTING®",
-      "summary": "A vest is the most versatile piece of outwear you can own. We like the Dawner because it’s insanely lightweight, cuts wind and its insulation provides just enough warmth to wear as a mid-layer unde…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-10",
-      "url": "https://coolhunting.com/buy/dawner-vest/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/200757-010-7_df16759c-4f99-42ab-8510-34c9ee764f0e.png"
-    },
-    {
-      "title": "Por que a gente ganha gás quando o prazo está acabando? | Fast Company Brasil",
-      "original_title": "Por que a gente ganha gás quando o prazo está acabando? | Fast Company Brasil",
-      "summary": "Pesquisa identifica um mecanismo cerebral que faz o esforço parecer mais recompensador quando estamos perto de perder um prazo.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-10",
-      "url": "https://fastcompanybrasil.com/worklife/por-que-a-gente-ganha-gas-quando-o-prazo-esta-acabando/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/tempo_procrastinacao.jpg"
     },
     {
       "title": "Orçamento de marketing 2027: como prever investimentos",
@@ -101,28 +123,6 @@
       "published_date": "2026-12-09",
       "url": "https://updateordie.com/2026/12/09/canva-lanca-cora-agente-de-ia-que-cria-campanhas/",
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/canva-cora-meet-cora-rosa.jpg"
-    },
-    {
-      "title": "Déia Freitas estrela campanha da retrospectiva do Spotify",
-      "original_title": "Déia Freitas estrela campanha da retrospectiva do Spotify",
-      "summary": "Criadora do Não Inviabilize celebra um ano de conquistas, compartilha os artistas que marcaram seu 2026 e indica cinco podcasts para o público",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-08",
-      "url": "https://www.meioemensagem.com.br/comunicacao/deia-freitas-estrela-campanha-da-retrospectiva-do-spotify",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/deia-credito-Arthur-Nobre.jpg"
-    },
-    {
-      "title": "McDonald’s e Perdigão transformam caixinha em enfeite de Natal",
-      "original_title": "McDonald’s e Perdigão transformam caixinha em enfeite de Natal",
-      "summary": "Iniciativa faz parte da campanha que anuncia Chester Club, primeiro sanduiche natalino da rede de fast food",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-08",
-      "url": "https://www.meioemensagem.com.br/comunicacao/chester-club-mcdonalds-e-perdigao-divulgam-combo-natalino",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/McDonalds.jpg"
     },
     {
       "title": "Links do Ep. #393 - RESUMIDO",
