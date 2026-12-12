@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-12",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-12",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Comportamento",
+      "description": "3 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://fastcompanybrasil.com/tech/tres-tendencias-tiktok-mudar-comportamento-consumidores-2027/",
+  "stories": [
+    {
+      "title": "As três tendências do TikTok que podem mudar o comportamento dos consumidores em 2027 | Fast Company Brasil",
+      "original_title": "As três tendências do TikTok que podem mudar o comportamento dos consumidores em 2027 | Fast Company Brasil",
+      "summary": "TikTok identifica três tendências para 2027 e destaca o papel das comunidades, dos criadores e da descoberta de novos interesses.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-11",
+      "url": "https://fastcompanybrasil.com/tech/tres-tendencias-tiktok-mudar-comportamento-consumidores-2027/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/tiktok-tendencias.jpg"
+    },
+    {
+      "title": "Taxação das big techs pode chegar ao bolso dos consumidores? Entenda os possíveis impactos | Fast Company Brasil",
+      "original_title": "Taxação das big techs pode chegar ao bolso dos consumidores? Entenda os possíveis impactos | Fast Company Brasil",
+      "summary": "Preços de produtos, tarifas e comissões podem ser afetados pelas medidas, que ainda dependem de etapas de tramitação e implementação.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-11",
+      "url": "https://fastcompanybrasil.com/news/taxacao-big-techs-chegar-bolso-consumidores-entenda-impactos/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/taxacao-big-techs.jpg"
+    },
+    {
+      "title": "Apple celebra a vida de pais com deficiência",
+      "original_title": "Apple celebra a vida de pais com deficiência",
+      "summary": "Em \"All day long\", feito para o Dia Internacional das Pessoas com Deficiência, pais reais mostram como os recursos de acessibilidade do iPhone e do Apple Watch entram na rotina caótica e afetuosa de criar filhos.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Update or Die!",
+      "published_date": "2026-12-11",
+      "url": "https://updateordie.com/2026/12/11/apple-celebra-a-vida-de-pais-com-deficiencia/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-11.jpg"
+    },
+    {
+      "title": "Publicis alfineta concorrência em vídeo de fim de ano",
+      "original_title": "Publicis alfineta concorrência em vídeo de fim de ano",
+      "summary": "No \"Cozy Wishes\", Arthur Sadoun troca a superprodução pelo pijama e usa o humor para responder à WPP sobre como as grandes contas são conquistadas.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-11",
+      "url": "https://updateordie.com/2026/12/11/publicis-alfineta-concorrencia-em-video-de-fim-de-ano/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/waiter_race_competition-c2-lSqzUTL.webp"
+    },
+    {
+      "title": "Holiday Gift Guide 2026: Outdoor Gear - COOL HUNTING®",
+      "original_title": "Holiday Gift Guide 2026: Outdoor Gear - COOL HUNTING®",
+      "summary": "In an increasingly digital and tech-driven world, there’s something to be said about carving out time to reconnect with the outdoors. For land dwellers and snow lovers alike, here’s som…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-11",
+      "url": "https://coolhunting.com/design/holiday-gift-guide-2026-outdoor-gear/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/String-Ridge-VST-2.5-Photographer-Noah-Wetzel-9_15954646385932786324.jpg"
+    },
+    {
+      "title": "13 Art and Design Discoveries From Miami Art Week 2026 - COOL HUNTING®",
+      "original_title": "13 Art and Design Discoveries From Miami Art Week 2026 - COOL HUNTING®",
+      "summary": "Each December, Miami becomes a global gathering place for some of the most compelling voices in contemporary art and design, and while the fairs anchor the week’s programming, some of our favorite …",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-11",
+      "url": "https://coolhunting.com/culture/13-art-and-design-discoveries-from-miami-art-week-2026/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Objects-of-common-interest-for-MDD-Photo-by-Robin-Hill-c-lo-res-6.jpg"
+    },
+    {
+      "title": "Folha de S.Paulo entrega conta de publicidade à Lola\\TBWA",
+      "original_title": "Folha de S.Paulo entrega conta de publicidade à Lola\\TBWA",
+      "summary": "Agência LolaTBWA terá a missão de cuidar do posicionamento institucional da Folha e de conduzir as campanhas publicitárias",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-10",
+      "url": "https://www.meioemensagem.com.br/comunicacao/folha-de-s-paulo-entrega-conta-de-publicidade-a-lolatbwa",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Folha-Lola-credito-Divulgacao.jpg"
+    },
+    {
+      "title": "Agency Scope aponta líderes de marketing e de agências mais admirados",
+      "original_title": "Agency Scope aponta líderes de marketing e de agências mais admirados",
+      "summary": "Recém-concluída, a 11a edição do relatório bianual Agency Scope, da Scopen, aponta os profissionais mais admirados do mercado brasileiro de comunicação e",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-10",
+      "url": "https://www.meioemensagem.com.br/comunicacao/agency-scope-aponta-lideres-de-marketing-e-de-agencias-mais-admirados",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/renata-gomide-felipe-bartholomeu-cred-maquinadafoto-1280x8532-1.jpg"
+    },
+    {
+      "title": "The Best Campaigns This Week #173",
+      "original_title": "The Best Campaigns This Week #173",
+      "summary": "Your weekly hit of inspo from the universe of creative brand marketing",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Famous Campaigns",
+      "published_date": "2026-12-10",
+      "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-173",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!hFi2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F839ce422-5cb3-4ead-96ee-bc88701d8997_4317x2878.webp"
+    },
+    {
+      "title": "— E AÍ, CURTIU?",
+      "original_title": "— E AÍ, CURTIU?",
+      "summary": "A matéria aborda “— E AÍ, CURTIU?”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Float Vibes",
+      "published_date": "2026-12-10",
+      "url": "https://floatvibes.substack.com/p/e-ai-curtiu",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!UuyZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c3ab8c6-c704-424a-bebe-571284bb46d0_1800x1013.jpeg"
+    }
+  ]
+}

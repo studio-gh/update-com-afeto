@@ -1,30 +1,96 @@
 {
-  "edition_date": "2026-12-11",
+  "edition_date": "2026-12-12",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-11",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-12",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Criatividade",
-      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Comportamento",
+      "description": "3 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Estratégia & negócios",
-      "description": "3 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Campanhas",
-      "description": "1 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://www.meioemensagem.com.br/comunicacao/folha-de-s-paulo-entrega-conta-de-publicidade-a-lolatbwa",
+  "lead_url": "https://fastcompanybrasil.com/tech/tres-tendencias-tiktok-mudar-comportamento-consumidores-2027/",
   "stories": [
+    {
+      "title": "As três tendências do TikTok que podem mudar o comportamento dos consumidores em 2027 | Fast Company Brasil",
+      "original_title": "As três tendências do TikTok que podem mudar o comportamento dos consumidores em 2027 | Fast Company Brasil",
+      "summary": "TikTok identifica três tendências para 2027 e destaca o papel das comunidades, dos criadores e da descoberta de novos interesses.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-11",
+      "url": "https://fastcompanybrasil.com/tech/tres-tendencias-tiktok-mudar-comportamento-consumidores-2027/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/tiktok-tendencias.jpg"
+    },
+    {
+      "title": "Taxação das big techs pode chegar ao bolso dos consumidores? Entenda os possíveis impactos | Fast Company Brasil",
+      "original_title": "Taxação das big techs pode chegar ao bolso dos consumidores? Entenda os possíveis impactos | Fast Company Brasil",
+      "summary": "Preços de produtos, tarifas e comissões podem ser afetados pelas medidas, que ainda dependem de etapas de tramitação e implementação.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-11",
+      "url": "https://fastcompanybrasil.com/news/taxacao-big-techs-chegar-bolso-consumidores-entenda-impactos/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/taxacao-big-techs.jpg"
+    },
+    {
+      "title": "Apple celebra a vida de pais com deficiência",
+      "original_title": "Apple celebra a vida de pais com deficiência",
+      "summary": "Em \"All day long\", feito para o Dia Internacional das Pessoas com Deficiência, pais reais mostram como os recursos de acessibilidade do iPhone e do Apple Watch entram na rotina caótica e afetuosa de criar filhos.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Update or Die!",
+      "published_date": "2026-12-11",
+      "url": "https://updateordie.com/2026/12/11/apple-celebra-a-vida-de-pais-com-deficiencia/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-11.jpg"
+    },
+    {
+      "title": "Publicis alfineta concorrência em vídeo de fim de ano",
+      "original_title": "Publicis alfineta concorrência em vídeo de fim de ano",
+      "summary": "No \"Cozy Wishes\", Arthur Sadoun troca a superprodução pelo pijama e usa o humor para responder à WPP sobre como as grandes contas são conquistadas.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-11",
+      "url": "https://updateordie.com/2026/12/11/publicis-alfineta-concorrencia-em-video-de-fim-de-ano/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/waiter_race_competition-c2-lSqzUTL.webp"
+    },
+    {
+      "title": "Holiday Gift Guide 2026: Outdoor Gear - COOL HUNTING®",
+      "original_title": "Holiday Gift Guide 2026: Outdoor Gear - COOL HUNTING®",
+      "summary": "In an increasingly digital and tech-driven world, there’s something to be said about carving out time to reconnect with the outdoors. For land dwellers and snow lovers alike, here’s som…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-11",
+      "url": "https://coolhunting.com/design/holiday-gift-guide-2026-outdoor-gear/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/String-Ridge-VST-2.5-Photographer-Noah-Wetzel-9_15954646385932786324.jpg"
+    },
+    {
+      "title": "13 Art and Design Discoveries From Miami Art Week 2026 - COOL HUNTING®",
+      "original_title": "13 Art and Design Discoveries From Miami Art Week 2026 - COOL HUNTING®",
+      "summary": "Each December, Miami becomes a global gathering place for some of the most compelling voices in contemporary art and design, and while the fairs anchor the week’s programming, some of our favorite …",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-11",
+      "url": "https://coolhunting.com/culture/13-art-and-design-discoveries-from-miami-art-week-2026/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Objects-of-common-interest-for-MDD-Photo-by-Robin-Hill-c-lo-res-6.jpg"
+    },
     {
       "title": "Folha de S.Paulo entrega conta de publicidade à Lola\\TBWA",
       "original_title": "Folha de S.Paulo entrega conta de publicidade à Lola\\TBWA",
@@ -35,17 +101,6 @@
       "published_date": "2026-12-10",
       "url": "https://www.meioemensagem.com.br/comunicacao/folha-de-s-paulo-entrega-conta-de-publicidade-a-lolatbwa",
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Folha-Lola-credito-Divulgacao.jpg"
-    },
-    {
-      "title": "Meta amplia experiência do Instagram para TVs com Reels, Stories e canais personalizados | Fast Company Brasil",
-      "original_title": "Meta amplia experiência do Instagram para TVs com Reels, Stories e canais personalizados | Fast Company Brasil",
-      "summary": "Instagram para TV amplia o acesso aos Reels e permite acompanhar conteúdos da rede social em uma tela maior.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
-      "category": "Experiência de marca",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-10",
-      "url": "https://fastcompanybrasil.com/tech/meta-experiencia-instagram-tvs-reels-stories-canais-personalizados/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/instagram-tv.jpg"
     },
     {
       "title": "Agency Scope aponta líderes de marketing e de agências mais admirados",
@@ -59,81 +114,26 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/renata-gomide-felipe-bartholomeu-cred-maquinadafoto-1280x8532-1.jpg"
     },
     {
-      "title": "Nvidia emite novos alertas sobre problemas que podem afetar seus negócios | Fast Company Brasil",
-      "original_title": "Nvidia emite novos alertas sobre problemas que podem afetar seus negócios | Fast Company Brasil",
-      "summary": "Nvidia reconhece novos desafios em mercados internacionais e admite que problemas internos podem afetar futuros resultados financeiros.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Fast Company Brasil",
+      "title": "The Best Campaigns This Week #173",
+      "original_title": "The Best Campaigns This Week #173",
+      "summary": "Your weekly hit of inspo from the universe of creative brand marketing",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Famous Campaigns",
       "published_date": "2026-12-10",
-      "url": "https://fastcompanybrasil.com/ia/nvidia-alertas-sobre-problemas-podem-afetar-negocios/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/NVIDIA-alerta.jpg"
+      "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-173",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!hFi2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F839ce422-5cb3-4ead-96ee-bc88701d8997_4317x2878.webp"
     },
     {
-      "title": "Miro: o que é, preços e como usar o quadro colaborativo com IA",
-      "original_title": "Miro: o que é, preços e como usar o quadro colaborativo com IA",
-      "summary": "Guia da Miro: quadro online com IA para equipes. Veja planos, preços em dólar, limites do plano grátis e como começar.",
+      "title": "— E AÍ, CURTIU?",
+      "original_title": "— E AÍ, CURTIU?",
+      "summary": "A matéria aborda “— E AÍ, CURTIU?”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
-      "source": "Update or Die!",
+      "source": "Float Vibes",
       "published_date": "2026-12-10",
-      "url": "https://updateordie.com/2026/12/10/miro-o-que-e-precos-como-usar/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/brainstorming_session_miro_board.webp"
-    },
-    {
-      "title": "Scout Bike Alarm & Finder - COOL HUNTING®",
-      "original_title": "Scout Bike Alarm & Finder - COOL HUNTING®",
-      "summary": "If you’ve lived through bike theft (as we have), you know it’s not something you want to go through again. Knog’s Scout alarm and tracker can mitigate that possibility.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-10",
-      "url": "https://coolhunting.com/buy/scout-bike-alarm-finder/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/knog_scout_bike_12998_feature_3.png"
-    },
-    {
-      "title": "Marcel Dzama Invites Miami Into a Surreal Lunar World - COOL HUNTING®",
-      "original_title": "Marcel Dzama Invites Miami Into a Surreal Lunar World - COOL HUNTING®",
-      "summary": "The Moon has a mouth, and it’s inviting you in. For “Who Loves the Moon?,” a new immersive installation by Marcel Dzama, the celestial body becomes an oversized architectural portal, it…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-10",
-      "url": "https://coolhunting.com/culture/marcel-dzama-invites-miami-into-a-surreal-lunar-world/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Who-Loves-the-Moon-by-Marcel-Dzama_Capital-One-and-The-Cultivist-2026_29-scaled.jpg"
-    },
-    {
-      "title": "Orçamento de marketing 2027: como prever investimentos",
-      "original_title": "Orçamento de marketing 2027: como prever investimentos",
-      "summary": "Como montar o orçamento de marketing 2027 a partir das escolhas do negócio, justificar o investimento em branding e preparar um bom briefing de proposta.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Ana Couto",
-      "published_date": "2026-12-09",
-      "url": "https://anacouto.com.br/artigos/2026/12/09/orcamento-de-marketing-2027-investimento-em-branding/",
-      "image_url": "https://anacouto.com.br/wp-content/uploads/2026/12/cropped-artigo_ac_001-scaled-1-2048x1074.png"
-    },
-    {
-      "title": "Canva troca Agente de IA e lança o Cora",
-      "original_title": "Canva troca Agente de IA e lança o Cora",
-      "summary": "O novo agente do Canva monta folhetos, posts, landing pages e e-mails numa só conversa, usa templates de designers e, segundo a empresa, custa mais de 90% menos para entregar.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Update or Die!",
-      "published_date": "2026-12-09",
-      "url": "https://updateordie.com/2026/12/09/canva-lanca-cora-agente-de-ia-que-cria-campanhas/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/canva-cora-meet-cora-rosa.jpg"
-    },
-    {
-      "title": "Links do Ep. #393 - RESUMIDO",
-      "original_title": "Links do Ep. #393 - RESUMIDO",
-      "summary": "A matéria aborda “Links do Ep. #393 - RESUMIDO”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Resumido",
-      "published_date": "2026-12-08",
-      "url": "https://resumido.cc/2026/12/08/links-do-ep-393/",
-      "image_url": ""
+      "url": "https://floatvibes.substack.com/p/e-ai-curtiu",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!UuyZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c3ab8c6-c704-424a-bebe-571284bb46d0_1800x1013.jpeg"
     }
   ]
 }
