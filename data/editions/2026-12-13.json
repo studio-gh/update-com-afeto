@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-13",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-07",
+  "window_end": "2026-12-13",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Criatividade",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Estratégia & negócios",
+      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://fastcompanybrasil.com/worklife/bem-estar/menos-telas-mais-experiencias-comportamento-deve-ganhar-forca-2027/",
+  "stories": [
+    {
+      "title": "Menos telas, mais experiências: o comportamento que deve ganhar força em 2027 | Fast Company Brasil",
+      "original_title": "Menos telas, mais experiências: o comportamento que deve ganhar força em 2027 | Fast Company Brasil",
+      "summary": "Relatório Pinterest Predicts reúne 21 tendências que devem influenciar moda, beleza, decoração, gastronomia e comportamento no próximo ano.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-13",
+      "url": "https://fastcompanybrasil.com/worklife/bem-estar/menos-telas-mais-experiencias-comportamento-deve-ganhar-forca-2027/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/estetica-2027.jpg"
+    },
+    {
+      "title": "A geração Z adotou hábitos de vó. E isso dá negócio | Fast Company Brasil",
+      "original_title": "A geração Z adotou hábitos de vó. E isso dá negócio | Fast Company Brasil",
+      "summary": "Inspirados no estilo de vida das avós, jovens redescobrem tricô, costura, jardinagem e outras atividades manuais.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-12",
+      "url": "https://fastcompanybrasil.com/money/a-geracao-z-adotou-habitos-de-vo-e-isso-da-negocio/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/moda_jovens_retro.jpg"
+    },
+    {
+      "title": "SATISFAÇÃO, finalmente • refs do episódio",
+      "original_title": "SATISFAÇÃO, finalmente • refs do episódio",
+      "summary": "A matéria aborda “SATISFAÇÃO, finalmente • refs do episódio”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Float Vibes",
+      "published_date": "2026-12-12",
+      "url": "https://floatvibes.substack.com/p/satisfacao-finalmente-refs-do-episodio",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!HNxj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc05a31fa-5d98-481a-8838-f84d8ef8ae5a_1080x1080.png"
+    },
+    {
+      "title": "Holiday Gift Guide 2026: Outdoor Gear - COOL HUNTING®",
+      "original_title": "Holiday Gift Guide 2026: Outdoor Gear - COOL HUNTING®",
+      "summary": "In an increasingly digital and tech-driven world, there’s something to be said about carving out time to reconnect with the outdoors. For land dwellers and snow lovers alike, here’s som…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-11",
+      "url": "https://coolhunting.com/design/holiday-gift-guide-2026-outdoor-gear/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/String-Ridge-VST-2.5-Photographer-Noah-Wetzel-9_15954646385932786324.jpg"
+    },
+    {
+      "title": "13 Art and Design Discoveries From Miami Art Week 2026 - COOL HUNTING®",
+      "original_title": "13 Art and Design Discoveries From Miami Art Week 2026 - COOL HUNTING®",
+      "summary": "Each December, Miami becomes a global gathering place for some of the most compelling voices in contemporary art and design, and while the fairs anchor the week’s programming, some of our favorite …",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-11",
+      "url": "https://coolhunting.com/culture/13-art-and-design-discoveries-from-miami-art-week-2026/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Objects-of-common-interest-for-MDD-Photo-by-Robin-Hill-c-lo-res-6.jpg"
+    },
+    {
+      "title": "Folha de S.Paulo entrega conta de publicidade à Lola\\TBWA",
+      "original_title": "Folha de S.Paulo entrega conta de publicidade à Lola\\TBWA",
+      "summary": "Agência LolaTBWA terá a missão de cuidar do posicionamento institucional da Folha e de conduzir as campanhas publicitárias",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-10",
+      "url": "https://www.meioemensagem.com.br/comunicacao/folha-de-s-paulo-entrega-conta-de-publicidade-a-lolatbwa",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Folha-Lola-credito-Divulgacao.jpg"
+    },
+    {
+      "title": "Agency Scope aponta líderes de marketing e de agências mais admirados",
+      "original_title": "Agency Scope aponta líderes de marketing e de agências mais admirados",
+      "summary": "Recém-concluída, a 11a edição do relatório bianual Agency Scope, da Scopen, aponta os profissionais mais admirados do mercado brasileiro de comunicação e",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-10",
+      "url": "https://www.meioemensagem.com.br/comunicacao/agency-scope-aponta-lideres-de-marketing-e-de-agencias-mais-admirados",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/renata-gomide-felipe-bartholomeu-cred-maquinadafoto-1280x8532-1.jpg"
+    },
+    {
+      "title": "The Best Campaigns This Week #173",
+      "original_title": "The Best Campaigns This Week #173",
+      "summary": "Your weekly hit of inspo from the universe of creative brand marketing",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Famous Campaigns",
+      "published_date": "2026-12-10",
+      "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-173",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!hFi2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F839ce422-5cb3-4ead-96ee-bc88701d8997_4317x2878.webp"
+    },
+    {
+      "title": "— E AÍ, CURTIU?",
+      "original_title": "— E AÍ, CURTIU?",
+      "summary": "A matéria aborda “— E AÍ, CURTIU?”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Float Vibes",
+      "published_date": "2026-12-10",
+      "url": "https://floatvibes.substack.com/p/e-ai-curtiu",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!UuyZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c3ab8c6-c704-424a-bebe-571284bb46d0_1800x1013.jpeg"
+    },
+    {
+      "title": "Links do Ep. #393 - RESUMIDO",
+      "original_title": "Links do Ep. #393 - RESUMIDO",
+      "summary": "A matéria aborda “Links do Ep. #393 - RESUMIDO”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Resumido",
+      "published_date": "2026-12-08",
+      "url": "https://resumido.cc/2026/12/08/links-do-ep-393/",
+      "image_url": ""
+    }
+  ]
+}

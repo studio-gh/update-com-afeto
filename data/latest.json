@@ -1,9 +1,9 @@
 {
-  "edition_date": "2026-12-12",
+  "edition_date": "2026-12-13",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-06",
-  "window_end": "2026-12-12",
+  "window_start": "2026-12-07",
+  "window_end": "2026-12-13",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
@@ -18,23 +18,23 @@
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Comportamento",
-      "description": "1 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://www.meioemensagem.com.br/comunicacao/folha-de-s-paulo-entrega-conta-de-publicidade-a-lolatbwa",
+  "lead_url": "https://fastcompanybrasil.com/worklife/bem-estar/menos-telas-mais-experiencias-comportamento-deve-ganhar-forca-2027/",
   "stories": [
     {
-      "title": "Sicoob estreia curta animado sobre conexão humana",
-      "original_title": "Sicoob estreia curta animado sobre conexão humana",
-      "summary": "Em parceria com o Grupo Dreamers, \"O Encontro\" acompanha um robô que descobre nas pessoas o que a tecnologia sozinha não consegue oferecer.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
-      "source": "Update or Die!",
-      "published_date": "2026-12-12",
-      "url": "https://updateordie.com/2026/12/12/sicoob-estreia-curta-animado-sobre-conexao-humana/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-15.jpg"
+      "title": "Menos telas, mais experiências: o comportamento que deve ganhar força em 2027 | Fast Company Brasil",
+      "original_title": "Menos telas, mais experiências: o comportamento que deve ganhar força em 2027 | Fast Company Brasil",
+      "summary": "Relatório Pinterest Predicts reúne 21 tendências que devem influenciar moda, beleza, decoração, gastronomia e comportamento no próximo ano.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-13",
+      "url": "https://fastcompanybrasil.com/worklife/bem-estar/menos-telas-mais-experiencias-comportamento-deve-ganhar-forca-2027/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/estetica-2027.jpg"
     },
     {
       "title": "A geração Z adotou hábitos de vó. E isso dá negócio | Fast Company Brasil",
@@ -48,26 +48,15 @@
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/moda_jovens_retro.jpg"
     },
     {
-      "title": "Natal de verão em Viña del Mar",
-      "original_title": "Natal de verão em Viña del Mar",
-      "summary": "Puerto Chile e Mall Marina propõem um Natal latino-americano com cara de verão: uma animação que troca neve e lareiras por praias, ruas e marcos da Cidade Jardim.",
+      "title": "SATISFAÇÃO, finalmente • refs do episódio",
+      "original_title": "SATISFAÇÃO, finalmente • refs do episódio",
+      "summary": "A matéria aborda “SATISFAÇÃO, finalmente • refs do episódio”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
-      "source": "Update or Die!",
+      "source": "Float Vibes",
       "published_date": "2026-12-12",
-      "url": "https://updateordie.com/2026/12/12/natal-de-verao-em-vina-del-mar/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-14.jpg"
-    },
-    {
-      "title": "Quando o chefe ajuda tanto que atrapalha | Fast Company Brasil",
-      "original_title": "Quando o chefe ajuda tanto que atrapalha | Fast Company Brasil",
-      "summary": "Estudo mostra como líderes bem-intencionados podem estimular o excesso de trabalho entre funcionários perfeccionistas.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-12",
-      "url": "https://fastcompanybrasil.com/worklife/quando-o-chefe-ajuda-tanto-que-atrapalha/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/cansaco_excesso-de-tarefas.jpg"
+      "url": "https://floatvibes.substack.com/p/satisfacao-finalmente-refs-do-episodio",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!HNxj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc05a31fa-5d98-481a-8838-f84d8ef8ae5a_1080x1080.png"
     },
     {
       "title": "Holiday Gift Guide 2026: Outdoor Gear - COOL HUNTING®",
@@ -114,15 +103,26 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/renata-gomide-felipe-bartholomeu-cred-maquinadafoto-1280x8532-1.jpg"
     },
     {
-      "title": "Orçamento de marketing 2027: como prever investimentos",
-      "original_title": "Orçamento de marketing 2027: como prever investimentos",
-      "summary": "Como montar o orçamento de marketing 2027 a partir das escolhas do negócio, justificar o investimento em branding e preparar um bom briefing de proposta.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Ana Couto",
-      "published_date": "2026-12-09",
-      "url": "https://anacouto.com.br/artigos/2026/12/09/orcamento-de-marketing-2027-investimento-em-branding/",
-      "image_url": "https://anacouto.com.br/wp-content/uploads/2026/12/cropped-artigo_ac_001-scaled-1-2048x1074.png"
+      "title": "The Best Campaigns This Week #173",
+      "original_title": "The Best Campaigns This Week #173",
+      "summary": "Your weekly hit of inspo from the universe of creative brand marketing",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Famous Campaigns",
+      "published_date": "2026-12-10",
+      "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-173",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!hFi2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F839ce422-5cb3-4ead-96ee-bc88701d8997_4317x2878.webp"
+    },
+    {
+      "title": "— E AÍ, CURTIU?",
+      "original_title": "— E AÍ, CURTIU?",
+      "summary": "A matéria aborda “— E AÍ, CURTIU?”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Float Vibes",
+      "published_date": "2026-12-10",
+      "url": "https://floatvibes.substack.com/p/e-ai-curtiu",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!UuyZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c3ab8c6-c704-424a-bebe-571284bb46d0_1800x1013.jpeg"
     },
     {
       "title": "Links do Ep. #393 - RESUMIDO",
