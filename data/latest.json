@@ -9,7 +9,7 @@
   "signals": [
     {
       "title": "Criatividade",
-      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
@@ -37,15 +37,37 @@
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/estetica-2027.jpg"
     },
     {
-      "title": "A geração Z adotou hábitos de vó. E isso dá negócio | Fast Company Brasil",
-      "original_title": "A geração Z adotou hábitos de vó. E isso dá negócio | Fast Company Brasil",
-      "summary": "Inspirados no estilo de vida das avós, jovens redescobrem tricô, costura, jardinagem e outras atividades manuais.",
+      "title": "A Steam está recebendo uma enxurrada de jogos feitos com IA | Fast Company Brasil",
+      "original_title": "A Steam está recebendo uma enxurrada de jogos feitos com IA | Fast Company Brasil",
+      "summary": "Crescimento acelerado de títulos e inscrições levou a Valve a cancelar uma das principais vitrines para desenvolvedores independentes.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
       "category": "Estratégia & negócios",
       "source": "Fast Company Brasil",
+      "published_date": "2026-12-13",
+      "url": "https://fastcompanybrasil.com/games/a-steam-esta-recebendo-uma-enxurrada-de-jogos-feitos-com-ia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Steam-plataforma-de-games.jpg"
+    },
+    {
+      "title": "Sicoob estreia curta animado sobre conexão humana",
+      "original_title": "Sicoob estreia curta animado sobre conexão humana",
+      "summary": "Em parceria com o Grupo Dreamers, \"O Encontro\" acompanha um robô que descobre nas pessoas o que a tecnologia sozinha não consegue oferecer.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Update or Die!",
       "published_date": "2026-12-12",
-      "url": "https://fastcompanybrasil.com/money/a-geracao-z-adotou-habitos-de-vo-e-isso-da-negocio/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/moda_jovens_retro.jpg"
+      "url": "https://updateordie.com/2026/12/12/sicoob-estreia-curta-animado-sobre-conexao-humana/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-15.jpg"
+    },
+    {
+      "title": "Natal de verão em Viña del Mar",
+      "original_title": "Natal de verão em Viña del Mar",
+      "summary": "Puerto Chile e Mall Marina propõem um Natal latino-americano com cara de verão: uma animação que troca neve e lareiras por praias, ruas e marcos da Cidade Jardim.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-12",
+      "url": "https://updateordie.com/2026/12/12/natal-de-verao-em-vina-del-mar/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-14.jpg"
     },
     {
       "title": "SATISFAÇÃO, finalmente • refs do episódio",
@@ -112,28 +134,6 @@
       "published_date": "2026-12-10",
       "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-173",
       "image_url": "https://substackcdn.com/image/fetch/$s_!hFi2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F839ce422-5cb3-4ead-96ee-bc88701d8997_4317x2878.webp"
-    },
-    {
-      "title": "— E AÍ, CURTIU?",
-      "original_title": "— E AÍ, CURTIU?",
-      "summary": "A matéria aborda “— E AÍ, CURTIU?”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Float Vibes",
-      "published_date": "2026-12-10",
-      "url": "https://floatvibes.substack.com/p/e-ai-curtiu",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!UuyZ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c3ab8c6-c704-424a-bebe-571284bb46d0_1800x1013.jpeg"
-    },
-    {
-      "title": "Links do Ep. #393 - RESUMIDO",
-      "original_title": "Links do Ep. #393 - RESUMIDO",
-      "summary": "A matéria aborda “Links do Ep. #393 - RESUMIDO”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Resumido",
-      "published_date": "2026-12-08",
-      "url": "https://resumido.cc/2026/12/08/links-do-ep-393/",
-      "image_url": ""
     }
   ]
 }
