@@ -2,7 +2,7 @@
 """Zero-cost edition builder: RSS discovery + original-page validation; no paid AI API."""
 import json, os, re, sys, time, html
 from datetime import date, datetime, timedelta, timezone
-from urllib.parse import urlparse, urljoin, quote_plus
+from urllib.parse import urlparse, urljoin, quote_plus, parse_qs
 from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
@@ -131,7 +131,7 @@ def parse_feed(feed_url, source):
         root = ET.fromstring(r.content)
         for node in root.findall(".//item"):
             title = clean_text(node.findtext("title"))
-            link = clean_text(node.findtext("link"))
+            link = direct_article_url(clean_text(node.findtext("link")))
             desc = clean_text(node.findtext("description"))
             pub = parse_date(node.findtext("pubDate"))
             if not pub:
@@ -145,7 +145,7 @@ def parse_feed(feed_url, source):
         for node in root.findall(".//{http://www.w3.org/2005/Atom}entry"):
             title = clean_text(node.findtext("{http://www.w3.org/2005/Atom}title"))
             link_el = node.find("{http://www.w3.org/2005/Atom}link")
-            link = link_el.get("href") if link_el is not None else ""
+            link = direct_article_url(link_el.get("href") if link_el is not None else "")
             rawdate = node.findtext("{http://www.w3.org/2005/Atom}published") or node.findtext("{http://www.w3.org/2005/Atom}updated")
             pub = parse_date(rawdate)
             summary = node.findtext("{http://www.w3.org/2005/Atom}summary") or node.findtext("{http://www.w3.org/2005/Atom}content") or ""
@@ -155,20 +155,28 @@ def parse_feed(feed_url, source):
         return items
     return items
 
-def google_news_feeds(source):
+def direct_article_url(url):
+    parsed = urlparse(url)
+    if host(url) in ("bing.com", "www.bing.com") and parsed.path.rstrip("/").endswith("/news/apiclick.aspx"):
+        destination = parse_qs(parsed.query).get("url", [""])[0].strip()
+        target = urlparse(destination)
+        if target.scheme in ("http", "https") and target.hostname:
+            return destination
+        return ""
+    return url
+
+def bing_news_feeds(source):
     domain = host(source["url"])
-    # Several focused queries improve coverage for sources with weak/no public RSS.
-    # Keep every query restricted to the approved source domain and the 7-day window.
     topics = [
-        '"campanha" OR "campaign" OR publicidade OR advertising',
-        'marca OR branding OR marketing OR comunicação',
-        'consumidor OR comportamento OR cultura OR tendência',
-        'experiência OR ativação OR criatividade OR design',
+        "(campanha OR campaign OR publicidade OR advertising)",
+        "(marca OR brand OR branding OR marketing)",
+        "(consumidor OR consumer OR comportamento OR culture OR trend)",
+        "(experiência OR experience OR ativação OR activation OR creativity OR design)",
     ]
     feeds = []
     for topic in topics:
-        query = quote_plus(f"site:{domain} after:{MIN_DATE.isoformat()} ({topic})")
-        feeds.append(f"https://news.google.com/rss/search?q={query}&hl=pt-BR&gl=BR&ceid=BR:pt-419")
+        query = quote_plus(f"site:{domain} {topic}")
+        feeds.append(f"https://www.bing.com/news/search?q={query}&format=rss")
     return feeds
 
 def category_for(text):
@@ -204,9 +212,9 @@ def discover_candidates(sources):
         source_items = []
         for feed in feed_urls[:4]:
             source_items.extend(parse_feed(feed, source))
-        # Free fallback: multiple topical Google News RSS queries, restricted to
+        # Free fallback: multiple topical Bing News RSS queries, restricted to
         # each approved domain. This is discovery only; original pages are validated below.
-        for search_feed in google_news_feeds(source):
+        for search_feed in bing_news_feeds(source):
             source_items.extend(parse_feed(search_feed, source))
         seen = set()
         for item in source_items:
