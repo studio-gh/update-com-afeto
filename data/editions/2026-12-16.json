@@ -9,131 +9,131 @@
   "signals": [
     {
       "title": "Campanhas",
-      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Criatividade",
-      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "7 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Branding",
-      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Repertório em movimento",
+      "description": "Acompanhe as publicações originais para identificar exemplos e ideias aplicáveis à comunicação.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://fastcompanybrasil.com/money/fast-company-escolhe-as-marcas-que-importam-de-2026/",
+  "lead_url": "https://propmark.com.br/artigos/em-um-natal-cheio-de-marcas-a-sua-precisa-ser-a-estrela/",
   "stories": [
     {
-      "title": "BR Media integra mídia e ações com creators para potencializar resultados",
-      "original_title": "BR Media integra mídia e ações com creators para potencializar resultados",
-      "summary": "Com o propósito de compreender o poder das pessoas na sua capacidade de construção de histórias com as marcas anunciantes, que elas consomem no seu dia a dia, a BR Media, marca do Publicis Groupe, ao longo dos seus 15 anos de atividades, tem buscado evoluir essa transformação que, no final das contas, tem como foco a oferta de soluções efetivas para os seus clientes. Como esclarece o presidente da empresa, o executivo Thiago Bispo, ness…",
+      "title": "Em um Natal cheio de marcas, a sua precisa ser a estrela",
+      "original_title": "Em um Natal cheio de marcas, a sua precisa ser a estrela",
+      "summary": "Todo fim de ano, a publicidade brasileira parece gravar o mesmo filme. A família se reúne em volta da mesa, as luzes quentes se acendem, alguém chega de surpresa e todos se abraçam.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "propmark",
-      "published_date": "2026-12-15",
-      "url": "https://propmark.com.br/mercado/br-media-integra-midia-e-acoes-com-creators-para-potencializar-resultados/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Thiago-Bispo-2026-scaled-e1784225228453-1536x1026-1.jpg"
+      "published_date": "2026-12-16",
+      "url": "https://propmark.com.br/artigos/em-um-natal-cheio-de-marcas-a-sua-precisa-ser-a-estrela/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Miguel-Vils_Kantar_credito-arquivo-pessoal-e1797445676158.png"
     },
     {
-      "title": "Fast Company escolhe as Marcas que Importam de 2026 | Fast Company Brasil",
-      "original_title": "Fast Company escolhe as Marcas que Importam de 2026 | Fast Company Brasil",
-      "summary": "Campanhas inovadoras, impacto comercial e capacidade de influenciar a cultura estão entre os critérios para escolher as marcas de destaque.",
+      "title": "O Espaço é Seu - Clube de Criação",
+      "original_title": "O Espaço é Seu - Clube de Criação",
+      "summary": "No social, hoje, quase tudo é possível. Uma marca pode ampliar alcance, estimular buscas, mobilizar creators, convidar o público a participar e vender, sem que o consumidor saia do aplicativo.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-15",
-      "url": "https://fastcompanybrasil.com/money/fast-company-escolhe-as-marcas-que-importam-de-2026/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Marcas-que-Importam-2026.jpg"
+      "source": "Clube de Criação",
+      "published_date": "2026-12-16",
+      "url": "https://clubedecriacao.com.br/ultimas/o-espaco-e-seu-799/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/AlessandraSantana_CEO_W3haus1-scaled.jpg"
     },
     {
-      "title": "Pessoas comuns encontram nova oportunidade de trabalho na criação de conteúdo | Fast Company Brasil",
-      "original_title": "Pessoas comuns encontram nova oportunidade de trabalho na criação de conteúdo | Fast Company Brasil",
-      "summary": "Mercado de conteúdo para marcas ganha espaço nas estratégias digitais e cria oportunidades para quem deseja trabalhar com produção de vídeos.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-15",
-      "url": "https://fastcompanybrasil.com/worklife/pessoas-comuns-nova-oportunidade-trabalho-criacao-conteudo/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/pikko-criador.jpg"
-    },
-    {
-      "title": "Jade Picon é estrela de campanha global da Adidas",
-      "original_title": "Jade Picon é estrela de campanha global da Adidas",
-      "summary": "Embaixadora da marca desde 2021, a empresária dá continuidade à parceria e amplia sua presença no universo esportivo",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-15",
-      "url": "https://www.meioemensagem.com.br/comunicacao/jade-picon-estrela-campanha-global-da-adidas",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Desing-site-Meio-Mensagem-33.jpg"
-    },
-    {
-      "title": "Como a cultura se torna ativo estratégico para marcas em 2027",
-      "original_title": "Como a cultura se torna ativo estratégico para marcas em 2027",
-      "summary": "Se, nos últimos anos, parte das estratégias de comunicação das marcas nas redes sociais esteve concentrada na capacidade de viralizar conteúdos, para",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-15",
-      "url": "https://www.meioemensagem.com.br/comunicacao/como-a-cultura-se-torna-ativo-estrategico-para-marcas-em-2027",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2025/07/1280x852-grupo-pessoas-cred-davideangelini-shutterstock-2244270965.jpg"
-    },
-    {
-      "title": "Havaianas celebra brasilidade em campanha de verão criada pela Galeria",
-      "original_title": "Havaianas celebra brasilidade em campanha de verão criada pela Galeria",
-      "summary": "Com o conceito “Pares Originais do Brasil”, marca transforma hábitos e tradições nacionais em uma narrativa musical bem-humorada",
+      "title": "E se os CMOs atuassem mais como VCs?",
+      "original_title": "E se os CMOs atuassem mais como VCs?",
+      "summary": "Vamos começar pelo desconfortável. Apostar alto em poucas ideias grandes exige acreditar que temos todas as informações, que todas estão corretas, que o time é o ideal e que o clima econômico e social vai colaborar justamente na semana do lançamento.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "propmark",
-      "published_date": "2026-12-15",
-      "url": "https://propmark.com.br/anunciantes/havaianas-celebra-brasilidade-em-campanha-de-verao-criada-pela-galeria/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/11/HAVAIANAS_PARES_ORIGINAIS_007_261119.webp"
+      "published_date": "2026-12-16",
+      "url": "https://propmark.com.br/artigos/e-se-os-cmos-atuassem-mais-como-vcs/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Henrique_Moraes-1.webp"
     },
     {
-      "title": "Sea Shepherd transforma a ceia de fim de ano num banquete grotesco contra a pesca industrial",
-      "original_title": "Sea Shepherd transforma a ceia de fim de ano num banquete grotesco contra a pesca industrial",
-      "summary": "Produzido pela Hamlet, o filme mostra 14 convidados elegantes devorando frutos do mar crus num jantar de gala",
+      "title": "Marcas que Importam: conheça os CMOs do ano | Fast Company Brasil",
+      "original_title": "Marcas que Importam: conheça os CMOs do ano | Fast Company Brasil",
+      "summary": "A Fast Company aponta os executivos de marketing que conduziram suas marcas de maneira a capturar o espírito do momento.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-16",
+      "url": "https://fastcompanybrasil.com/money/marcas-que-importam-conheca-os-cmos-do-ano/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Marketing_vencedor_CMO.jpg"
+    },
+    {
+      "title": "O detalhe que mudou na identidade visual da Coca-Cola | Fast Company Brasil",
+      "original_title": "O detalhe que mudou na identidade visual da Coca-Cola | Fast Company Brasil",
+      "summary": "Nova identidade resgata símbolo criado em 1969 para reforçar a consistência da marca em produtos, campanhas e mercados globais.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
-      "source": "B9",
-      "published_date": "2026-12-15",
-      "url": "https://www.b9.com.br/sea-shepherd-the-big-feast-banquete-sobrepesca-hamlet/",
-      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/big-feast-sea-sheperd.jpg"
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-16",
+      "url": "https://fastcompanybrasil.com/design/o-detalhe-que-mudou-na-identidade-visual-da-coca-cola/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Coca-Cola_identidade-visual_2026.jpg"
     },
     {
-      "title": "Racionais MC's lançam game para quem quiser ouvir o novo EP antes de todo mundo",
-      "original_title": "Racionais MC's lançam game para quem quiser ouvir o novo EP antes de todo mundo",
-      "summary": "Criado pela Wieden+Kennedy com a Boogie Naipe, \"Terra de Ninguém\" é um jogo gratuito em que cada fase vencida libera trechos de faixas e clipes inéditos",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "B9",
-      "published_date": "2026-12-15",
-      "url": "https://www.b9.com.br/racionais-mcs-terra-de-ninguem-game-ep-wieden-kennedy/",
-      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/JOGO-1.png"
+      "title": "Os 10 principais fatos de Marketing do ano de 2026",
+      "original_title": "Os 10 principais fatos de Marketing do ano de 2026",
+      "summary": "Proibição das bets no Brasil, eleição com polarização e virada histórica e ascensão de novos hábitos de consumo marcaram o período",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-16",
+      "url": "https://www.meioemensagem.com.br/marketing/os-10-principais-fatos-de-marketing-do-ano-de-2026",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/mosaico-fatos-foto-correta.jpg"
     },
     {
-      "title": "Marta: cinebiografia ganha trailer e cartaz oficiais",
-      "original_title": "Marta: cinebiografia ganha trailer e cartaz oficiais",
-      "summary": "Dirigido por Andrucha Waddington, o longa sobre a camisa 10 chega aos cinemas em abril de 2027, com Alice Carvalho e Ieda Santana no papel de Marta.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
+      "title": "Uber junta Mariah Carey e Papai Noel em campanha",
+      "original_title": "Uber junta Mariah Carey e Papai Noel em campanha",
+      "summary": "Criada por Mother New York e dirigida pela Traktor, da Stink Films, a campanha de fim de ano da Uber usa humor e dois ícones do Natal para vender o serviço de entregas no mesmo dia.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
       "source": "Update or Die!",
-      "published_date": "2026-12-15",
-      "url": "https://updateordie.com/2026/12/15/marta-cinebiografia-ganha-trailer-e-cartaz-oficiais/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-23.jpg"
+      "published_date": "2026-12-16",
+      "url": "https://updateordie.com/2026/12/16/uber-junta-mariah-carey-e-papai-noel-em-campanha/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/santa-claus-with-fur-coat.webp"
     },
     {
-      "title": "Quando a maioria escolhe o veneno: a lição de Sócrates",
-      "original_title": "Quando a maioria escolhe o veneno: a lição de Sócrates",
-      "summary": "Se você precisasse de uma cirurgia de coração, colocaria o tipo de procedimento em votação no WhatsApp da…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
+      "title": "Suba lança outro spin-off, dessa vez focado em tecnologia",
+      "original_title": "Suba lança outro spin-off, dessa vez focado em tecnologia",
+      "summary": "Empresa, que atende a marcas como Amanco e a agências como AlmapBBDO representa 17% do faturamento da companhia",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-16",
+      "url": "https://www.meioemensagem.com.br/comunicacao/suba-lanca-outro-spin-off-dessa-vez-focado-em-tecnologia",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/FabianaBruno-MailsonDutra-Suba-cred-divulgacao-1280x852-1.jpg"
+    },
+    {
+      "title": "2027 com mais conversas - Clube de Criação",
+      "original_title": "2027 com mais conversas - Clube de Criação",
+      "summary": "A partir do conceito “Conversar é o que nos torna melhores”, o Itaú Unibanco apresenta campanha de fim de ano, criada pela Africa Creative, e que convida os brasileiros a valorizar o poder do diálogo. O comercial (assista abaixo), que chegou à telinha nesta terça-feira (15), reúne, pela primeira vez, a atriz Fernanda Montenegro e a […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-16",
+      "url": "https://clubedecriacao.com.br/ultimas/por-um-2027-com-mais-conversas/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/3-8.png"
+    },
+    {
+      "title": "Mercado Livre e Johnnie Walker lançam “Os melhores brindes estão chegando”",
+      "original_title": "Mercado Livre e Johnnie Walker lançam “Os melhores brindes estão chegando”",
+      "summary": "O Mercado Livre e a Johnnie Walker lançaram “Os melhores brindes estão chegando”, primeira Flagship Campaign do Mercado Ads. No filme, as celebrações acontecem dentro das vans amarelas do marketplace, até a entrega de uma caixa com Black Label.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
       "source": "Update or Die!",
-      "published_date": "2026-12-15",
-      "url": "https://updateordie.com/2026/12/15/quando-a-maioria-escolhe-o-veneno-a-licao-de-socrates/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/10/ancient_greek_philosophy_discussion.webp"
+      "published_date": "2026-12-16",
+      "url": "https://updateordie.com/2026/12/16/mercado-livre-johnnie-walker-os-melhores-brindes-estao-chegando/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/mercado-livre-johnnie-walker-os-melhores-brindes-estao-chegando.webp"
     }
   ]
 }
