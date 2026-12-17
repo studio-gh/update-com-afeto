@@ -1,9 +1,9 @@
 {
-  "edition_date": "2026-12-16",
+  "edition_date": "2026-12-17",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-10",
-  "window_end": "2026-12-16",
+  "window_start": "2026-12-11",
+  "window_end": "2026-12-17",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
@@ -14,17 +14,94 @@
     },
     {
       "title": "Branding",
-      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "1 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Repertório em movimento",
-      "description": "Acompanhe as publicações originais para identificar exemplos e ideias aplicáveis à comunicação.",
+      "title": "Cultura digital",
+      "description": "1 matéria(s) desta edição exploram cultura digital. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://propmark.com.br/artigos/em-um-natal-cheio-de-marcas-a-sua-precisa-ser-a-estrela/",
+  "lead_url": "https://propmark.com.br/mercado/reinvencao-incrementa-o-discurso-dos-profissionais-das-agencias-e-marcas-no-q3/",
   "stories": [
+    {
+      "title": "Retrospectiva 2026: Reinvenção incrementa o discurso dos profissionais das agências e marcas no Q3",
+      "original_title": "Retrospectiva 2026: Reinvenção incrementa o discurso dos profissionais das agências e marcas no Q3",
+      "summary": "Fio condutor do período foi de incentivo à renovação de relações, novos territórios e métricas, mas sem perder foco da criatividade",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "propmark",
+      "published_date": "2026-12-17",
+      "url": "https://propmark.com.br/mercado/reinvencao-incrementa-o-discurso-dos-profissionais-das-agencias-e-marcas-no-q3/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/FIAT_2.png"
+    },
+    {
+      "title": "Beto Carrero World embala verão com Alok",
+      "original_title": "Beto Carrero World embala verão com Alok",
+      "summary": "Com R$ 12 milhões de investimento, a campanha 2026/2027 une filme publicitário, mídia em 42 praças e ativações no litoral catarinense, com trilha eletrônica que mira diferentes gerações.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-17",
+      "url": "https://updateordie.com/2026/12/17/beto-carrero-world-embala-verao-com-alok/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-30.jpg"
+    },
+    {
+      "title": "Como transformar um briefing em conceito visual com IA de imagens direto no navegador",
+      "original_title": "Como transformar um briefing em conceito visual com IA de imagens direto no navegador",
+      "summary": "Quem trabalha com criação, design, publicidade ou conteúdo conhece bem a rotina de segunda-feira de manhã: um briefing…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-17",
+      "url": "https://updateordie.com/2026/12/17/como-transformar-um-briefing-em-conceito-visual-com-ia-de-imagens-direto-no-navegador/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/01-prompt-generico-vs-estruturado-cafe.webp"
+    },
+    {
+      "title": "Em formato de trailers, filmes da OpenAI colocam ênfase nas ambições humanas",
+      "original_title": "Em formato de trailers, filmes da OpenAI colocam ênfase nas ambições humanas",
+      "summary": "Por Tim Nudd, do Ad Age A primeira grande campanha da OpenAI para o ChatGPT, lançada em 2025, apresentou comerciais que remetiam a créditos finais de",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-17",
+      "url": "https://www.meioemensagem.com.br/comunicacao/em-formato-de-trailers-filmes-da-openai-colocam-enfase-nas-ambicoes-humanas",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/ChatGPT_campanha_IsleofAny.jpg"
+    },
+    {
+      "title": "Usuários pedem mais segurança em anúncios, revela IAB Brasil",
+      "original_title": "Usuários pedem mais segurança em anúncios, revela IAB Brasil",
+      "summary": "Os brasileiros compreendem a importância da publicidade digital para manter a gratuidade de serviços no ambiente online. Apesar disso, 62% dos usuários de",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-17",
+      "url": "https://www.meioemensagem.com.br/midia/usuarios-pedem-mais-seguranca-em-anuncios-revela-iab-brasil",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/mulher-no-celular-cred-Coetzee-peopleimages.com-AdobeStock-1280X852.jpg"
+    },
+    {
+      "title": "Novo design de balde dá um banho de usabilidade e praticidade | Fast Company Brasil",
+      "original_title": "Novo design de balde dá um banho de usabilidade e praticidade | Fast Company Brasil",
+      "summary": "Com pá de lixo embutida, bandeja para tinta e bico para despejar líquidos, o MultiPail viralizou no Bluesky e esgotou na Amazon.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-17",
+      "url": "https://fastcompanybrasil.com/design/novo-design-de-balde-da-um-banho-de-usabilidade-e-praticidade/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/balde-azul_novo-design.jpg"
+    },
+    {
+      "title": "How Abercrombie & Fitch got real-life ‘Off Campus’ couple to play themselves in new holiday spot",
+      "original_title": "How Abercrombie & Fitch got real-life ‘Off Campus’ couple to play themselves in new holiday spot",
+      "summary": "Actors Mika Abdalla and Josh Heuston star in the new spot, which talent agency UTA helped put together.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Marketing Brew",
+      "published_date": "2026-12-17",
+      "url": "https://www.marketingbrew.com/stories/abercrombie-and-fitch-off-campus-couple-holiday-campaign",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-16/image-e66ca55c30e677cc3f82134c53d27c8dd48f8c7f-1500x1000-jpg/ANF_bothpropersize.jpg"
+    },
     {
       "title": "Em um Natal cheio de marcas, a sua precisa ser a estrela",
       "original_title": "Em um Natal cheio de marcas, a sua precisa ser a estrela",
@@ -48,28 +125,6 @@
       "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/AlessandraSantana_CEO_W3haus1-scaled.jpg"
     },
     {
-      "title": "E se os CMOs atuassem mais como VCs?",
-      "original_title": "E se os CMOs atuassem mais como VCs?",
-      "summary": "Vamos começar pelo desconfortável. Apostar alto em poucas ideias grandes exige acreditar que temos todas as informações, que todas estão corretas, que o time é o ideal e que o clima econômico e social vai colaborar justamente na semana do lançamento.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "propmark",
-      "published_date": "2026-12-16",
-      "url": "https://propmark.com.br/artigos/e-se-os-cmos-atuassem-mais-como-vcs/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Henrique_Moraes-1.webp"
-    },
-    {
-      "title": "Marcas que Importam: conheça os CMOs do ano | Fast Company Brasil",
-      "original_title": "Marcas que Importam: conheça os CMOs do ano | Fast Company Brasil",
-      "summary": "A Fast Company aponta os executivos de marketing que conduziram suas marcas de maneira a capturar o espírito do momento.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-16",
-      "url": "https://fastcompanybrasil.com/money/marcas-que-importam-conheca-os-cmos-do-ano/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Marketing_vencedor_CMO.jpg"
-    },
-    {
       "title": "O detalhe que mudou na identidade visual da Coca-Cola | Fast Company Brasil",
       "original_title": "O detalhe que mudou na identidade visual da Coca-Cola | Fast Company Brasil",
       "summary": "Nova identidade resgata símbolo criado em 1969 para reforçar a consistência da marca em produtos, campanhas e mercados globais.",
@@ -79,61 +134,6 @@
       "published_date": "2026-12-16",
       "url": "https://fastcompanybrasil.com/design/o-detalhe-que-mudou-na-identidade-visual-da-coca-cola/",
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Coca-Cola_identidade-visual_2026.jpg"
-    },
-    {
-      "title": "Os 10 principais fatos de Marketing do ano de 2026",
-      "original_title": "Os 10 principais fatos de Marketing do ano de 2026",
-      "summary": "Proibição das bets no Brasil, eleição com polarização e virada histórica e ascensão de novos hábitos de consumo marcaram o período",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-16",
-      "url": "https://www.meioemensagem.com.br/marketing/os-10-principais-fatos-de-marketing-do-ano-de-2026",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/mosaico-fatos-foto-correta.jpg"
-    },
-    {
-      "title": "Uber junta Mariah Carey e Papai Noel em campanha",
-      "original_title": "Uber junta Mariah Carey e Papai Noel em campanha",
-      "summary": "Criada por Mother New York e dirigida pela Traktor, da Stink Films, a campanha de fim de ano da Uber usa humor e dois ícones do Natal para vender o serviço de entregas no mesmo dia.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-12-16",
-      "url": "https://updateordie.com/2026/12/16/uber-junta-mariah-carey-e-papai-noel-em-campanha/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/santa-claus-with-fur-coat.webp"
-    },
-    {
-      "title": "Suba lança outro spin-off, dessa vez focado em tecnologia",
-      "original_title": "Suba lança outro spin-off, dessa vez focado em tecnologia",
-      "summary": "Empresa, que atende a marcas como Amanco e a agências como AlmapBBDO representa 17% do faturamento da companhia",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-16",
-      "url": "https://www.meioemensagem.com.br/comunicacao/suba-lanca-outro-spin-off-dessa-vez-focado-em-tecnologia",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/FabianaBruno-MailsonDutra-Suba-cred-divulgacao-1280x852-1.jpg"
-    },
-    {
-      "title": "2027 com mais conversas - Clube de Criação",
-      "original_title": "2027 com mais conversas - Clube de Criação",
-      "summary": "A partir do conceito “Conversar é o que nos torna melhores”, o Itaú Unibanco apresenta campanha de fim de ano, criada pela Africa Creative, e que convida os brasileiros a valorizar o poder do diálogo. O comercial (assista abaixo), que chegou à telinha nesta terça-feira (15), reúne, pela primeira vez, a atriz Fernanda Montenegro e a […]",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Clube de Criação",
-      "published_date": "2026-12-16",
-      "url": "https://clubedecriacao.com.br/ultimas/por-um-2027-com-mais-conversas/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/3-8.png"
-    },
-    {
-      "title": "Mercado Livre e Johnnie Walker lançam “Os melhores brindes estão chegando”",
-      "original_title": "Mercado Livre e Johnnie Walker lançam “Os melhores brindes estão chegando”",
-      "summary": "O Mercado Livre e a Johnnie Walker lançaram “Os melhores brindes estão chegando”, primeira Flagship Campaign do Mercado Ads. No filme, as celebrações acontecem dentro das vans amarelas do marketplace, até a entrega de uma caixa com Black Label.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-12-16",
-      "url": "https://updateordie.com/2026/12/16/mercado-livre-johnnie-walker-os-melhores-brindes-estao-chegando/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/mercado-livre-johnnie-walker-os-melhores-brindes-estao-chegando.webp"
     }
   ]
 }
