@@ -9,32 +9,54 @@
   "signals": [
     {
       "title": "Campanhas",
-      "description": "7 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "6 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Branding",
-      "description": "1 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Criatividade",
+      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Cultura digital",
-      "description": "1 matéria(s) desta edição exploram cultura digital. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Experiência de marca",
+      "description": "1 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://propmark.com.br/mercado/reinvencao-incrementa-o-discurso-dos-profissionais-das-agencias-e-marcas-no-q3/",
+  "lead_url": "https://propmark.com.br/anunciantes/hypera-pharma-leva-campanha-de-epocler-engov-e-estomazil-a-bares/",
   "stories": [
     {
-      "title": "Retrospectiva 2026: Reinvenção incrementa o discurso dos profissionais das agências e marcas no Q3",
-      "original_title": "Retrospectiva 2026: Reinvenção incrementa o discurso dos profissionais das agências e marcas no Q3",
-      "summary": "Fio condutor do período foi de incentivo à renovação de relações, novos territórios e métricas, mas sem perder foco da criatividade",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
+      "title": "Hypera Pharma leva campanha de Epocler, Engov e Estomazil a bares",
+      "original_title": "Hypera Pharma leva campanha de Epocler, Engov e Estomazil a bares",
+      "summary": "Criada pela Lola\\TBWA, ação surpreende consumidores na hora de pedir a conta e leva a experiência às redes sociais",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
       "source": "propmark",
       "published_date": "2026-12-17",
-      "url": "https://propmark.com.br/mercado/reinvencao-incrementa-o-discurso-dos-profissionais-das-agencias-e-marcas-no-q3/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/FIAT_2.png"
+      "url": "https://propmark.com.br/anunciantes/hypera-pharma-leva-campanha-de-epocler-engov-e-estomazil-a-bares/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Engov.webp"
+    },
+    {
+      "title": "Como usar o ChatGPT no marketing para produzir melhor",
+      "original_title": "Como usar o ChatGPT no marketing para produzir melhor",
+      "summary": "Testamos o ChatGPT em uma campanha fictícia para reorganizar prioridades, revisar conteúdos e lidar com mudanças de briefing sem criar mais trabalho.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-17",
+      "url": "https://fastcompanybrasil.com/fastco_works/chatgpt-marketing-campanhas/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/chatgpt-marketing-campanhas-producao-conteudo.jpg"
+    },
+    {
+      "title": "Publicis Brasil conquista conta da Movida após concorrência",
+      "original_title": "Publicis Brasil conquista conta da Movida após concorrência",
+      "summary": "Agência assume criação, estratégia, mídia e conteúdo a partir de janeiro de 2027; Arc ficará responsável por experiência e trade",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
+      "source": "propmark",
+      "published_date": "2026-12-17",
+      "url": "https://propmark.com.br/agencias/publicis-brasil-conquista-conta-da-movida-apos-concorrencia/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/IMG-20261217-WA0019.jpg"
     },
     {
       "title": "Beto Carrero World embala verão com Alok",
@@ -59,6 +81,17 @@
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/01-prompt-generico-vs-estruturado-cafe.webp"
     },
     {
+      "title": "Steam terá descontos em milhares de jogos durante promoção de Natal | Fast Company Brasil",
+      "original_title": "Steam terá descontos em milhares de jogos durante promoção de Natal | Fast Company Brasil",
+      "summary": "Promoção reúne ofertas de fim de ano e marca a abertura da votação que define os vencedores do Steam Awards 2026.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-17",
+      "url": "https://fastcompanybrasil.com/games/steam-descontos-milhares-jogos-durante-promocao-natal/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Steam-jogos.jpg"
+    },
+    {
       "title": "Em formato de trailers, filmes da OpenAI colocam ênfase nas ambições humanas",
       "original_title": "Em formato de trailers, filmes da OpenAI colocam ênfase nas ambições humanas",
       "summary": "Por Tim Nudd, do Ad Age A primeira grande campanha da OpenAI para o ChatGPT, lançada em 2025, apresentou comerciais que remetiam a créditos finais de",
@@ -81,59 +114,26 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/mulher-no-celular-cred-Coetzee-peopleimages.com-AdobeStock-1280X852.jpg"
     },
     {
-      "title": "Novo design de balde dá um banho de usabilidade e praticidade | Fast Company Brasil",
-      "original_title": "Novo design de balde dá um banho de usabilidade e praticidade | Fast Company Brasil",
-      "summary": "Com pá de lixo embutida, bandeja para tinta e bico para despejar líquidos, o MultiPail viralizou no Bluesky e esgotou na Amazon.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
-      "category": "Cultura digital",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-17",
-      "url": "https://fastcompanybrasil.com/design/novo-design-de-balde-da-um-banho-de-usabilidade-e-praticidade/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/balde-azul_novo-design.jpg"
-    },
-    {
-      "title": "How Abercrombie & Fitch got real-life ‘Off Campus’ couple to play themselves in new holiday spot",
-      "original_title": "How Abercrombie & Fitch got real-life ‘Off Campus’ couple to play themselves in new holiday spot",
-      "summary": "Actors Mika Abdalla and Josh Heuston star in the new spot, which talent agency UTA helped put together.",
+      "title": "Festival do Clube 2026 - Clube de Criação",
+      "original_title": "Festival do Clube 2026 - Clube de Criação",
+      "summary": "Criar um jingle ou uma assinatura sonora que o público reconheça em poucos segundos e que desperte uma conexão emocional exige muito trabalho, pesquisa, talento e criatividade. Esse foi um dos pontos centrais da conversa entre os produtores musicais Emílio Carrera, Janecy Nascimento, Thomas Roth e Zé Godoy, no painel “É chiclete que fala?",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
-      "source": "Marketing Brew",
-      "published_date": "2026-12-17",
-      "url": "https://www.marketingbrew.com/stories/abercrombie-and-fitch-off-campus-couple-holiday-campaign",
-      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-16/image-e66ca55c30e677cc3f82134c53d27c8dd48f8c7f-1500x1000-jpg/ANF_bothpropersize.jpg"
-    },
-    {
-      "title": "Em um Natal cheio de marcas, a sua precisa ser a estrela",
-      "original_title": "Em um Natal cheio de marcas, a sua precisa ser a estrela",
-      "summary": "Todo fim de ano, a publicidade brasileira parece gravar o mesmo filme. A família se reúne em volta da mesa, as luzes quentes se acendem, alguém chega de surpresa e todos se abraçam.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "propmark",
-      "published_date": "2026-12-16",
-      "url": "https://propmark.com.br/artigos/em-um-natal-cheio-de-marcas-a-sua-precisa-ser-a-estrela/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Miguel-Vils_Kantar_credito-arquivo-pessoal-e1797445676158.png"
-    },
-    {
-      "title": "O Espaço é Seu - Clube de Criação",
-      "original_title": "O Espaço é Seu - Clube de Criação",
-      "summary": "No social, hoje, quase tudo é possível. Uma marca pode ampliar alcance, estimular buscas, mobilizar creators, convidar o público a participar e vender, sem que o consumidor saia do aplicativo.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
       "source": "Clube de Criação",
-      "published_date": "2026-12-16",
-      "url": "https://clubedecriacao.com.br/ultimas/o-espaco-e-seu-799/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/AlessandraSantana_CEO_W3haus1-scaled.jpg"
+      "published_date": "2026-12-17",
+      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-89/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/D09A6850-scaled.jpg"
     },
     {
-      "title": "O detalhe que mudou na identidade visual da Coca-Cola | Fast Company Brasil",
-      "original_title": "O detalhe que mudou na identidade visual da Coca-Cola | Fast Company Brasil",
-      "summary": "Nova identidade resgata símbolo criado em 1969 para reforçar a consistência da marca em produtos, campanhas e mercados globais.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-16",
-      "url": "https://fastcompanybrasil.com/design/o-detalhe-que-mudou-na-identidade-visual-da-coca-cola/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Coca-Cola_identidade-visual_2026.jpg"
+      "title": "Turning Towards the Sun at Zeitz MOCAA in Cape Town - COOL HUNTING®",
+      "original_title": "Turning Towards the Sun at Zeitz MOCAA in Cape Town - COOL HUNTING®",
+      "summary": "At Zeitz MOCAA in Cape Town, “Turning Towards the Sun” traces recent shifts in African visual art and film. Six artists and filmmakers developed work for the show, most of it newly comm…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-17",
+      "url": "https://coolhunting.com/culture/turning-towards-the-sun-at-zeitz-mocaa-in-cape-town/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Zeresenay-Berhane-Mehari-DI26_000614795-scaled.jpg"
     }
   ]
 }
