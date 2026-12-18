@@ -4,8 +4,13 @@ on:
   push:
     branches: [main, master]
     paths-ignore:
-      - "data/latest.json"
-      - "data/editions/**"
+      - 'data/latest.json'
+      - 'data/editions/**'
+  workflow_run:
+    workflows:
+      - 'Daily Update com Afeto Edition'
+    types:
+      - completed
   workflow_dispatch:
 
 permissions:
@@ -18,20 +23,51 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
+    name: Build Pages artifact
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'failure'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Validate edition before fallback deploy
+        if: github.event_name == 'workflow_run'
+        run: |
+          python - <<'PY'
+          import datetime
+          import json
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          data = json.loads(Path('data/latest.json').read_text(encoding='utf-8'))
+          today = datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat()
+          edition_date = data.get('edition_date')
+          status = data.get('status')
+          stories = data.get('stories', [])
+          if edition_date != today or status != 'published':
+              raise SystemExit('Not deploying: latest edition is ' + str(edition_date) + ' (' + str(status) + '), expected ' + today + ' published.')
+          print('Validated fallback source: ' + today + ', ' + str(len(stories)) + ' stories.')
+          PY
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
