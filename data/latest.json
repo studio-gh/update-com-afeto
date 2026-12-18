@@ -1,40 +1,106 @@
 {
-  "edition_date": "2026-12-17",
+  "edition_date": "2026-12-18",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-11",
-  "window_end": "2026-12-17",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-18",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
       "title": "Campanhas",
-      "description": "6 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Criatividade",
-      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Experiência de marca",
-      "description": "1 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Branding",
+      "description": "1 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://propmark.com.br/anunciantes/hypera-pharma-leva-campanha-de-epocler-engov-e-estomazil-a-bares/",
+  "lead_url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
   "stories": [
     {
-      "title": "Hypera Pharma leva campanha de Epocler, Engov e Estomazil a bares",
-      "original_title": "Hypera Pharma leva campanha de Epocler, Engov e Estomazil a bares",
-      "summary": "Criada pela Lola\\TBWA, ação surpreende consumidores na hora de pedir a conta e leva a experiência às redes sociais",
+      "title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "original_title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "summary": "Canetas emagrecedoras e nova configuração das famílias alteram estratégias das marcas para se conectar com os consumidores",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/o-que-impacta-o-planejamento-da-ceia-dos-brasileiros",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Ceia_Natal_cred_JAHANARA-AdobeStock_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "original_title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "summary": "Burger King, BYD, iFood e Heineken figuram entre as marcas mais criativas e que mais inovaram nas ações de comunicação e campanhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Marcas-criativas_Mosaico_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Retrospectiva 2026: Publicidade agrega datas promocionais do calendário para fortalecer projetos",
+      "original_title": "Retrospectiva 2026: Publicidade agrega datas promocionais do calendário para fortalecer projetos",
+      "summary": "Dia das Crianças, Consciência Negra, Black Friday e Natal, além das eleições, movimentaram os meses de outubro, novembro e dezembro",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "propmark",
-      "published_date": "2026-12-17",
-      "url": "https://propmark.com.br/anunciantes/hypera-pharma-leva-campanha-de-epocler-engov-e-estomazil-a-bares/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Engov.webp"
+      "published_date": "2026-12-18",
+      "url": "https://propmark.com.br/mercado/retrospectiva-2026-publicidade-agrega-datas-promocionais-do-calendario-para-fortalecer-projetos/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Brahma_FWC_Ta-Liberado-Acreditar_defesa2.jpg.jpeg"
+    },
+    {
+      "title": "The social marketing trends that took over our feeds in 2026",
+      "original_title": "The social marketing trends that took over our feeds in 2026",
+      "summary": "Craftsmanship, in-person connections, and logging off were just some of the strategies deployed in 2026.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Marketing Brew",
+      "published_date": "2026-12-18",
+      "url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-15/image-5d309b64e8dd6801519cc8defa6b8e9b76d65bc9-1500x1000-jpg/MKB_Socialtrends26_SM_121426.jpg"
+    },
+    {
+      "title": "All Set vence concorrência da Nivea e amplia atuação internacional",
+      "original_title": "All Set vence concorrência da Nivea e amplia atuação internacional",
+      "summary": "CEO da All Set Comunicação, destaca que os critérios das concorrências também evoluíram, incorporando novas exigências operacionais e de gestão",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "propmark",
+      "published_date": "2026-12-18",
+      "url": "https://propmark.com.br/mercado/all-set-vence-concorrencia-da-nivea-e-amplia-atuacao-internacional/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/DSC04160.webp"
+    },
+    {
+      "title": "Blaster [Gorillaz] Edition Boom Box - COOL HUNTING®",
+      "original_title": "Blaster [Gorillaz] Edition Boom Box - COOL HUNTING®",
+      "summary": "We are Rewind’s GB-001 Blaster Gorillaz limited-edition boombox celebrates the 25th anniversary of the iconic band’s first release. Though it has retro vibes it’s fully modern and…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-18",
+      "url": "https://coolhunting.com/buy/blaster-gorillaz-edition-boom-box/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/5727A8C3-6CDA-4941-AD2D-B090FC0A3119_1_201_a.jpeg"
+    },
+    {
+      "title": "Sidekick 45 Bag - COOL HUNTING®",
+      "original_title": "Sidekick 45 Bag - COOL HUNTING®",
+      "summary": "Tucker & Bloom’s Sidekick 45 bag is a no-nonsense, practical everyday carry for DJs. Made to last, it’s optimized for a set with enough room for all of your records and essential ge…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-18",
+      "url": "https://coolhunting.com/buy/sidekick-45-bag/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/6650EAA6-FFBB-43E5-BD8B-3A5DCF591165_1_201_a.jpeg"
     },
     {
       "title": "Como usar o ChatGPT no marketing para produzir melhor",
@@ -46,17 +112,6 @@
       "published_date": "2026-12-17",
       "url": "https://fastcompanybrasil.com/fastco_works/chatgpt-marketing-campanhas/",
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/chatgpt-marketing-campanhas-producao-conteudo.jpg"
-    },
-    {
-      "title": "Publicis Brasil conquista conta da Movida após concorrência",
-      "original_title": "Publicis Brasil conquista conta da Movida após concorrência",
-      "summary": "Agência assume criação, estratégia, mídia e conteúdo a partir de janeiro de 2027; Arc ficará responsável por experiência e trade",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
-      "category": "Experiência de marca",
-      "source": "propmark",
-      "published_date": "2026-12-17",
-      "url": "https://propmark.com.br/agencias/publicis-brasil-conquista-conta-da-movida-apos-concorrencia/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/IMG-20261217-WA0019.jpg"
     },
     {
       "title": "Beto Carrero World embala verão com Alok",
@@ -79,61 +134,6 @@
       "published_date": "2026-12-17",
       "url": "https://updateordie.com/2026/12/17/como-transformar-um-briefing-em-conceito-visual-com-ia-de-imagens-direto-no-navegador/",
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/01-prompt-generico-vs-estruturado-cafe.webp"
-    },
-    {
-      "title": "Steam terá descontos em milhares de jogos durante promoção de Natal | Fast Company Brasil",
-      "original_title": "Steam terá descontos em milhares de jogos durante promoção de Natal | Fast Company Brasil",
-      "summary": "Promoção reúne ofertas de fim de ano e marca a abertura da votação que define os vencedores do Steam Awards 2026.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-17",
-      "url": "https://fastcompanybrasil.com/games/steam-descontos-milhares-jogos-durante-promocao-natal/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Steam-jogos.jpg"
-    },
-    {
-      "title": "Em formato de trailers, filmes da OpenAI colocam ênfase nas ambições humanas",
-      "original_title": "Em formato de trailers, filmes da OpenAI colocam ênfase nas ambições humanas",
-      "summary": "Por Tim Nudd, do Ad Age A primeira grande campanha da OpenAI para o ChatGPT, lançada em 2025, apresentou comerciais que remetiam a créditos finais de",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-17",
-      "url": "https://www.meioemensagem.com.br/comunicacao/em-formato-de-trailers-filmes-da-openai-colocam-enfase-nas-ambicoes-humanas",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/ChatGPT_campanha_IsleofAny.jpg"
-    },
-    {
-      "title": "Usuários pedem mais segurança em anúncios, revela IAB Brasil",
-      "original_title": "Usuários pedem mais segurança em anúncios, revela IAB Brasil",
-      "summary": "Os brasileiros compreendem a importância da publicidade digital para manter a gratuidade de serviços no ambiente online. Apesar disso, 62% dos usuários de",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-17",
-      "url": "https://www.meioemensagem.com.br/midia/usuarios-pedem-mais-seguranca-em-anuncios-revela-iab-brasil",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/mulher-no-celular-cred-Coetzee-peopleimages.com-AdobeStock-1280X852.jpg"
-    },
-    {
-      "title": "Festival do Clube 2026 - Clube de Criação",
-      "original_title": "Festival do Clube 2026 - Clube de Criação",
-      "summary": "Criar um jingle ou uma assinatura sonora que o público reconheça em poucos segundos e que desperte uma conexão emocional exige muito trabalho, pesquisa, talento e criatividade. Esse foi um dos pontos centrais da conversa entre os produtores musicais Emílio Carrera, Janecy Nascimento, Thomas Roth e Zé Godoy, no painel “É chiclete que fala?",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Clube de Criação",
-      "published_date": "2026-12-17",
-      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-89/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/D09A6850-scaled.jpg"
-    },
-    {
-      "title": "Turning Towards the Sun at Zeitz MOCAA in Cape Town - COOL HUNTING®",
-      "original_title": "Turning Towards the Sun at Zeitz MOCAA in Cape Town - COOL HUNTING®",
-      "summary": "At Zeitz MOCAA in Cape Town, “Turning Towards the Sun” traces recent shifts in African visual art and film. Six artists and filmmakers developed work for the show, most of it newly comm…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-17",
-      "url": "https://coolhunting.com/culture/turning-towards-the-sun-at-zeitz-mocaa-in-cape-town/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Zeresenay-Berhane-Mehari-DI26_000614795-scaled.jpg"
     }
   ]
 }

@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-18",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-18",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "1 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
+  "stories": [
+    {
+      "title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "original_title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "summary": "Canetas emagrecedoras e nova configuração das famílias alteram estratégias das marcas para se conectar com os consumidores",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/o-que-impacta-o-planejamento-da-ceia-dos-brasileiros",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Ceia_Natal_cred_JAHANARA-AdobeStock_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "original_title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "summary": "Burger King, BYD, iFood e Heineken figuram entre as marcas mais criativas e que mais inovaram nas ações de comunicação e campanhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Marcas-criativas_Mosaico_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Retrospectiva 2026: Publicidade agrega datas promocionais do calendário para fortalecer projetos",
+      "original_title": "Retrospectiva 2026: Publicidade agrega datas promocionais do calendário para fortalecer projetos",
+      "summary": "Dia das Crianças, Consciência Negra, Black Friday e Natal, além das eleições, movimentaram os meses de outubro, novembro e dezembro",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-18",
+      "url": "https://propmark.com.br/mercado/retrospectiva-2026-publicidade-agrega-datas-promocionais-do-calendario-para-fortalecer-projetos/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Brahma_FWC_Ta-Liberado-Acreditar_defesa2.jpg.jpeg"
+    },
+    {
+      "title": "The social marketing trends that took over our feeds in 2026",
+      "original_title": "The social marketing trends that took over our feeds in 2026",
+      "summary": "Craftsmanship, in-person connections, and logging off were just some of the strategies deployed in 2026.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Marketing Brew",
+      "published_date": "2026-12-18",
+      "url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-15/image-5d309b64e8dd6801519cc8defa6b8e9b76d65bc9-1500x1000-jpg/MKB_Socialtrends26_SM_121426.jpg"
+    },
+    {
+      "title": "All Set vence concorrência da Nivea e amplia atuação internacional",
+      "original_title": "All Set vence concorrência da Nivea e amplia atuação internacional",
+      "summary": "CEO da All Set Comunicação, destaca que os critérios das concorrências também evoluíram, incorporando novas exigências operacionais e de gestão",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "propmark",
+      "published_date": "2026-12-18",
+      "url": "https://propmark.com.br/mercado/all-set-vence-concorrencia-da-nivea-e-amplia-atuacao-internacional/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/DSC04160.webp"
+    },
+    {
+      "title": "Blaster [Gorillaz] Edition Boom Box - COOL HUNTING®",
+      "original_title": "Blaster [Gorillaz] Edition Boom Box - COOL HUNTING®",
+      "summary": "We are Rewind’s GB-001 Blaster Gorillaz limited-edition boombox celebrates the 25th anniversary of the iconic band’s first release. Though it has retro vibes it’s fully modern and…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-18",
+      "url": "https://coolhunting.com/buy/blaster-gorillaz-edition-boom-box/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/5727A8C3-6CDA-4941-AD2D-B090FC0A3119_1_201_a.jpeg"
+    },
+    {
+      "title": "Sidekick 45 Bag - COOL HUNTING®",
+      "original_title": "Sidekick 45 Bag - COOL HUNTING®",
+      "summary": "Tucker & Bloom’s Sidekick 45 bag is a no-nonsense, practical everyday carry for DJs. Made to last, it’s optimized for a set with enough room for all of your records and essential ge…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-18",
+      "url": "https://coolhunting.com/buy/sidekick-45-bag/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/6650EAA6-FFBB-43E5-BD8B-3A5DCF591165_1_201_a.jpeg"
+    },
+    {
+      "title": "Como usar o ChatGPT no marketing para produzir melhor",
+      "original_title": "Como usar o ChatGPT no marketing para produzir melhor",
+      "summary": "Testamos o ChatGPT em uma campanha fictícia para reorganizar prioridades, revisar conteúdos e lidar com mudanças de briefing sem criar mais trabalho.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-17",
+      "url": "https://fastcompanybrasil.com/fastco_works/chatgpt-marketing-campanhas/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/chatgpt-marketing-campanhas-producao-conteudo.jpg"
+    },
+    {
+      "title": "Beto Carrero World embala verão com Alok",
+      "original_title": "Beto Carrero World embala verão com Alok",
+      "summary": "Com R$ 12 milhões de investimento, a campanha 2026/2027 une filme publicitário, mídia em 42 praças e ativações no litoral catarinense, com trilha eletrônica que mira diferentes gerações.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-17",
+      "url": "https://updateordie.com/2026/12/17/beto-carrero-world-embala-verao-com-alok/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-30.jpg"
+    },
+    {
+      "title": "Como transformar um briefing em conceito visual com IA de imagens direto no navegador",
+      "original_title": "Como transformar um briefing em conceito visual com IA de imagens direto no navegador",
+      "summary": "Quem trabalha com criação, design, publicidade ou conteúdo conhece bem a rotina de segunda-feira de manhã: um briefing…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-17",
+      "url": "https://updateordie.com/2026/12/17/como-transformar-um-briefing-em-conceito-visual-com-ia-de-imagens-direto-no-navegador/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/01-prompt-generico-vs-estruturado-cafe.webp"
+    }
+  ]
+}
