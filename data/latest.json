@@ -1,9 +1,9 @@
 {
-  "edition_date": "2026-12-18",
+  "edition_date": "2026-12-19",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-12",
-  "window_end": "2026-12-18",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-19",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
@@ -18,13 +18,35 @@
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Experiência de marca",
-      "description": "1 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Estratégia & negócios",
+      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
+  "lead_url": "https://www.meioemensagem.com.br/comunicacao/as-melhores-campanhas-publicitarias-do-ano-de-2026",
   "stories": [
+    {
+      "title": "Festas corporativas podem excluir quem não consome álcool | Fast Company Brasil",
+      "original_title": "Festas corporativas podem excluir quem não consome álcool | Fast Company Brasil",
+      "summary": "Mesmo com o apoio dos colegas, quem não bebe ainda enfrenta situações desconfortáveis em eventos de networking e confraternizações.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-19",
+      "url": "https://fastcompanybrasil.com/money/festas-corporativas-podem-excluir-quem-nao-consome-alcool/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/festas-sem-alcool_abstinencia.jpg"
+    },
+    {
+      "title": "Negócios em tempos de incerteza | Fast Company Brasil",
+      "original_title": "Negócios em tempos de incerteza | Fast Company Brasil",
+      "summary": "Em um futuro que não pode ser controlado, a capacidade de escolher, rever e escutar pode ser tão importante quanto a capacidade de crescer.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-19",
+      "url": "https://fastcompanybrasil.com/futuro-do-trabalho/negocios-em-tempos-de-incerteza/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/homem-de-negocios_travessia.jpg"
+    },
     {
       "title": "O que impacta o planejamento da ceia das famílias brasileiras",
       "original_title": "O que impacta o planejamento da ceia das famílias brasileiras",
@@ -37,15 +59,15 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Ceia_Natal_cred_JAHANARA-AdobeStock_SITE-1280X852.jpg"
     },
     {
-      "title": "Quais foram as marcas mais criativas do ano de 2026?",
-      "original_title": "Quais foram as marcas mais criativas do ano de 2026?",
-      "summary": "Burger King, BYD, iFood e Heineken figuram entre as marcas mais criativas e que mais inovaram nas ações de comunicação e campanhas",
+      "title": "As melhores campanhas publicitárias do ano de 2026",
+      "original_title": "As melhores campanhas publicitárias do ano de 2026",
+      "summary": "Profissionais de criatividade elegem os trabalhos mais criativos da indústria; parceria entre Cif e Serasa lidera a lista",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "Meio & Mensagem",
       "published_date": "2026-12-18",
-      "url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Marcas-criativas_Mosaico_SITE-1280X852.jpg"
+      "url": "https://www.meioemensagem.com.br/comunicacao/as-melhores-campanhas-publicitarias-do-ano-de-2026",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Campanha_Mosaico_SITE-1280X852.jpg"
     },
     {
       "title": "Motiva convoca Márcia Sensitiva para campanha de segurança no trânsito",
@@ -59,48 +81,37 @@
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Motiva-Marcia-Sensitiva-e1797603950261.webp"
     },
     {
-      "title": "Meta anuncia novas regras para adolescentes no Instagram e Facebook | Fast Company Brasil",
-      "original_title": "Meta anuncia novas regras para adolescentes no Instagram e Facebook | Fast Company Brasil",
-      "summary": "Meta anuncia mudanças na experiência de adolescentes e amplia recursos para pais acompanharem o uso das plataformas.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
-      "category": "Experiência de marca",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-18",
-      "url": "https://fastcompanybrasil.com/tech/meta-anuncia-novas-regras-adolescentes-instagram-facebook/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Meta-adolescentes.jpg"
-    },
-    {
-      "title": "O ano em que foi preciso avisar que era humano | Fast Company Brasil",
-      "original_title": "O ano em que foi preciso avisar que era humano | Fast Company Brasil",
-      "summary": "A IA virou rotina, mas a confiança não acompanhou. Para marcas e ONGs, isso abre uma vantagem que pouca gente está usando.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-18",
-      "url": "https://fastcompanybrasil.com/creators-tech/marcas-com-proposito-o-ano-em-que-foi-preciso-avisar-que-era-humano/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/maos_amor_amizade_proposito.jpg"
-    },
-    {
-      "title": "This Week in Commerce Media: Ad tech’s next power play takes shape",
-      "original_title": "This Week in Commerce Media: Ad tech’s next power play takes shape",
-      "summary": "Commerce media columnist Jessie Bove Dowd delves into AppLovin’s $1.5bn move for Criteo, Walmart bringing creator marketing into retail media, and Fluent expanding its post-transaction advertising ...",
+      "title": "Marketing Brew’s most-read stories of 2026",
+      "original_title": "Marketing Brew’s most-read stories of 2026",
+      "summary": "Stories that dug into strategies, went behind-the-scenes on unexpected campaigns, and covered advertisers’ struggles with AI tools stood out.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
-      "source": "The Drum",
+      "source": "Marketing Brew",
       "published_date": "2026-12-18",
-      "url": "https://www.thedrum.com/opinion/this-week-in-commerce-media-ad-tech-s-next-power-play-takes-shape",
-      "image_url": "https://thedrum-media.imgix.net/thedrum-user-assets-prod/s3/images/original/adobestock-418254865-editorial-use-only.jpg?w=1280&ar=default&fit=crop&crop=faces&auto=format"
+      "url": "https://www.marketingbrew.com/stories/marketing-brew-most-read-stories-of-2026",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-18/image-3cda7b4455477242420f8e0f203bdc96ad43c1b3-1500x1000-png/UntitledDesign.png"
     },
     {
-      "title": "One moment, please...",
-      "original_title": "One moment, please...",
-      "summary": "A BUILDR, spin-off de tecnologia e inteligência de negócios da agência Suba, identificou 60 “fenômenos” que marcaram o ano de 2026 ...",
+      "title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
+      "original_title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
+      "summary": "A BUILDR, spin-off de tecnologia e inteligência de negócios da agência Suba, identificou 60 “fenômenos” que marcaram o ano de 2026",
       "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
       "category": "Branding",
       "source": "Clube de Criação",
       "published_date": "2026-12-18",
       "url": "https://clubedecriacao.com.br/ultimas/rastros-digitais/",
-      "image_url": ""
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.41.42.jpeg"
+    },
+    {
+      "title": "Isso é normal? - Clube de Criação",
+      "original_title": "Isso é normal? - Clube de Criação",
+      "summary": "A estrategista de marca Thamires Oliveira acaba de lançar um “guia de direito para quem cria, sem ‘juridiquês‘”, gratuito. Batizada de “Isso é normal?“, a cartilha busca traduzir a lei para quem trabalha no mercado de comunicação: PJ com cara de CLT, cessão de direito autoral, uso de imagem, contratos etc são alguns dos tópicos […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-18",
+      "url": "https://clubedecriacao.com.br/ultimas/isso-e-normal/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/capa_isso-e-normal_-JPG.jpg-1-e1797612018259.jpeg"
     },
     {
       "title": "Novos formatos de operação de mídia são definidos pela inteligência artificial",
@@ -114,26 +125,15 @@
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/PEDRO-MILANEZI.jpg"
     },
     {
-      "title": "Welcome to The Drum B2B Campaign Hall of Fame",
-      "original_title": "Welcome to The Drum B2B Campaign Hall of Fame",
-      "summary": "I have always wanted B2B to have nice things, and now I am at The Drum in a position to help create such things, I am determine ...",
+      "title": "\"Te vejo em uns vinte anos\": Porsche cumpre a promessa de um comercial de 2004",
+      "original_title": "\"Te vejo em uns vinte anos\": Porsche cumpre a promessa de um comercial de 2004",
+      "summary": "Criado pela agência austríaca LOOP e filmado em 35 mm, \"A Decade or Two in Between\" traz Will Ullrich, o ator mirim do filme original, de volta ao papel de William, em sete capítulos que vão da escola ao primeiro filho",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
-      "source": "The Drum",
+      "source": "B9",
       "published_date": "2026-12-18",
-      "url": "https://www.thedrum.com/news/welcome-to-the-drum-b2b-campaign-hall-of-fame",
-      "image_url": ""
-    },
-    {
-      "title": "The social marketing trends that took over our feeds in 2026",
-      "original_title": "The social marketing trends that took over our feeds in 2026",
-      "summary": "Craftsmanship, in-person connections, and logging off were just some of the strategies deployed in 2026.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Marketing Brew",
-      "published_date": "2026-12-18",
-      "url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026",
-      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-15/image-5d309b64e8dd6801519cc8defa6b8e9b76d65bc9-1500x1000-jpg/MKB_Socialtrends26_SM_121426.jpg"
+      "url": "https://www.b9.com.br/porsche-a-decade-or-two-in-between-william-loop/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/porsche.jpg"
     }
   ]
 }

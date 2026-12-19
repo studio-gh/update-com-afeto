@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-19",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-19",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Estratégia & negócios",
+      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://www.meioemensagem.com.br/comunicacao/as-melhores-campanhas-publicitarias-do-ano-de-2026",
+  "stories": [
+    {
+      "title": "Festas corporativas podem excluir quem não consome álcool | Fast Company Brasil",
+      "original_title": "Festas corporativas podem excluir quem não consome álcool | Fast Company Brasil",
+      "summary": "Mesmo com o apoio dos colegas, quem não bebe ainda enfrenta situações desconfortáveis em eventos de networking e confraternizações.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-19",
+      "url": "https://fastcompanybrasil.com/money/festas-corporativas-podem-excluir-quem-nao-consome-alcool/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/festas-sem-alcool_abstinencia.jpg"
+    },
+    {
+      "title": "Negócios em tempos de incerteza | Fast Company Brasil",
+      "original_title": "Negócios em tempos de incerteza | Fast Company Brasil",
+      "summary": "Em um futuro que não pode ser controlado, a capacidade de escolher, rever e escutar pode ser tão importante quanto a capacidade de crescer.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-19",
+      "url": "https://fastcompanybrasil.com/futuro-do-trabalho/negocios-em-tempos-de-incerteza/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/homem-de-negocios_travessia.jpg"
+    },
+    {
+      "title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "original_title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "summary": "Canetas emagrecedoras e nova configuração das famílias alteram estratégias das marcas para se conectar com os consumidores",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/o-que-impacta-o-planejamento-da-ceia-dos-brasileiros",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Ceia_Natal_cred_JAHANARA-AdobeStock_SITE-1280X852.jpg"
+    },
+    {
+      "title": "As melhores campanhas publicitárias do ano de 2026",
+      "original_title": "As melhores campanhas publicitárias do ano de 2026",
+      "summary": "Profissionais de criatividade elegem os trabalhos mais criativos da indústria; parceria entre Cif e Serasa lidera a lista",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/comunicacao/as-melhores-campanhas-publicitarias-do-ano-de-2026",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Campanha_Mosaico_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Motiva convoca Márcia Sensitiva para campanha de segurança no trânsito",
+      "original_title": "Motiva convoca Márcia Sensitiva para campanha de segurança no trânsito",
+      "summary": "Criada pela Talent, ação usa o universo do tarô e as previsões de fim de ano para alertar sobre comportamentos de risco nas estradas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-18",
+      "url": "https://propmark.com.br/anunciantes/motiva-convoca-marcia-sensitiva-para-campanha-de-seguranca-no-transito/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Motiva-Marcia-Sensitiva-e1797603950261.webp"
+    },
+    {
+      "title": "Marketing Brew’s most-read stories of 2026",
+      "original_title": "Marketing Brew’s most-read stories of 2026",
+      "summary": "Stories that dug into strategies, went behind-the-scenes on unexpected campaigns, and covered advertisers’ struggles with AI tools stood out.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Marketing Brew",
+      "published_date": "2026-12-18",
+      "url": "https://www.marketingbrew.com/stories/marketing-brew-most-read-stories-of-2026",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-18/image-3cda7b4455477242420f8e0f203bdc96ad43c1b3-1500x1000-png/UntitledDesign.png"
+    },
+    {
+      "title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
+      "original_title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
+      "summary": "A BUILDR, spin-off de tecnologia e inteligência de negócios da agência Suba, identificou 60 “fenômenos” que marcaram o ano de 2026",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-18",
+      "url": "https://clubedecriacao.com.br/ultimas/rastros-digitais/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.41.42.jpeg"
+    },
+    {
+      "title": "Isso é normal? - Clube de Criação",
+      "original_title": "Isso é normal? - Clube de Criação",
+      "summary": "A estrategista de marca Thamires Oliveira acaba de lançar um “guia de direito para quem cria, sem ‘juridiquês‘”, gratuito. Batizada de “Isso é normal?“, a cartilha busca traduzir a lei para quem trabalha no mercado de comunicação: PJ com cara de CLT, cessão de direito autoral, uso de imagem, contratos etc são alguns dos tópicos […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-18",
+      "url": "https://clubedecriacao.com.br/ultimas/isso-e-normal/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/capa_isso-e-normal_-JPG.jpg-1-e1797612018259.jpeg"
+    },
+    {
+      "title": "Novos formatos de operação de mídia são definidos pela inteligência artificial",
+      "original_title": "Novos formatos de operação de mídia são definidos pela inteligência artificial",
+      "summary": "Automação dos leilões e avanço das buscas generativas concentram o trabalho humano na estratégia; agências criam modelos preditivos",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "propmark",
+      "published_date": "2026-12-18",
+      "url": "https://propmark.com.br/digital/novos-formatos-de-operacao-de-midia-sao-definidos-pela-inteligencia-artificial/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/PEDRO-MILANEZI.jpg"
+    },
+    {
+      "title": "\"Te vejo em uns vinte anos\": Porsche cumpre a promessa de um comercial de 2004",
+      "original_title": "\"Te vejo em uns vinte anos\": Porsche cumpre a promessa de um comercial de 2004",
+      "summary": "Criado pela agência austríaca LOOP e filmado em 35 mm, \"A Decade or Two in Between\" traz Will Ullrich, o ator mirim do filme original, de volta ao papel de William, em sete capítulos que vão da escola ao primeiro filho",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "B9",
+      "published_date": "2026-12-18",
+      "url": "https://www.b9.com.br/porsche-a-decade-or-two-in-between-william-loop/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/porsche.jpg"
+    }
+  ]
+}
