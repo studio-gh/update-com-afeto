@@ -9,54 +9,43 @@
   "signals": [
     {
       "title": "Campanhas",
-      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Criatividade",
-      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Branding",
-      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
   "lead_url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
   "stories": [
     {
-      "title": "O que acontece quando a arte da internet vai parar num museu? | Fast Company Brasil",
-      "original_title": "O que acontece quando a arte da internet vai parar num museu? | Fast Company Brasil",
-      "summary": "Mostra reúne obras criadas para a internet e revela como a net art evoluiu do início dos anos 2000 à era da inteligência artificial.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
-      "category": "Cultura digital",
+      "title": "Vingadores e Duna 3: a estratégia de marketing do Dunesday",
+      "original_title": "Vingadores e Duna 3: a estratégia de marketing do Dunesday",
+      "summary": "Vingadores e Duna 3 disputam as bilheterias, mas suas campanhas de marketing apostam no engajamento dos fãs dos dois universos.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-20",
-      "url": "https://fastcompanybrasil.com/design/o-que-acontece-quando-a-arte-da-internet-vai-parar-num-museu/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/exposicao-de-arte-na-web_Whitney-Museum.jpg"
+      "url": "https://fastcompanybrasil.com/news/vingadores-duna-3-dunesday-marketing/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/dunesday-duna-vingadores-marketing-cinema.jpg"
     },
     {
-      "title": "Melhor hospedagem WordPress no Brasil em 2027: 6 opções comparadas com preço de renovação",
-      "original_title": "Melhor hospedagem WordPress no Brasil em 2027: 6 opções comparadas com preço de renovação",
-      "summary": "Qual a melhor hospedagem WordPress no Brasil em 2027? Comparamos seis opções, das baratas às gerenciadas, com preço de entrada e de renovação.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Update or Die!",
-      "published_date": "2026-12-20",
-      "url": "https://updateordie.com/2026/12/20/melhor-hospedagem-wordpress/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/melhor-hospedagem-wordpress-destaque.webp"
-    },
-    {
-      "title": "Promoção de Natal da Steam: 6 jogos para comprar com desconto | Fast Company Brasil",
-      "original_title": "Promoção de Natal da Steam: 6 jogos para comprar com desconto | Fast Company Brasil",
-      "summary": "Jogos podem ser adquiridos por valores reduzidos durante a promoção de fim de ano da Steam, que reúne ofertas em diferentes categorias.",
+      "title": "4 palavras que ajudam a lidar com o estresse do dia a dia",
+      "original_title": "4 palavras que ajudam a lidar com o estresse do dia a dia",
+      "summary": "Um mantra de quatro palavras de Tim Ferriss, respaldado por pesquisas sobre criatividade, pode ajudar você a lidar melhor com dias estressantes.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-20",
-      "url": "https://fastcompanybrasil.com/games/promocao-natal-steam-6-jogos-comprar-desconto/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Steam-promo.jpg"
+      "url": "https://fastcompanybrasil.com/worklife/bem-estar/4-palavras-ajudam-dia-estressante/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/4-palavras-reduzir-estresse-criatividade.jpg"
     },
     {
       "title": "Emoção, conversas e Natal",
@@ -68,17 +57,6 @@
       "published_date": "2026-12-19",
       "url": "https://propmark.com.br/editorial/emocao-conversas-e-natal/",
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/05/CEN_3521-scaled.jpg"
-    },
-    {
-      "title": "Ordem dos filmes e séries da Marvel: por lançamento e por cronologia",
-      "original_title": "Ordem dos filmes e séries da Marvel: por lançamento e por cronologia",
-      "summary": "Ordem dos filmes da Marvel por lançamento e cronologia, com séries do Disney+, por Fase, onde assistir e próximos lançamentos. Atualizado em dez/2026.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-12-19",
-      "url": "https://updateordie.com/2026/12/19/ordem-dos-filmes-da-marvel/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/media-generation-create-from-scratch-a-16-9-fea-0-2915f839-8009-4d2f-b6ad-bdf8c3ec562b.webp"
     },
     {
       "title": "Edição de 21 de dezembro de 2026",
@@ -114,6 +92,17 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Marcas-criativas_Mosaico_SITE-1280X852.jpg"
     },
     {
+      "title": "This Week in Commerce Media: Ad tech’s next power play takes shape",
+      "original_title": "This Week in Commerce Media: Ad tech’s next power play takes shape",
+      "summary": "Commerce media columnist Jessie Bove Dowd delves into AppLovin’s $1.5bn move for Criteo, Walmart bringing creator marketing into retail media, and Fluent expanding its post-transaction advertising ...",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "The Drum",
+      "published_date": "2026-12-18",
+      "url": "https://www.thedrum.com/opinion/this-week-in-commerce-media-ad-tech-s-next-power-play-takes-shape",
+      "image_url": "https://thedrum-media.imgix.net/thedrum-user-assets-prod/s3/images/original/adobestock-418254865-editorial-use-only.jpg?w=1280&ar=default&fit=crop&crop=faces&auto=format"
+    },
+    {
       "title": "Marketing Brew’s most-read stories of 2026",
       "original_title": "Marketing Brew’s most-read stories of 2026",
       "summary": "Stories that dug into strategies, went behind-the-scenes on unexpected campaigns, and covered advertisers’ struggles with AI tools stood out.",
@@ -125,15 +114,26 @@
       "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-18/image-3cda7b4455477242420f8e0f203bdc96ad43c1b3-1500x1000-png/UntitledDesign.png"
     },
     {
-      "title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
-      "original_title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
-      "summary": "A BUILDR, spin-off de tecnologia e inteligência de negócios da agência Suba, identificou 60 “fenômenos” que marcaram o ano de 2026",
+      "title": "One moment, please...",
+      "original_title": "One moment, please...",
+      "summary": "A BUILDR, spin-off de tecnologia e inteligência de negócios da agência Suba, identificou 60 “fenômenos” que marcaram o ano de 2026 ...",
       "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
       "category": "Branding",
       "source": "Clube de Criação",
       "published_date": "2026-12-18",
       "url": "https://clubedecriacao.com.br/ultimas/rastros-digitais/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.41.42.jpeg"
+      "image_url": ""
+    },
+    {
+      "title": "One moment, please...",
+      "original_title": "One moment, please...",
+      "summary": "A estrategista de marca Thamires Oliveira acaba de lançar um “guia de direito para quem cria, sem ‘juridiquês‘”, gratuito. Batizada de “Isso é normal?“, a cartilha busca traduzir a lei para quem traba ...",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-18",
+      "url": "https://clubedecriacao.com.br/ultimas/isso-e-normal/",
+      "image_url": ""
     }
   ]
 }
