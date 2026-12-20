@@ -1,9 +1,9 @@
 {
-  "edition_date": "2026-12-19",
+  "edition_date": "2026-12-20",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-19",
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-20",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
@@ -13,18 +13,51 @@
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Branding",
-      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Experiência de marca",
-      "description": "1 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Branding",
+      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://www.meioemensagem.com.br/comunicacao/as-melhores-campanhas-publicitarias-do-ano-de-2026",
+  "lead_url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
   "stories": [
+    {
+      "title": "O que acontece quando a arte da internet vai parar num museu? | Fast Company Brasil",
+      "original_title": "O que acontece quando a arte da internet vai parar num museu? | Fast Company Brasil",
+      "summary": "Mostra reúne obras criadas para a internet e revela como a net art evoluiu do início dos anos 2000 à era da inteligência artificial.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-20",
+      "url": "https://fastcompanybrasil.com/design/o-que-acontece-quando-a-arte-da-internet-vai-parar-num-museu/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/exposicao-de-arte-na-web_Whitney-Museum.jpg"
+    },
+    {
+      "title": "Melhor hospedagem WordPress no Brasil em 2027: 6 opções comparadas com preço de renovação",
+      "original_title": "Melhor hospedagem WordPress no Brasil em 2027: 6 opções comparadas com preço de renovação",
+      "summary": "Qual a melhor hospedagem WordPress no Brasil em 2027? Comparamos seis opções, das baratas às gerenciadas, com preço de entrada e de renovação.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-20",
+      "url": "https://updateordie.com/2026/12/20/melhor-hospedagem-wordpress/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/melhor-hospedagem-wordpress-destaque.webp"
+    },
+    {
+      "title": "Promoção de Natal da Steam: 6 jogos para comprar com desconto | Fast Company Brasil",
+      "original_title": "Promoção de Natal da Steam: 6 jogos para comprar com desconto | Fast Company Brasil",
+      "summary": "Jogos podem ser adquiridos por valores reduzidos durante a promoção de fim de ano da Steam, que reúne ofertas em diferentes categorias.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-20",
+      "url": "https://fastcompanybrasil.com/games/promocao-natal-steam-6-jogos-comprar-desconto/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Steam-promo.jpg"
+    },
     {
       "title": "Emoção, conversas e Natal",
       "original_title": "Emoção, conversas e Natal",
@@ -48,37 +81,15 @@
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/media-generation-create-from-scratch-a-16-9-fea-0-2915f839-8009-4d2f-b6ad-bdf8c3ec562b.webp"
     },
     {
-      "title": "Festas corporativas podem excluir quem não consome álcool | Fast Company Brasil",
-      "original_title": "Festas corporativas podem excluir quem não consome álcool | Fast Company Brasil",
-      "summary": "Mesmo com o apoio dos colegas, quem não bebe ainda enfrenta situações desconfortáveis em eventos de networking e confraternizações.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
-      "category": "Experiência de marca",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-19",
-      "url": "https://fastcompanybrasil.com/money/festas-corporativas-podem-excluir-quem-nao-consome-alcool/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/festas-sem-alcool_abstinencia.jpg"
-    },
-    {
-      "title": "Negócios em tempos de incerteza | Fast Company Brasil",
-      "original_title": "Negócios em tempos de incerteza | Fast Company Brasil",
-      "summary": "Em um futuro que não pode ser controlado, a capacidade de escolher, rever e escutar pode ser tão importante quanto a capacidade de crescer.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-19",
-      "url": "https://fastcompanybrasil.com/futuro-do-trabalho/negocios-em-tempos-de-incerteza/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/homem-de-negocios_travessia.jpg"
-    },
-    {
-      "title": "Netflix divulga trailer de Enfim Sós",
-      "original_title": "Netflix divulga trailer de Enfim Sós",
-      "summary": "Série brasileira com Andrea Beltrão e Fabio Assunção como casal que sonha com sossego em Paraty, mas vê os planos desabarem. Estreia em 6 de janeiro.",
+      "title": "Edição de 21 de dezembro de 2026",
+      "original_title": "Edição de 21 de dezembro de 2026",
+      "summary": "A matéria aborda “Edição de 21 de dezembro de 2026”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
-      "source": "Update or Die!",
+      "source": "propmark",
       "published_date": "2026-12-19",
-      "url": "https://updateordie.com/2026/12/19/netflix-divulga-trailer-de-enfim-sos/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-37.jpg"
+      "url": "https://propmark.com.br/acervo/edicao-de-21-de-dezembro-de-2026/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/01PM2112_Thumb.jpg.webp"
     },
     {
       "title": "O que impacta o planejamento da ceia das famílias brasileiras",
@@ -92,15 +103,15 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Ceia_Natal_cred_JAHANARA-AdobeStock_SITE-1280X852.jpg"
     },
     {
-      "title": "As melhores campanhas publicitárias do ano de 2026",
-      "original_title": "As melhores campanhas publicitárias do ano de 2026",
-      "summary": "Profissionais de criatividade elegem os trabalhos mais criativos da indústria; parceria entre Cif e Serasa lidera a lista",
+      "title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "original_title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "summary": "Burger King, BYD, iFood e Heineken figuram entre as marcas mais criativas e que mais inovaram nas ações de comunicação e campanhas",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "Meio & Mensagem",
       "published_date": "2026-12-18",
-      "url": "https://www.meioemensagem.com.br/comunicacao/as-melhores-campanhas-publicitarias-do-ano-de-2026",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Campanha_Mosaico_SITE-1280X852.jpg"
+      "url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Marcas-criativas_Mosaico_SITE-1280X852.jpg"
     },
     {
       "title": "Marketing Brew’s most-read stories of 2026",
@@ -123,17 +134,6 @@
       "published_date": "2026-12-18",
       "url": "https://clubedecriacao.com.br/ultimas/rastros-digitais/",
       "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.41.42.jpeg"
-    },
-    {
-      "title": "Isso é normal? - Clube de Criação",
-      "original_title": "Isso é normal? - Clube de Criação",
-      "summary": "A estrategista de marca Thamires Oliveira acaba de lançar um “guia de direito para quem cria, sem ‘juridiquês‘”, gratuito. Batizada de “Isso é normal?“, a cartilha busca traduzir a lei para quem trabalha no mercado de comunicação: PJ com cara de CLT, cessão de direito autoral, uso de imagem, contratos etc são alguns dos tópicos […]",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Clube de Criação",
-      "published_date": "2026-12-18",
-      "url": "https://clubedecriacao.com.br/ultimas/isso-e-normal/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/capa_isso-e-normal_-JPG.jpg-1-e1797612018259.jpeg"
     }
   ]
 }

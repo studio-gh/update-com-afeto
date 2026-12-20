@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-20",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-20",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
+  "stories": [
+    {
+      "title": "O que acontece quando a arte da internet vai parar num museu? | Fast Company Brasil",
+      "original_title": "O que acontece quando a arte da internet vai parar num museu? | Fast Company Brasil",
+      "summary": "Mostra reúne obras criadas para a internet e revela como a net art evoluiu do início dos anos 2000 à era da inteligência artificial.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-20",
+      "url": "https://fastcompanybrasil.com/design/o-que-acontece-quando-a-arte-da-internet-vai-parar-num-museu/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/exposicao-de-arte-na-web_Whitney-Museum.jpg"
+    },
+    {
+      "title": "Melhor hospedagem WordPress no Brasil em 2027: 6 opções comparadas com preço de renovação",
+      "original_title": "Melhor hospedagem WordPress no Brasil em 2027: 6 opções comparadas com preço de renovação",
+      "summary": "Qual a melhor hospedagem WordPress no Brasil em 2027? Comparamos seis opções, das baratas às gerenciadas, com preço de entrada e de renovação.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-20",
+      "url": "https://updateordie.com/2026/12/20/melhor-hospedagem-wordpress/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/melhor-hospedagem-wordpress-destaque.webp"
+    },
+    {
+      "title": "Promoção de Natal da Steam: 6 jogos para comprar com desconto | Fast Company Brasil",
+      "original_title": "Promoção de Natal da Steam: 6 jogos para comprar com desconto | Fast Company Brasil",
+      "summary": "Jogos podem ser adquiridos por valores reduzidos durante a promoção de fim de ano da Steam, que reúne ofertas em diferentes categorias.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-20",
+      "url": "https://fastcompanybrasil.com/games/promocao-natal-steam-6-jogos-comprar-desconto/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Steam-promo.jpg"
+    },
+    {
+      "title": "Emoção, conversas e Natal",
+      "original_title": "Emoção, conversas e Natal",
+      "summary": "O papel em branco - hoje em dia, tela em branco - continua sendo um desafio para os criativos de um modo geral. Mesmo com todos os recursos da inteligência artificial, a boa ideia, aquela que faz mexer ponteiro de vendas, vem de um insight humano, de quem tem repertório, feeling e pulso da cultura.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-19",
+      "url": "https://propmark.com.br/editorial/emocao-conversas-e-natal/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/05/CEN_3521-scaled.jpg"
+    },
+    {
+      "title": "Ordem dos filmes e séries da Marvel: por lançamento e por cronologia",
+      "original_title": "Ordem dos filmes e séries da Marvel: por lançamento e por cronologia",
+      "summary": "Ordem dos filmes da Marvel por lançamento e cronologia, com séries do Disney+, por Fase, onde assistir e próximos lançamentos. Atualizado em dez/2026.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-19",
+      "url": "https://updateordie.com/2026/12/19/ordem-dos-filmes-da-marvel/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/media-generation-create-from-scratch-a-16-9-fea-0-2915f839-8009-4d2f-b6ad-bdf8c3ec562b.webp"
+    },
+    {
+      "title": "Edição de 21 de dezembro de 2026",
+      "original_title": "Edição de 21 de dezembro de 2026",
+      "summary": "A matéria aborda “Edição de 21 de dezembro de 2026”. Abra a publicação original para conferir os detalhes, o contexto e os exemplos apresentados pela fonte.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "propmark",
+      "published_date": "2026-12-19",
+      "url": "https://propmark.com.br/acervo/edicao-de-21-de-dezembro-de-2026/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/01PM2112_Thumb.jpg.webp"
+    },
+    {
+      "title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "original_title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "summary": "Canetas emagrecedoras e nova configuração das famílias alteram estratégias das marcas para se conectar com os consumidores",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/o-que-impacta-o-planejamento-da-ceia-dos-brasileiros",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Ceia_Natal_cred_JAHANARA-AdobeStock_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "original_title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "summary": "Burger King, BYD, iFood e Heineken figuram entre as marcas mais criativas e que mais inovaram nas ações de comunicação e campanhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Marcas-criativas_Mosaico_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Marketing Brew’s most-read stories of 2026",
+      "original_title": "Marketing Brew’s most-read stories of 2026",
+      "summary": "Stories that dug into strategies, went behind-the-scenes on unexpected campaigns, and covered advertisers’ struggles with AI tools stood out.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Marketing Brew",
+      "published_date": "2026-12-18",
+      "url": "https://www.marketingbrew.com/stories/marketing-brew-most-read-stories-of-2026",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-18/image-3cda7b4455477242420f8e0f203bdc96ad43c1b3-1500x1000-png/UntitledDesign.png"
+    },
+    {
+      "title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
+      "original_title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
+      "summary": "A BUILDR, spin-off de tecnologia e inteligência de negócios da agência Suba, identificou 60 “fenômenos” que marcaram o ano de 2026",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-18",
+      "url": "https://clubedecriacao.com.br/ultimas/rastros-digitais/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.41.42.jpeg"
+    }
+  ]
+}
