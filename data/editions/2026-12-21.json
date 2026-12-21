@@ -9,12 +9,12 @@
   "signals": [
     {
       "title": "Campanhas",
-      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Branding",
-      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Estratégia & negócios",
+      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
@@ -23,29 +23,73 @@
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://propmark.com.br/anunciantes/campanhas-de-natal-aproximam-produtos-de-vinculos-afetivos-e-celebracao-familiar/",
+  "lead_url": "https://propmark.com.br/anunciantes/decolar-aposta-em-campanha-de-verao-para-impulsionar-reservas-de-hoteis/",
   "stories": [
     {
-      "title": "Campanhas de Natal aproximam produtos de vínculos afetivos e celebração familiar",
-      "original_title": "Campanhas de Natal aproximam produtos de vínculos afetivos e celebração familiar",
-      "summary": "Um dos principais momentos de consumo do ano, período natalino atrai marcas historicamente associadas à celebração e novas entrantes",
+      "title": "Decolar aposta em campanha de verão para impulsionar reservas de hotéis",
+      "original_title": "Decolar aposta em campanha de verão para impulsionar reservas de hotéis",
+      "summary": "Criada pela YouDare, comunicação traz o bellboy em clima de férias e reforça a estratégia da marca no segmento de hospedagem",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "propmark",
       "published_date": "2026-12-21",
-      "url": "https://propmark.com.br/anunciantes/campanhas-de-natal-aproximam-produtos-de-vinculos-afetivos-e-celebracao-familiar/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/CAMPANHA3.jpeg"
+      "url": "https://propmark.com.br/anunciantes/decolar-aposta-em-campanha-de-verao-para-impulsionar-reservas-de-hoteis/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/image-5.webp"
     },
     {
-      "title": "Um balanço",
-      "original_title": "Um balanço",
-      "summary": "Estou procurando algumas árvores para plantar e pesquisei qual seria melhor para fazer um balanço. Levando-se em consideração o tempo que uma árvore demora para ter um galho que me aguente, seria mais inteligente da minha parte procurar uma casa com a árvore já plantada.",
+      "title": "Seara lança campanha de Natal que celebra memórias e relações familiares",
+      "original_title": "Seara lança campanha de Natal que celebra memórias e relações familiares",
+      "summary": "A Seara apresenta sua nova campanha de Natal, criada pela Galeria, com foco nas relações familiares e nas memórias que dão significado às celebrações. Com uma narrativa emocional, a marca propõe um olhar sobre a data que vai além da preparação da ceia e dos encontros à mesa, destacando a importância dos vínculos afetivos e dos momentos compartilhados.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "propmark",
       "published_date": "2026-12-21",
-      "url": "https://propmark.com.br/artigos/um-balanco/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/09/fw.webp"
+      "url": "https://propmark.com.br/anunciantes/seara-lanca-campanha-de-natal-que-celebra-memorias-e-relacoes-familiares/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/03.webp"
+    },
+    {
+      "title": "Rodobens lança campanha de Natal em stop-motion",
+      "original_title": "Rodobens lança campanha de Natal em stop-motion",
+      "summary": "\"Planos de Família\", assinada pela F&MD, acompanha Dora e sua avó, Dona Rô, em um filme sem falas feito com miniaturas, que fala de planejamento, cuidado e cadeiras que deixam de ficar vazias.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-21",
+      "url": "https://updateordie.com/2026/12/21/rodobens-lanca-campanha-de-natal-em-stop-motion/",
+      "image_url": ""
+    },
+    {
+      "title": "Pilão lança campanha de Natal sobre a correria",
+      "original_title": "Pilão lança campanha de Natal sobre a correria",
+      "summary": "Criada pela BETC Havas, \"A correria do Natal pede um café forte\" usa humor, TikTok e streaming para mostrar que até o Papai Noel precisa de uma dose extra de energia em dezembro.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-21",
+      "url": "https://updateordie.com/2026/12/21/pilao-lanca-campanha-de-natal-sobre-a-correria/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-41.jpg"
+    },
+    {
+      "title": "2027 com mais conversas - Clube de Criação",
+      "original_title": "2027 com mais conversas - Clube de Criação",
+      "summary": "A partir do conceito “Conversar é o que nos torna melhores”, o Itaú Unibanco apresenta campanha de fim de ano, criada pela Africa Creative, e que convida os brasileiros a valorizar o poder do diálogo. O comercial (assista abaixo), que chegou à telinha nesta terça-feira (15), reúne, pela primeira vez, a atriz Fernanda Montenegro e a […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-21",
+      "url": "https://clubedecriacao.com.br/ultimas/por-um-2027-com-mais-conversas/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/3-8.png"
+    },
+    {
+      "title": "Pesquisador do Google deixa empresa e alerta para riscos do avanço da IA | Fast Company Brasil",
+      "original_title": "Pesquisador do Google deixa empresa e alerta para riscos do avanço da IA | Fast Company Brasil",
+      "summary": "Ex-integrante do Google DeepMind afirma que o setor avança rapidamente sem avaliar suficientemente os riscos de sistemas cada vez mais autônomos.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-21",
+      "url": "https://fastcompanybrasil.com/ia/pesquisador-google-deixa-empresa-alerta-riscos-avanco-da-ia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Avanco-ia-google.jpg"
     },
     {
       "title": "A Suécia otimizou as pessoas. Depois deixou a IA fazer o resto | Fast Company Brasil",
@@ -59,81 +103,37 @@
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Suecia_bandeira.jpg"
     },
     {
-      "title": "IA detecta sinais de Alzheimer em um minuto",
-      "original_title": "IA detecta sinais de Alzheimer em um minuto",
-      "summary": "Pesquisadores da Penn State desenvolvem uma ferramenta de triagem que analisa a fala dos pacientes e identifica mudanças cognitivas sutis, possivelmente anos antes dos exames convencionais.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Update or Die!",
-      "published_date": "2026-12-21",
-      "url": "https://updateordie.com/2026/12/21/ia-detecta-sinais-de-alzheimer-em-um-minuto/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/brain-scan-glitch-disease.webp"
-    },
-    {
-      "title": "A gratidão pode mudar a forma com que você trabalha - e vive | Fast Company Brasil",
-      "original_title": "A gratidão pode mudar a forma com que você trabalha - e vive | Fast Company Brasil",
-      "summary": "Praticar a gratidão ajuda a enxergar além das dificuldades e pode transformar a maneira como enfrentamos desafios pessoais e profissionais.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-21",
-      "url": "https://fastcompanybrasil.com/worklife/bem-estar/a-gratidao-pode-mudar-a-forma-com-que-voce-trabalha-e-vive/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/gratidao_sucesso_vitoria.jpg"
-    },
-    {
-      "title": "Todo mundo odeia o novo logo da Oreo",
-      "original_title": "Todo mundo odeia o novo logo da Oreo",
-      "summary": "Um artigo de opinião do Creative Bloq vai contra a maré e defende a nova identidade do biscoito mais famoso do mundo. O caso mostra por que redesigns de marcas queridas quase sempre começam sob vaia.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Update or Die!",
-      "published_date": "2026-12-20",
-      "url": "https://updateordie.com/2026/12/20/todo-mundo-odeia-o-novo-logo-da-oreo/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/vr8KtMjNdMyTChPbfKS9Ye-1920-80.jpg"
-    },
-    {
-      "title": "O que impacta o planejamento da ceia das famílias brasileiras",
-      "original_title": "O que impacta o planejamento da ceia das famílias brasileiras",
-      "summary": "Canetas emagrecedoras e nova configuração das famílias alteram estratégias das marcas para se conectar com os consumidores",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-18",
-      "url": "https://www.meioemensagem.com.br/marketing/o-que-impacta-o-planejamento-da-ceia-dos-brasileiros",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Ceia_Natal_cred_JAHANARA-AdobeStock_SITE-1280X852.jpg"
-    },
-    {
-      "title": "Quais foram as marcas mais criativas do ano de 2026?",
-      "original_title": "Quais foram as marcas mais criativas do ano de 2026?",
-      "summary": "Burger King, BYD, iFood e Heineken figuram entre as marcas mais criativas e que mais inovaram nas ações de comunicação e campanhas",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-18",
-      "url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Marcas-criativas_Mosaico_SITE-1280X852.jpg"
-    },
-    {
-      "title": "Marketing Brew’s most-read stories of 2026",
-      "original_title": "Marketing Brew’s most-read stories of 2026",
-      "summary": "Stories that dug into strategies, went behind-the-scenes on unexpected campaigns, and covered advertisers’ struggles with AI tools stood out.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Marketing Brew",
-      "published_date": "2026-12-18",
-      "url": "https://www.marketingbrew.com/stories/marketing-brew-most-read-stories-of-2026",
-      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-18/image-3cda7b4455477242420f8e0f203bdc96ad43c1b3-1500x1000-png/UntitledDesign.png"
-    },
-    {
-      "title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
-      "original_title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
-      "summary": "A BUILDR, spin-off de tecnologia e inteligência de negócios da agência Suba, identificou 60 “fenômenos” que marcaram o ano de 2026",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
+      "title": "Festival do Clube 2026 - Clube de Criação",
+      "original_title": "Festival do Clube 2026 - Clube de Criação",
+      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
       "source": "Clube de Criação",
-      "published_date": "2026-12-18",
-      "url": "https://clubedecriacao.com.br/ultimas/rastros-digitais/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.41.42.jpeg"
+      "published_date": "2026-12-21",
+      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
+    },
+    {
+      "title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
+      "original_title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
+      "summary": "Sant Roch made its name on saunas and cold plunges. Now it has opened a café across the Tuileries Garden, at 194 rue Rivoli, on the corner of Saint-Roch.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-21",
+      "url": "https://coolhunting.com/design/sant-roch-opens-a-cafe-across-from-the-tuileries/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSF0473-scaled.jpg"
+    },
+    {
+      "title": "Why CVS started to embrace its much-memed receipt",
+      "original_title": "Why CVS started to embrace its much-memed receipt",
+      "summary": "A holiday spot, in which Santa’s list is a store receipt, marks a more recent shift for the pharmacy chain to embrace its role in culture, CVS CMO Erin Condon told us.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Marketing Brew",
+      "published_date": "2026-12-21",
+      "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-21/image-73a6230141d99879939fde1d96fab495bc1a2cbd-1500x1000-png/UntitledDesign1.png"
     }
   ]
 }
