@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-21",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-15",
+  "window_end": "2026-12-21",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://propmark.com.br/anunciantes/campanhas-de-natal-aproximam-produtos-de-vinculos-afetivos-e-celebracao-familiar/",
+  "stories": [
+    {
+      "title": "Campanhas de Natal aproximam produtos de vínculos afetivos e celebração familiar",
+      "original_title": "Campanhas de Natal aproximam produtos de vínculos afetivos e celebração familiar",
+      "summary": "Um dos principais momentos de consumo do ano, período natalino atrai marcas historicamente associadas à celebração e novas entrantes",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-21",
+      "url": "https://propmark.com.br/anunciantes/campanhas-de-natal-aproximam-produtos-de-vinculos-afetivos-e-celebracao-familiar/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/CAMPANHA3.jpeg"
+    },
+    {
+      "title": "Um balanço",
+      "original_title": "Um balanço",
+      "summary": "Estou procurando algumas árvores para plantar e pesquisei qual seria melhor para fazer um balanço. Levando-se em consideração o tempo que uma árvore demora para ter um galho que me aguente, seria mais inteligente da minha parte procurar uma casa com a árvore já plantada.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-21",
+      "url": "https://propmark.com.br/artigos/um-balanco/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/09/fw.webp"
+    },
+    {
+      "title": "A Suécia otimizou as pessoas. Depois deixou a IA fazer o resto | Fast Company Brasil",
+      "original_title": "A Suécia otimizou as pessoas. Depois deixou a IA fazer o resto | Fast Company Brasil",
+      "summary": "A IA pode multiplicar a capacidade de inovação de um país, mas seu impacto depende da qualificação de sua população.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-21",
+      "url": "https://fastcompanybrasil.com/ia/a-suecia-otimizou-as-pessoas-depois-deixou-a-ia-fazer-o-resto/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Suecia_bandeira.jpg"
+    },
+    {
+      "title": "IA detecta sinais de Alzheimer em um minuto",
+      "original_title": "IA detecta sinais de Alzheimer em um minuto",
+      "summary": "Pesquisadores da Penn State desenvolvem uma ferramenta de triagem que analisa a fala dos pacientes e identifica mudanças cognitivas sutis, possivelmente anos antes dos exames convencionais.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-21",
+      "url": "https://updateordie.com/2026/12/21/ia-detecta-sinais-de-alzheimer-em-um-minuto/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/brain-scan-glitch-disease.webp"
+    },
+    {
+      "title": "A gratidão pode mudar a forma com que você trabalha - e vive | Fast Company Brasil",
+      "original_title": "A gratidão pode mudar a forma com que você trabalha - e vive | Fast Company Brasil",
+      "summary": "Praticar a gratidão ajuda a enxergar além das dificuldades e pode transformar a maneira como enfrentamos desafios pessoais e profissionais.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-21",
+      "url": "https://fastcompanybrasil.com/worklife/bem-estar/a-gratidao-pode-mudar-a-forma-com-que-voce-trabalha-e-vive/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/gratidao_sucesso_vitoria.jpg"
+    },
+    {
+      "title": "Todo mundo odeia o novo logo da Oreo",
+      "original_title": "Todo mundo odeia o novo logo da Oreo",
+      "summary": "Um artigo de opinião do Creative Bloq vai contra a maré e defende a nova identidade do biscoito mais famoso do mundo. O caso mostra por que redesigns de marcas queridas quase sempre começam sob vaia.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Update or Die!",
+      "published_date": "2026-12-20",
+      "url": "https://updateordie.com/2026/12/20/todo-mundo-odeia-o-novo-logo-da-oreo/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/vr8KtMjNdMyTChPbfKS9Ye-1920-80.jpg"
+    },
+    {
+      "title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "original_title": "O que impacta o planejamento da ceia das famílias brasileiras",
+      "summary": "Canetas emagrecedoras e nova configuração das famílias alteram estratégias das marcas para se conectar com os consumidores",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/o-que-impacta-o-planejamento-da-ceia-dos-brasileiros",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Ceia_Natal_cred_JAHANARA-AdobeStock_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "original_title": "Quais foram as marcas mais criativas do ano de 2026?",
+      "summary": "Burger King, BYD, iFood e Heineken figuram entre as marcas mais criativas e que mais inovaram nas ações de comunicação e campanhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-18",
+      "url": "https://www.meioemensagem.com.br/marketing/quais-foram-as-marcas-mais-criativas-do-ano-de-2026",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/12/Marcas-criativas_Mosaico_SITE-1280X852.jpg"
+    },
+    {
+      "title": "Marketing Brew’s most-read stories of 2026",
+      "original_title": "Marketing Brew’s most-read stories of 2026",
+      "summary": "Stories that dug into strategies, went behind-the-scenes on unexpected campaigns, and covered advertisers’ struggles with AI tools stood out.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Marketing Brew",
+      "published_date": "2026-12-18",
+      "url": "https://www.marketingbrew.com/stories/marketing-brew-most-read-stories-of-2026",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-18/image-3cda7b4455477242420f8e0f203bdc96ad43c1b3-1500x1000-png/UntitledDesign.png"
+    },
+    {
+      "title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
+      "original_title": "Em conteúdo retrô, BUILDR mapeia o Brasil de 2026",
+      "summary": "A BUILDR, spin-off de tecnologia e inteligência de negócios da agência Suba, identificou 60 “fenômenos” que marcaram o ano de 2026",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-18",
+      "url": "https://clubedecriacao.com.br/ultimas/rastros-digitais/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.41.42.jpeg"
+    }
+  ]
+}
