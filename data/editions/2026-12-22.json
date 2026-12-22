@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-22",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-22",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Comportamento",
+      "description": "1 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://propmark.com.br/anunciantes/decolar-aposta-em-campanha-de-verao-para-impulsionar-reservas-de-hoteis/",
+  "stories": [
+    {
+      "title": "Natal dos kidults: o varejo de brinquedos aposta nos adultos | Fast Company Brasil",
+      "original_title": "Natal dos kidults: o varejo de brinquedos aposta nos adultos | Fast Company Brasil",
+      "summary": "De coleções de Lego a bichos de pelúcia, consumidores adultos estão transformando a nostalgia da infância em uma tendência de consumo.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-22",
+      "url": "https://fastcompanybrasil.com/money/natal-dos-kidults-o-varejo-de-brinquedos-aposta-nos-adultos/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/brinquedos-para-adultos_kidults.jpg"
+    },
+    {
+      "title": "Corona é nova cerveja oficial do Rock in Rio",
+      "original_title": "Corona é nova cerveja oficial do Rock in Rio",
+      "summary": "Acordo de patrocínio entre a marca de cerveja da Ambev e a Rock World é válido inicialmente de 2028 a 2032",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-22",
+      "url": "https://www.meioemensagem.com.br/marketing/corona-e-nova-cerveja-oficial-do-rock-in-rio",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/09/1280x852-rockinrio-cred-andre-luiz-moreira-shutterstock-320490218.jpg"
+    },
+    {
+      "title": "O que acontece quando a IA escreve relatórios policiais? | Fast Company Brasil",
+      "original_title": "O que acontece quando a IA escreve relatórios policiais? | Fast Company Brasil",
+      "summary": "Pesquisadores questionam a confiabilidade de ferramentas que automatizam documentos capazes de influenciar prisões, acusações e condenações.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-22",
+      "url": "https://fastcompanybrasil.com/tech/o-que-acontece-quando-a-ia-escreve-relatorios-policiais/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/inteligencia-artificial_crimes_policia.jpg"
+    },
+    {
+      "title": "Decolar aposta em campanha de verão para impulsionar reservas de hotéis",
+      "original_title": "Decolar aposta em campanha de verão para impulsionar reservas de hotéis",
+      "summary": "Criada pela YouDare, comunicação traz o bellboy em clima de férias e reforça a estratégia da marca no segmento de hospedagem",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-21",
+      "url": "https://propmark.com.br/anunciantes/decolar-aposta-em-campanha-de-verao-para-impulsionar-reservas-de-hoteis/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/image-5.webp"
+    },
+    {
+      "title": "Seara lança campanha de Natal que celebra memórias e relações familiares",
+      "original_title": "Seara lança campanha de Natal que celebra memórias e relações familiares",
+      "summary": "A Seara apresenta sua nova campanha de Natal, criada pela Galeria, com foco nas relações familiares e nas memórias que dão significado às celebrações. Com uma narrativa emocional, a marca propõe um olhar sobre a data que vai além da preparação da ceia e dos encontros à mesa, destacando a importância dos vínculos afetivos e dos momentos compartilhados.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-21",
+      "url": "https://propmark.com.br/anunciantes/seara-lanca-campanha-de-natal-que-celebra-memorias-e-relacoes-familiares/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/03.webp"
+    },
+    {
+      "title": "Rodobens lança campanha de Natal em stop-motion",
+      "original_title": "Rodobens lança campanha de Natal em stop-motion",
+      "summary": "\"Planos de Família\", assinada pela F&MD, acompanha Dora e sua avó, Dona Rô, em um filme sem falas feito com miniaturas, que fala de planejamento, cuidado e cadeiras que deixam de ficar vazias.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-21",
+      "url": "https://updateordie.com/2026/12/21/rodobens-lanca-campanha-de-natal-em-stop-motion/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-42.jpg"
+    },
+    {
+      "title": "Pilão lança campanha de Natal sobre a correria",
+      "original_title": "Pilão lança campanha de Natal sobre a correria",
+      "summary": "Criada pela BETC Havas, \"A correria do Natal pede um café forte\" usa humor, TikTok e streaming para mostrar que até o Papai Noel precisa de uma dose extra de energia em dezembro.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-21",
+      "url": "https://updateordie.com/2026/12/21/pilao-lanca-campanha-de-natal-sobre-a-correria/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-41.jpg"
+    },
+    {
+      "title": "Festival do Clube 2026 - Clube de Criação",
+      "original_title": "Festival do Clube 2026 - Clube de Criação",
+      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-21",
+      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
+    },
+    {
+      "title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
+      "original_title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
+      "summary": "Sant Roch made its name on saunas and cold plunges. Now it has opened a café across the Tuileries Garden, at 194 rue Rivoli, on the corner of Saint-Roch.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-21",
+      "url": "https://coolhunting.com/design/sant-roch-opens-a-cafe-across-from-the-tuileries/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSF0473-scaled.jpg"
+    },
+    {
+      "title": "Why CVS started to embrace its much-memed receipt",
+      "original_title": "Why CVS started to embrace its much-memed receipt",
+      "summary": "A holiday spot, in which Santa’s list is a store receipt, marks a more recent shift for the pharmacy chain to embrace its role in culture, CVS CMO Erin Condon told us.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Marketing Brew",
+      "published_date": "2026-12-21",
+      "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes",
+      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-21/image-73a6230141d99879939fde1d96fab495bc1a2cbd-1500x1000-png/UntitledDesign1.png"
+    }
+  ]
+}

@@ -1,30 +1,63 @@
 {
-  "edition_date": "2026-12-21",
+  "edition_date": "2026-12-22",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-15",
-  "window_end": "2026-12-21",
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-22",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
       "title": "Campanhas",
-      "description": "5 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Estratégia & negócios",
-      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Criatividade",
-      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Comportamento",
+      "description": "1 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
   "lead_url": "https://propmark.com.br/anunciantes/decolar-aposta-em-campanha-de-verao-para-impulsionar-reservas-de-hoteis/",
   "stories": [
+    {
+      "title": "Natal dos kidults: o varejo de brinquedos aposta nos adultos | Fast Company Brasil",
+      "original_title": "Natal dos kidults: o varejo de brinquedos aposta nos adultos | Fast Company Brasil",
+      "summary": "De coleções de Lego a bichos de pelúcia, consumidores adultos estão transformando a nostalgia da infância em uma tendência de consumo.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-22",
+      "url": "https://fastcompanybrasil.com/money/natal-dos-kidults-o-varejo-de-brinquedos-aposta-nos-adultos/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/brinquedos-para-adultos_kidults.jpg"
+    },
+    {
+      "title": "Corona é nova cerveja oficial do Rock in Rio",
+      "original_title": "Corona é nova cerveja oficial do Rock in Rio",
+      "summary": "Acordo de patrocínio entre a marca de cerveja da Ambev e a Rock World é válido inicialmente de 2028 a 2032",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-22",
+      "url": "https://www.meioemensagem.com.br/marketing/corona-e-nova-cerveja-oficial-do-rock-in-rio",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/09/1280x852-rockinrio-cred-andre-luiz-moreira-shutterstock-320490218.jpg"
+    },
+    {
+      "title": "O que acontece quando a IA escreve relatórios policiais? | Fast Company Brasil",
+      "original_title": "O que acontece quando a IA escreve relatórios policiais? | Fast Company Brasil",
+      "summary": "Pesquisadores questionam a confiabilidade de ferramentas que automatizam documentos capazes de influenciar prisões, acusações e condenações.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-22",
+      "url": "https://fastcompanybrasil.com/tech/o-que-acontece-quando-a-ia-escreve-relatorios-policiais/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/inteligencia-artificial_crimes_policia.jpg"
+    },
     {
       "title": "Decolar aposta em campanha de verão para impulsionar reservas de hotéis",
       "original_title": "Decolar aposta em campanha de verão para impulsionar reservas de hotéis",
@@ -56,7 +89,7 @@
       "source": "Update or Die!",
       "published_date": "2026-12-21",
       "url": "https://updateordie.com/2026/12/21/rodobens-lanca-campanha-de-natal-em-stop-motion/",
-      "image_url": ""
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-42.jpg"
     },
     {
       "title": "Pilão lança campanha de Natal sobre a correria",
@@ -68,39 +101,6 @@
       "published_date": "2026-12-21",
       "url": "https://updateordie.com/2026/12/21/pilao-lanca-campanha-de-natal-sobre-a-correria/",
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-41.jpg"
-    },
-    {
-      "title": "2027 com mais conversas - Clube de Criação",
-      "original_title": "2027 com mais conversas - Clube de Criação",
-      "summary": "A partir do conceito “Conversar é o que nos torna melhores”, o Itaú Unibanco apresenta campanha de fim de ano, criada pela Africa Creative, e que convida os brasileiros a valorizar o poder do diálogo. O comercial (assista abaixo), que chegou à telinha nesta terça-feira (15), reúne, pela primeira vez, a atriz Fernanda Montenegro e a […]",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Clube de Criação",
-      "published_date": "2026-12-21",
-      "url": "https://clubedecriacao.com.br/ultimas/por-um-2027-com-mais-conversas/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/3-8.png"
-    },
-    {
-      "title": "Pesquisador do Google deixa empresa e alerta para riscos do avanço da IA | Fast Company Brasil",
-      "original_title": "Pesquisador do Google deixa empresa e alerta para riscos do avanço da IA | Fast Company Brasil",
-      "summary": "Ex-integrante do Google DeepMind afirma que o setor avança rapidamente sem avaliar suficientemente os riscos de sistemas cada vez mais autônomos.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-21",
-      "url": "https://fastcompanybrasil.com/ia/pesquisador-google-deixa-empresa-alerta-riscos-avanco-da-ia/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Avanco-ia-google.jpg"
-    },
-    {
-      "title": "A Suécia otimizou as pessoas. Depois deixou a IA fazer o resto | Fast Company Brasil",
-      "original_title": "A Suécia otimizou as pessoas. Depois deixou a IA fazer o resto | Fast Company Brasil",
-      "summary": "A IA pode multiplicar a capacidade de inovação de um país, mas seu impacto depende da qualificação de sua população.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-21",
-      "url": "https://fastcompanybrasil.com/ia/a-suecia-otimizou-as-pessoas-depois-deixou-a-ia-fazer-o-resto/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Suecia_bandeira.jpg"
     },
     {
       "title": "Festival do Clube 2026 - Clube de Criação",
