@@ -8,33 +8,44 @@
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Campanhas",
-      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
       "title": "Criatividade",
-      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Comportamento",
-      "description": "1 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Campanhas",
+      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://propmark.com.br/anunciantes/decolar-aposta-em-campanha-de-verao-para-impulsionar-reservas-de-hoteis/",
+  "lead_url": "https://propmark.com.br/anunciantes/revo-coloca-papai-noel-no-transito-de-sao-paulo-em-campanha-de-natal/",
   "stories": [
     {
-      "title": "Natal dos kidults: o varejo de brinquedos aposta nos adultos | Fast Company Brasil",
-      "original_title": "Natal dos kidults: o varejo de brinquedos aposta nos adultos | Fast Company Brasil",
-      "summary": "De coleções de Lego a bichos de pelúcia, consumidores adultos estão transformando a nostalgia da infância em uma tendência de consumo.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
+      "title": "Pessoas mais velhas avaliam melhor a própria saúde mental, mostra pesquisa | Fast Company Brasil",
+      "original_title": "Pessoas mais velhas avaliam melhor a própria saúde mental, mostra pesquisa | Fast Company Brasil",
+      "summary": "Estudo analisou a percepção da saúde física e mental e a experiência da população com os serviços públicos de saúde.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-22",
-      "url": "https://fastcompanybrasil.com/money/natal-dos-kidults-o-varejo-de-brinquedos-aposta-nos-adultos/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/brinquedos-para-adultos_kidults.jpg"
+      "url": "https://fastcompanybrasil.com/worklife/bem-estar/pessoas-mais-velhas-avaliam-melhor-propria-saude-mental-mostra-pesquisa/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/saude-mental-idososo.jpg"
+    },
+    {
+      "title": "Re-architecting enterprise media around creators",
+      "original_title": "Re-architecting enterprise media around creators",
+      "summary": "Creators are fundamentally reshaping modern media strategies. Jennifer Quigley-Jones of PMG explores how enterprise brands are moving creator marketing out of isolated channel budgets and turning it ...",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "The Drum",
+      "published_date": "2026-12-22",
+      "url": "https://www.thedrum.com/industry-insight/re-architecting-enterprise-media-around-creators",
+      "image_url": "https://thedrum-media.imgix.net/thedrum-user-assets-prod/s3/images/original/jenny-big-questions.jpg?w=1280&ar=default&fit=crop&crop=faces&auto=format"
     },
     {
       "title": "Corona é nova cerveja oficial do Rock in Rio",
@@ -48,92 +59,81 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/09/1280x852-rockinrio-cred-andre-luiz-moreira-shutterstock-320490218.jpg"
     },
     {
-      "title": "O que acontece quando a IA escreve relatórios policiais? | Fast Company Brasil",
-      "original_title": "O que acontece quando a IA escreve relatórios policiais? | Fast Company Brasil",
-      "summary": "Pesquisadores questionam a confiabilidade de ferramentas que automatizam documentos capazes de influenciar prisões, acusações e condenações.",
+      "title": "Revo coloca Papai Noel no trânsito de São Paulo em campanha de Natal",
+      "original_title": "Revo coloca Papai Noel no trânsito de São Paulo em campanha de Natal",
+      "summary": "Criada pela Drum, ação usa humor para destacar os desafios da mobilidade urbana e promover o serviço de transporte aéreo da empresa",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-22",
+      "url": "https://propmark.com.br/anunciantes/revo-coloca-papai-noel-no-transito-de-sao-paulo-em-campanha-de-natal/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/image-2-1.webp"
+    },
+    {
+      "title": "Stella Artois se une à Netflix em campanha global de Emily em Paris",
+      "original_title": "Stella Artois se une à Netflix em campanha global de Emily em Paris",
+      "summary": "Ação global criada pela GUT New York reúne personagens da série para divulgar as versões 0.0% e Pure Gold da cerveja",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-22",
+      "url": "https://propmark.com.br/anunciantes/stella-artois-se-une-a-netflix-em-campanha-global-de-emily-em-paris/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-22-112006.webp"
+    },
+    {
+      "title": "Quais habilidades os trabalhadores querem desenvolver em 2027? Veja as 5 principais | Fast Company Brasil",
+      "original_title": "Quais habilidades os trabalhadores querem desenvolver em 2027? Veja as 5 principais | Fast Company Brasil",
+      "summary": "Criatividade, comunicação e inteligência emocional aparecem entre as competências que dividem espaço com o avanço da IA.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-22",
-      "url": "https://fastcompanybrasil.com/tech/o-que-acontece-quando-a-ia-escreve-relatorios-policiais/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/inteligencia-artificial_crimes_policia.jpg"
+      "url": "https://fastcompanybrasil.com/worklife/quais-habilidades-trabalhadores-querem-desenvolver-2027-5-principais/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/competencias-emprego.jpg"
     },
     {
-      "title": "Decolar aposta em campanha de verão para impulsionar reservas de hotéis",
-      "original_title": "Decolar aposta em campanha de verão para impulsionar reservas de hotéis",
-      "summary": "Criada pela YouDare, comunicação traz o bellboy em clima de férias e reforça a estratégia da marca no segmento de hospedagem",
+      "title": "Judge of the Day: SWC Partnership’s Louise Sloper wants ads that stop people in their tracks",
+      "original_title": "Judge of the Day: SWC Partnership’s Louise Sloper wants ads that stop people in their tracks",
+      "summary": "Louise Sloper, executive creative director at SWC Partnership, chairwoman of TypoCircle and a Drum Awards Festival juror, says advertising has lost touch with the psychology of selling. Louise Sloper ...",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
-      "source": "propmark",
-      "published_date": "2026-12-21",
-      "url": "https://propmark.com.br/anunciantes/decolar-aposta-em-campanha-de-verao-para-impulsionar-reservas-de-hoteis/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/image-5.webp"
+      "source": "The Drum",
+      "published_date": "2026-12-22",
+      "url": "https://www.thedrum.com/news/judge-of-the-day-swc-partnership-s-louise-sloper-wants-ads-that-stop-people-in-their-tracks",
+      "image_url": ""
     },
     {
-      "title": "Seara lança campanha de Natal que celebra memórias e relações familiares",
-      "original_title": "Seara lança campanha de Natal que celebra memórias e relações familiares",
-      "summary": "A Seara apresenta sua nova campanha de Natal, criada pela Galeria, com foco nas relações familiares e nas memórias que dão significado às celebrações. Com uma narrativa emocional, a marca propõe um olhar sobre a data que vai além da preparação da ceia e dos encontros à mesa, destacando a importância dos vínculos afetivos e dos momentos compartilhados.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "propmark",
-      "published_date": "2026-12-21",
-      "url": "https://propmark.com.br/anunciantes/seara-lanca-campanha-de-natal-que-celebra-memorias-e-relacoes-familiares/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/03.webp"
-    },
-    {
-      "title": "Rodobens lança campanha de Natal em stop-motion",
-      "original_title": "Rodobens lança campanha de Natal em stop-motion",
-      "summary": "\"Planos de Família\", assinada pela F&MD, acompanha Dora e sua avó, Dona Rô, em um filme sem falas feito com miniaturas, que fala de planejamento, cuidado e cadeiras que deixam de ficar vazias.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
+      "title": "The Wayfinders: trailer da 2ª temporada",
+      "original_title": "The Wayfinders: trailer da 2ª temporada",
+      "summary": "Tamara Smart, a Thalia de Percy Jackson, volta como Oaklee Jones em teaser que eleva as apostas da fantasia da Angel Studios.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
       "source": "Update or Die!",
-      "published_date": "2026-12-21",
-      "url": "https://updateordie.com/2026/12/21/rodobens-lanca-campanha-de-natal-em-stop-motion/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-42.jpg"
+      "published_date": "2026-12-22",
+      "url": "https://updateordie.com/2026/12/22/the-wayfinders-trailer-da-2a-temporada/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-43.jpg"
     },
     {
-      "title": "Pilão lança campanha de Natal sobre a correria",
-      "original_title": "Pilão lança campanha de Natal sobre a correria",
-      "summary": "Criada pela BETC Havas, \"A correria do Natal pede um café forte\" usa humor, TikTok e streaming para mostrar que até o Papai Noel precisa de uma dose extra de energia em dezembro.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
+      "title": "Repertório não é hobby. É ferramenta de trabalho.",
+      "original_title": "Repertório não é hobby. É ferramenta de trabalho.",
+      "summary": "Quem cria sob prazo não precisa de mais referência salva. Precisa de um sistema para transformar o que viu, ouviu e leu em ideia utilizável na segunda-feira.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
       "source": "Update or Die!",
-      "published_date": "2026-12-21",
-      "url": "https://updateordie.com/2026/12/21/pilao-lanca-campanha-de-natal-sobre-a-correria/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-41.jpg"
+      "published_date": "2026-12-22",
+      "url": "https://updateordie.com/2026/12/22/repertorio-nao-e-hobby-e-ferramenta-de-trabalho/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/repertorio-ferramenta-ilustracao-uod-v2.webp"
     },
     {
-      "title": "Festival do Clube 2026 - Clube de Criação",
-      "original_title": "Festival do Clube 2026 - Clube de Criação",
-      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Clube de Criação",
-      "published_date": "2026-12-21",
-      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
-    },
-    {
-      "title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
-      "original_title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
-      "summary": "Sant Roch made its name on saunas and cold plunges. Now it has opened a café across the Tuileries Garden, at 194 rue Rivoli, on the corner of Saint-Roch.",
+      "title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
+      "original_title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
+      "summary": "We’ve had the pleasure of speaking with Dr. Bill Lumsden a number of times over the years, and he always finds a way to surprise us.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
       "source": "Cool Hunting",
-      "published_date": "2026-12-21",
-      "url": "https://coolhunting.com/design/sant-roch-opens-a-cafe-across-from-the-tuileries/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSF0473-scaled.jpg"
-    },
-    {
-      "title": "Why CVS started to embrace its much-memed receipt",
-      "original_title": "Why CVS started to embrace its much-memed receipt",
-      "summary": "A holiday spot, in which Santa’s list is a store receipt, marks a more recent shift for the pharmacy chain to embrace its role in culture, CVS CMO Erin Condon told us.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Marketing Brew",
-      "published_date": "2026-12-21",
-      "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes",
-      "image_url": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=106;0;106;0/https://storage.morningbrew.com/image/2026-12-21/image-73a6230141d99879939fde1d96fab495bc1a2cbd-1500x1000-png/UntitledDesign1.png"
+      "published_date": "2026-12-22",
+      "url": "https://coolhunting.com/food-drink/the-story-behind-glenmorangies-oldest-whisky/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
     }
   ]
 }
