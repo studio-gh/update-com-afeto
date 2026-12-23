@@ -1,30 +1,52 @@
 {
-  "edition_date": "2026-12-22",
+  "edition_date": "2026-12-23",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-16",
-  "window_end": "2026-12-22",
+  "window_start": "2026-12-17",
+  "window_end": "2026-12-23",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Criatividade",
-      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Campanhas",
-      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
       "title": "Branding",
-      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Experiência de marca",
+      "description": "2 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://propmark.com.br/anunciantes/revo-coloca-papai-noel-no-transito-de-sao-paulo-em-campanha-de-natal/",
+  "lead_url": "https://fastcompanybrasil.com/design/stabilo-transforma-marca-texto-classico-em-peca-de-luxo-com-swarovski/",
   "stories": [
+    {
+      "title": "\"Nunca deixamos de nos reinventar\", diz gerente de marketing da Sadia",
+      "original_title": "\"Nunca deixamos de nos reinventar\", diz gerente de marketing da Sadia",
+      "summary": "Para o propmark, Marina Secaf, gerente-executiva de marketing da companhia, detalha as próximas prioridades da marca",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "propmark",
+      "published_date": "2026-12-23",
+      "url": "https://propmark.com.br/anunciantes/nunca-deixamos-de-nos-reinventar-diz-gerente-de-marketing-da-sadia/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/DSC02521.jpg-e1797620953467.webp"
+    },
+    {
+      "title": "STABILO transforma marca-texto clássico em peça de luxo com Swarovski | Fast Company Brasil",
+      "original_title": "STABILO transforma marca-texto clássico em peça de luxo com Swarovski | Fast Company Brasil",
+      "summary": "STABILO aposta em cristais e acabamento sofisticado para renovar um dos produtos mais conhecidos da marca.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-22",
+      "url": "https://fastcompanybrasil.com/design/stabilo-transforma-marca-texto-classico-em-peca-de-luxo-com-swarovski/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/stabilo-swarovski.jpg"
+    },
     {
       "title": "Pessoas mais velhas avaliam melhor a própria saúde mental, mostra pesquisa | Fast Company Brasil",
       "original_title": "Pessoas mais velhas avaliam melhor a própria saúde mental, mostra pesquisa | Fast Company Brasil",
@@ -35,17 +57,6 @@
       "published_date": "2026-12-22",
       "url": "https://fastcompanybrasil.com/worklife/bem-estar/pessoas-mais-velhas-avaliam-melhor-propria-saude-mental-mostra-pesquisa/",
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/saude-mental-idososo.jpg"
-    },
-    {
-      "title": "Re-architecting enterprise media around creators",
-      "original_title": "Re-architecting enterprise media around creators",
-      "summary": "Creators are fundamentally reshaping modern media strategies. Jennifer Quigley-Jones of PMG explores how enterprise brands are moving creator marketing out of isolated channel budgets and turning it ...",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "The Drum",
-      "published_date": "2026-12-22",
-      "url": "https://www.thedrum.com/industry-insight/re-architecting-enterprise-media-around-creators",
-      "image_url": "https://thedrum-media.imgix.net/thedrum-user-assets-prod/s3/images/original/jenny-big-questions.jpg?w=1280&ar=default&fit=crop&crop=faces&auto=format"
     },
     {
       "title": "Corona é nova cerveja oficial do Rock in Rio",
@@ -59,48 +70,15 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/09/1280x852-rockinrio-cred-andre-luiz-moreira-shutterstock-320490218.jpg"
     },
     {
-      "title": "Revo coloca Papai Noel no trânsito de São Paulo em campanha de Natal",
-      "original_title": "Revo coloca Papai Noel no trânsito de São Paulo em campanha de Natal",
-      "summary": "Criada pela Drum, ação usa humor para destacar os desafios da mobilidade urbana e promover o serviço de transporte aéreo da empresa",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
+      "title": "Harry Potter ganha ativações especiais em São Paulo e no Rio de Janeiro",
+      "original_title": "Harry Potter ganha ativações especiais em São Paulo e no Rio de Janeiro",
+      "summary": "HBO Max aposta em mídia OOH e experiências imersivas para promover a estreia de sua nova série, em 25 de dezembro",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
       "source": "propmark",
       "published_date": "2026-12-22",
-      "url": "https://propmark.com.br/anunciantes/revo-coloca-papai-noel-no-transito-de-sao-paulo-em-campanha-de-natal/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/image-2-1.webp"
-    },
-    {
-      "title": "Stella Artois se une à Netflix em campanha global de Emily em Paris",
-      "original_title": "Stella Artois se une à Netflix em campanha global de Emily em Paris",
-      "summary": "Ação global criada pela GUT New York reúne personagens da série para divulgar as versões 0.0% e Pure Gold da cerveja",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "propmark",
-      "published_date": "2026-12-22",
-      "url": "https://propmark.com.br/anunciantes/stella-artois-se-une-a-netflix-em-campanha-global-de-emily-em-paris/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-22-112006.webp"
-    },
-    {
-      "title": "Quais habilidades os trabalhadores querem desenvolver em 2027? Veja as 5 principais | Fast Company Brasil",
-      "original_title": "Quais habilidades os trabalhadores querem desenvolver em 2027? Veja as 5 principais | Fast Company Brasil",
-      "summary": "Criatividade, comunicação e inteligência emocional aparecem entre as competências que dividem espaço com o avanço da IA.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-22",
-      "url": "https://fastcompanybrasil.com/worklife/quais-habilidades-trabalhadores-querem-desenvolver-2027-5-principais/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/competencias-emprego.jpg"
-    },
-    {
-      "title": "Judge of the Day: SWC Partnership’s Louise Sloper wants ads that stop people in their tracks",
-      "original_title": "Judge of the Day: SWC Partnership’s Louise Sloper wants ads that stop people in their tracks",
-      "summary": "Louise Sloper, executive creative director at SWC Partnership, chairwoman of TypoCircle and a Drum Awards Festival juror, says advertising has lost touch with the psychology of selling. Louise Sloper ...",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "The Drum",
-      "published_date": "2026-12-22",
-      "url": "https://www.thedrum.com/news/judge-of-the-day-swc-partnership-s-louise-sloper-wants-ads-that-stop-people-in-their-tracks",
-      "image_url": ""
+      "url": "https://propmark.com.br/anunciantes/harry-potter-ganha-ativacoes-especiais-em-sao-paulo-e-no-rio-de-janeiro/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/DSC00069.webp"
     },
     {
       "title": "The Wayfinders: trailer da 2ª temporada",
@@ -111,7 +89,7 @@
       "source": "Update or Die!",
       "published_date": "2026-12-22",
       "url": "https://updateordie.com/2026/12/22/the-wayfinders-trailer-da-2a-temporada/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-43.jpg"
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/woman_archer_interior_scene.webp"
     },
     {
       "title": "Repertório não é hobby. É ferramenta de trabalho.",
@@ -134,6 +112,28 @@
       "published_date": "2026-12-22",
       "url": "https://coolhunting.com/food-drink/the-story-behind-glenmorangies-oldest-whisky/",
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
+    },
+    {
+      "title": "Fanta reforÃ§a linha Zero em meio Ã disparada do consumo sem aÃ§Ãºcar - Mundo do Marketing",
+      "original_title": "Fanta reforÃ§a linha Zero em meio Ã disparada do consumo sem aÃ§Ãºcar - Mundo do Marketing",
+      "summary": "Categoria cresce duas vezes mais rÃ¡pido que as versÃµes regulares no Brasil; lanÃ§amento de Fanta Uva Zero integra estratÃ©gia da Coca-Cola para ampliar opÃ§Ãµes e acompanhar novos hÃ¡bitos de consumo",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Mundo do Marketing",
+      "published_date": "2026-12-21",
+      "url": "https://mundodomarketing.com.br/fanta-reforca-linha-zero-em-meio-a-disparada-do-consumo-sem-acucar",
+      "image_url": "https://framerusercontent.com/images/oZuzDoJaDn67RXxGANKUww3BXY.jpg?width=1920&height=1080"
+    },
+    {
+      "title": "Festival do Clube 2026 - Clube de Criação",
+      "original_title": "Festival do Clube 2026 - Clube de Criação",
+      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Clube de Criação",
+      "published_date": "2026-12-21",
+      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
     }
   ]
 }
