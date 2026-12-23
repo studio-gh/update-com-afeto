@@ -13,18 +13,29 @@
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Criatividade",
-      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Estratégia & negócios",
+      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Experiência de marca",
-      "description": "2 matéria(s) desta edição exploram experiência de marca. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Criatividade",
+      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://fastcompanybrasil.com/design/stabilo-transforma-marca-texto-classico-em-peca-de-luxo-com-swarovski/",
+  "lead_url": "https://propmark.com.br/agencias/publination-cria-ia-para-medir-desempenho-de-campanhas-com-creators/",
   "stories": [
+    {
+      "title": "Publination cria IA para medir desempenho de campanhas com creators",
+      "original_title": "Publination cria IA para medir desempenho de campanhas com creators",
+      "summary": "Batizada de Ecoa, plataforma analisa conteúdos, intenção de compra, sentimento do público e presença de marcas em ferramentas de inteligência artificial",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-23",
+      "url": "https://propmark.com.br/agencias/publination-cria-ia-para-medir-desempenho-de-campanhas-com-creators/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Publination_Veronica_Op1.jpg.webp"
+    },
     {
       "title": "\"Nunca deixamos de nos reinventar\", diz gerente de marketing da Sadia",
       "original_title": "\"Nunca deixamos de nos reinventar\", diz gerente de marketing da Sadia",
@@ -37,26 +48,37 @@
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/DSC02521.jpg-e1797620953467.webp"
     },
     {
-      "title": "STABILO transforma marca-texto clássico em peça de luxo com Swarovski | Fast Company Brasil",
-      "original_title": "STABILO transforma marca-texto clássico em peça de luxo com Swarovski | Fast Company Brasil",
-      "summary": "STABILO aposta em cristais e acabamento sofisticado para renovar um dos produtos mais conhecidos da marca.",
+      "title": "Chalamet estrela animação Not Alone, da Illumination",
+      "original_title": "Chalamet estrela animação Not Alone, da Illumination",
+      "summary": "Novo trailer apresenta a comédia sci-fi que marca a estreia do ator em uma animação de longa-metragem, ao lado de Selena Gomez, com foco em foguetes movidos a plantas e alienígenas desastrados.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
       "category": "Branding",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-22",
-      "url": "https://fastcompanybrasil.com/design/stabilo-transforma-marca-texto-classico-em-peca-de-luxo-com-swarovski/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/stabilo-swarovski.jpg"
+      "source": "Update or Die!",
+      "published_date": "2026-12-23",
+      "url": "https://updateordie.com/2026/12/23/chalamet-estrela-animacao-not-alone-da-illumination/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-44.jpg"
     },
     {
-      "title": "Pessoas mais velhas avaliam melhor a própria saúde mental, mostra pesquisa | Fast Company Brasil",
-      "original_title": "Pessoas mais velhas avaliam melhor a própria saúde mental, mostra pesquisa | Fast Company Brasil",
-      "summary": "Estudo analisou a percepção da saúde física e mental e a experiência da população com os serviços públicos de saúde.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
-      "category": "Experiência de marca",
+      "title": "Google admite queda nos cliques em sites após avanço da busca por IA | Fast Company Brasil",
+      "original_title": "Google admite queda nos cliques em sites após avanço da busca por IA | Fast Company Brasil",
+      "summary": "Google pediu desculpas pela publicação e afirmou que o texto não refletia as orientações oficiais da empresa sobre os efeitos da IA na Busca.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
       "source": "Fast Company Brasil",
-      "published_date": "2026-12-22",
-      "url": "https://fastcompanybrasil.com/worklife/bem-estar/pessoas-mais-velhas-avaliam-melhor-propria-saude-mental-mostra-pesquisa/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/saude-mental-idososo.jpg"
+      "published_date": "2026-12-23",
+      "url": "https://fastcompanybrasil.com/tech/google-admite-queda-cliques-sites-avanco-busca-ia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Google-buscas-1.jpg"
+    },
+    {
+      "title": "Compras de Natal: 8 cuidados para evitar golpes na internet | Fast Company Brasil",
+      "original_title": "Compras de Natal: 8 cuidados para evitar golpes na internet | Fast Company Brasil",
+      "summary": "Ofertas falsas, páginas que imitam lojas conhecidas e mensagens suspeitas estão entre os riscos das compras online neste fim de ano.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-23",
+      "url": "https://fastcompanybrasil.com/money/compras-natal-8-cuidados-evitar-golpes-internet/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/compras-natal.jpg"
     },
     {
       "title": "Corona é nova cerveja oficial do Rock in Rio",
@@ -70,17 +92,6 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/09/1280x852-rockinrio-cred-andre-luiz-moreira-shutterstock-320490218.jpg"
     },
     {
-      "title": "Harry Potter ganha ativações especiais em São Paulo e no Rio de Janeiro",
-      "original_title": "Harry Potter ganha ativações especiais em São Paulo e no Rio de Janeiro",
-      "summary": "HBO Max aposta em mídia OOH e experiências imersivas para promover a estreia de sua nova série, em 25 de dezembro",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
-      "category": "Experiência de marca",
-      "source": "propmark",
-      "published_date": "2026-12-22",
-      "url": "https://propmark.com.br/anunciantes/harry-potter-ganha-ativacoes-especiais-em-sao-paulo-e-no-rio-de-janeiro/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/DSC00069.webp"
-    },
-    {
       "title": "The Wayfinders: trailer da 2ª temporada",
       "original_title": "The Wayfinders: trailer da 2ª temporada",
       "summary": "Tamara Smart, a Thalia de Percy Jackson, volta como Oaklee Jones em teaser que eleva as apostas da fantasia da Angel Studios.",
@@ -90,17 +101,6 @@
       "published_date": "2026-12-22",
       "url": "https://updateordie.com/2026/12/22/the-wayfinders-trailer-da-2a-temporada/",
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/woman_archer_interior_scene.webp"
-    },
-    {
-      "title": "Repertório não é hobby. É ferramenta de trabalho.",
-      "original_title": "Repertório não é hobby. É ferramenta de trabalho.",
-      "summary": "Quem cria sob prazo não precisa de mais referência salva. Precisa de um sistema para transformar o que viu, ouviu e leu em ideia utilizável na segunda-feira.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Update or Die!",
-      "published_date": "2026-12-22",
-      "url": "https://updateordie.com/2026/12/22/repertorio-nao-e-hobby-e-ferramenta-de-trabalho/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/repertorio-ferramenta-ilustracao-uod-v2.webp"
     },
     {
       "title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
