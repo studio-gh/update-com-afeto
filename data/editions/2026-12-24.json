@@ -8,22 +8,22 @@
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Campanhas",
-      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Criatividade",
-      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Branding",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Estratégia & negócios",
-      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://propmark.com.br/anunciantes/camil-questiona-uso-de-telas-a-mesa-em-campanha-de-fim-de-ano/",
+  "lead_url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
   "stories": [
     {
       "title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
@@ -37,37 +37,37 @@
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Flavio-Santos_MField_-ALTA--e1797622042517.jpg"
     },
     {
-      "title": "Retrospectiva 2026: os principais lançamentos da OpenAI | Fast Company Brasil",
-      "original_title": "Retrospectiva 2026: os principais lançamentos da OpenAI | Fast Company Brasil",
-      "summary": "De novos modelos de linguagem a agentes inteligentes, empresa ampliou os recursos do ChatGPT ao longo do ano.",
+      "title": "Mercado de trabalho em 2027: quais desafios devem ganhar força? | Fast Company Brasil",
+      "original_title": "Mercado de trabalho em 2027: quais desafios devem ganhar força? | Fast Company Brasil",
+      "summary": "Desaceleração econômica, informalidade e transformação digital estão entre os fatores que podem marcar o cenário profissional em 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-24",
+      "url": "https://fastcompanybrasil.com/worklife/mercado-trabalho-2027-quais-desafios-devem-ganhar-forca/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/empregos-2027.jpg"
+    },
+    {
+      "title": "71% dos líderes de marketing não sabem medir retorno de conteúdo",
+      "original_title": "71% dos líderes de marketing não sabem medir retorno de conteúdo",
+      "summary": "Pesquisa global da Tag, empresa do Grupo Dentsu, com 1.950 executivos em 14 mercados, aponta desafios na mensuração de resultados e na produção em escala",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "propmark",
+      "published_date": "2026-12-24",
+      "url": "https://propmark.com.br/mercado/71-dos-lideres-de-marketing-nao-sabem-medir-retorno-de-conteudo/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/carlos-muza-hpjSkU2UYSU-unsplash.webp"
+    },
+    {
+      "title": "Seu chefe pode importar mais para sua felicidade do que a empresa onde você trabalha",
+      "original_title": "Seu chefe pode importar mais para sua felicidade do que a empresa onde você trabalha",
+      "summary": "O que décadas de pesquisas em psicologia ensinam sobre as verdadeiras fontes de satisfação e insatisfação profissional.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
       "category": "Estratégia & negócios",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-24",
-      "url": "https://fastcompanybrasil.com/ia/retrospectiva-2026-principais-lancamentos-openai/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Retrospectiva-openai-1.jpg"
-    },
-    {
-      "title": "PS4 e PS5 têm opções de jogos para quem quer descansar no Natal | Fast Company Brasil",
-      "original_title": "PS4 e PS5 têm opções de jogos para quem quer descansar no Natal | Fast Company Brasil",
-      "summary": "De pequenas aventuras a mundos para explorar no próprio ritmo, confira opções para jogar durante as festas de fim de ano.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-24",
-      "url": "https://fastcompanybrasil.com/games/ps4-ps5-opcoes-jogos-para-quem-quer-descansar-natal/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/PS5-e-PS4.jpg"
-    },
-    {
-      "title": "Camil questiona uso de telas à mesa em campanha de fim de ano",
-      "original_title": "Camil questiona uso de telas à mesa em campanha de fim de ano",
-      "summary": "Criado pela Lola\\TBWA, filme “O Maior Influencer” destaca o papel dos pais na formação dos hábitos e comportamentos das crianças",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "propmark",
-      "published_date": "2026-12-23",
-      "url": "https://propmark.com.br/anunciantes/camil-questiona-uso-de-telas-a-mesa-em-campanha-de-fim-de-ano/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Camil-campanha-LolaTBWA_OK.webp"
+      "url": "https://fastcompanybrasil.com/worklife/felicidade-no-trabalho-o-que-diz-a-ciencia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/felicidade-no-trabalho-psicologia.jpg"
     },
     {
       "title": "Chalamet estrela animação Not Alone, da Illumination",
@@ -125,15 +125,15 @@
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
     },
     {
-      "title": "Mundo do Marketing",
-      "original_title": "Mundo do Marketing",
-      "summary": "O Mundo do Marketing Ã© o principal portal de conteÃºdo para os profissionais da Ã¡rea com casos de sucesso, entrevistas, pesquisas, tendÃªncias, insights, estudos de mercado, notÃ­cias, lanÃ§amentos, artigos, ativaÃ§Ãµes e promoÃ§Ãµes.",
+      "title": "Festival do Clube 2026 - Clube de Criação",
+      "original_title": "Festival do Clube 2026 - Clube de Criação",
+      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
       "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
       "category": "Estratégia & negócios",
-      "source": "Mundo do Marketing",
+      "source": "Clube de Criação",
       "published_date": "2026-12-21",
-      "url": "https://mundodomarketing.com.br/",
-      "image_url": "https://framerusercontent.com/assets/zZ7K7Wran28O9hk37MEuSNvQ9g.png"
+      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
     }
   ]
 }
