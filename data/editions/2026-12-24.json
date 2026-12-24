@@ -1,0 +1,139 @@
+{
+  "edition_date": "2026-12-24",
+  "status": "published",
+  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+  "window_start": "2026-12-18",
+  "window_end": "2026-12-24",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Campanhas",
+      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Estratégia & negócios",
+      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://propmark.com.br/anunciantes/camil-questiona-uso-de-telas-a-mesa-em-campanha-de-fim-de-ano/",
+  "stories": [
+    {
+      "title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
+      "original_title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
+      "summary": "CEO Flavio Santos fala sobre objetivo ser conectar influência aos desafios dos negócios dos clientes e usar conteúdo como protagonista das campanhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-24",
+      "url": "https://propmark.com.br/agencias/mfield-propoe-inteligencia-estrategica-criatividade-curadoria-e-mensuracao/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Flavio-Santos_MField_-ALTA--e1797622042517.jpg"
+    },
+    {
+      "title": "Retrospectiva 2026: os principais lançamentos da OpenAI | Fast Company Brasil",
+      "original_title": "Retrospectiva 2026: os principais lançamentos da OpenAI | Fast Company Brasil",
+      "summary": "De novos modelos de linguagem a agentes inteligentes, empresa ampliou os recursos do ChatGPT ao longo do ano.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-24",
+      "url": "https://fastcompanybrasil.com/ia/retrospectiva-2026-principais-lancamentos-openai/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Retrospectiva-openai-1.jpg"
+    },
+    {
+      "title": "PS4 e PS5 têm opções de jogos para quem quer descansar no Natal | Fast Company Brasil",
+      "original_title": "PS4 e PS5 têm opções de jogos para quem quer descansar no Natal | Fast Company Brasil",
+      "summary": "De pequenas aventuras a mundos para explorar no próprio ritmo, confira opções para jogar durante as festas de fim de ano.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-24",
+      "url": "https://fastcompanybrasil.com/games/ps4-ps5-opcoes-jogos-para-quem-quer-descansar-natal/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/PS5-e-PS4.jpg"
+    },
+    {
+      "title": "Camil questiona uso de telas à mesa em campanha de fim de ano",
+      "original_title": "Camil questiona uso de telas à mesa em campanha de fim de ano",
+      "summary": "Criado pela Lola\\TBWA, filme “O Maior Influencer” destaca o papel dos pais na formação dos hábitos e comportamentos das crianças",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-23",
+      "url": "https://propmark.com.br/anunciantes/camil-questiona-uso-de-telas-a-mesa-em-campanha-de-fim-de-ano/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Camil-campanha-LolaTBWA_OK.webp"
+    },
+    {
+      "title": "Chalamet estrela animação Not Alone, da Illumination",
+      "original_title": "Chalamet estrela animação Not Alone, da Illumination",
+      "summary": "Novo trailer apresenta a comédia sci-fi que marca a estreia do ator em uma animação de longa-metragem, ao lado de Selena Gomez, com foco em foguetes movidos a plantas e alienígenas desastrados.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Update or Die!",
+      "published_date": "2026-12-23",
+      "url": "https://updateordie.com/2026/12/23/chalamet-estrela-animacao-not-alone-da-illumination/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-44.jpg"
+    },
+    {
+      "title": "B9 Grand Prix 2026: As melhores campanhas do ano",
+      "original_title": "B9 Grand Prix 2026: As melhores campanhas do ano",
+      "summary": "As 20 ideias mais criativas e relevantes do ano nas categorias Brasil e Internacional",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "B9",
+      "published_date": "2026-12-23",
+      "url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/B9-Grand-Prix-2026-Capa.png"
+    },
+    {
+      "title": "Corona é nova cerveja oficial do Rock in Rio",
+      "original_title": "Corona é nova cerveja oficial do Rock in Rio",
+      "summary": "Acordo de patrocínio entre a marca de cerveja da Ambev e a Rock World é válido inicialmente de 2028 a 2032",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Meio & Mensagem",
+      "published_date": "2026-12-22",
+      "url": "https://www.meioemensagem.com.br/marketing/corona-e-nova-cerveja-oficial-do-rock-in-rio",
+      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/09/1280x852-rockinrio-cred-andre-luiz-moreira-shutterstock-320490218.jpg"
+    },
+    {
+      "title": "The Wayfinders: trailer da 2ª temporada",
+      "original_title": "The Wayfinders: trailer da 2ª temporada",
+      "summary": "Tamara Smart, a Thalia de Percy Jackson, volta como Oaklee Jones em teaser que eleva as apostas da fantasia da Angel Studios.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-22",
+      "url": "https://updateordie.com/2026/12/22/the-wayfinders-trailer-da-2a-temporada/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/woman_archer_interior_scene.webp"
+    },
+    {
+      "title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
+      "original_title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
+      "summary": "We’ve had the pleasure of speaking with Dr. Bill Lumsden a number of times over the years, and he always finds a way to surprise us.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-22",
+      "url": "https://coolhunting.com/food-drink/the-story-behind-glenmorangies-oldest-whisky/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
+    },
+    {
+      "title": "Mundo do Marketing",
+      "original_title": "Mundo do Marketing",
+      "summary": "O Mundo do Marketing Ã© o principal portal de conteÃºdo para os profissionais da Ã¡rea com casos de sucesso, entrevistas, pesquisas, tendÃªncias, insights, estudos de mercado, notÃ­cias, lanÃ§amentos, artigos, ativaÃ§Ãµes e promoÃ§Ãµes.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Mundo do Marketing",
+      "published_date": "2026-12-21",
+      "url": "https://mundodomarketing.com.br/",
+      "image_url": "https://framerusercontent.com/assets/zZ7K7Wran28O9hk37MEuSNvQ9g.png"
+    }
+  ]
+}

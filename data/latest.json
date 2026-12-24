@@ -1,51 +1,73 @@
 {
-  "edition_date": "2026-12-23",
+  "edition_date": "2026-12-24",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-17",
-  "window_end": "2026-12-23",
+  "window_start": "2026-12-18",
+  "window_end": "2026-12-24",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Branding",
-      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Campanhas",
+      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Estratégia & negócios",
       "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Criatividade",
-      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://propmark.com.br/agencias/publination-cria-ia-para-medir-desempenho-de-campanhas-com-creators/",
+  "lead_url": "https://propmark.com.br/anunciantes/camil-questiona-uso-de-telas-a-mesa-em-campanha-de-fim-de-ano/",
   "stories": [
     {
-      "title": "Publination cria IA para medir desempenho de campanhas com creators",
-      "original_title": "Publination cria IA para medir desempenho de campanhas com creators",
-      "summary": "Batizada de Ecoa, plataforma analisa conteúdos, intenção de compra, sentimento do público e presença de marcas em ferramentas de inteligência artificial",
+      "title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
+      "original_title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
+      "summary": "CEO Flavio Santos fala sobre objetivo ser conectar influência aos desafios dos negócios dos clientes e usar conteúdo como protagonista das campanhas",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "propmark",
+      "published_date": "2026-12-24",
+      "url": "https://propmark.com.br/agencias/mfield-propoe-inteligencia-estrategica-criatividade-curadoria-e-mensuracao/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Flavio-Santos_MField_-ALTA--e1797622042517.jpg"
+    },
+    {
+      "title": "Retrospectiva 2026: os principais lançamentos da OpenAI | Fast Company Brasil",
+      "original_title": "Retrospectiva 2026: os principais lançamentos da OpenAI | Fast Company Brasil",
+      "summary": "De novos modelos de linguagem a agentes inteligentes, empresa ampliou os recursos do ChatGPT ao longo do ano.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-24",
+      "url": "https://fastcompanybrasil.com/ia/retrospectiva-2026-principais-lancamentos-openai/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Retrospectiva-openai-1.jpg"
+    },
+    {
+      "title": "PS4 e PS5 têm opções de jogos para quem quer descansar no Natal | Fast Company Brasil",
+      "original_title": "PS4 e PS5 têm opções de jogos para quem quer descansar no Natal | Fast Company Brasil",
+      "summary": "De pequenas aventuras a mundos para explorar no próprio ritmo, confira opções para jogar durante as festas de fim de ano.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-24",
+      "url": "https://fastcompanybrasil.com/games/ps4-ps5-opcoes-jogos-para-quem-quer-descansar-natal/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/PS5-e-PS4.jpg"
+    },
+    {
+      "title": "Camil questiona uso de telas à mesa em campanha de fim de ano",
+      "original_title": "Camil questiona uso de telas à mesa em campanha de fim de ano",
+      "summary": "Criado pela Lola\\TBWA, filme “O Maior Influencer” destaca o papel dos pais na formação dos hábitos e comportamentos das crianças",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "propmark",
       "published_date": "2026-12-23",
-      "url": "https://propmark.com.br/agencias/publination-cria-ia-para-medir-desempenho-de-campanhas-com-creators/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Publination_Veronica_Op1.jpg.webp"
-    },
-    {
-      "title": "\"Nunca deixamos de nos reinventar\", diz gerente de marketing da Sadia",
-      "original_title": "\"Nunca deixamos de nos reinventar\", diz gerente de marketing da Sadia",
-      "summary": "Para o propmark, Marina Secaf, gerente-executiva de marketing da companhia, detalha as próximas prioridades da marca",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "propmark",
-      "published_date": "2026-12-23",
-      "url": "https://propmark.com.br/anunciantes/nunca-deixamos-de-nos-reinventar-diz-gerente-de-marketing-da-sadia/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/DSC02521.jpg-e1797620953467.webp"
+      "url": "https://propmark.com.br/anunciantes/camil-questiona-uso-de-telas-a-mesa-em-campanha-de-fim-de-ano/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Camil-campanha-LolaTBWA_OK.webp"
     },
     {
       "title": "Chalamet estrela animação Not Alone, da Illumination",
@@ -59,26 +81,15 @@
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-44.jpg"
     },
     {
-      "title": "Google admite queda nos cliques em sites após avanço da busca por IA | Fast Company Brasil",
-      "original_title": "Google admite queda nos cliques em sites após avanço da busca por IA | Fast Company Brasil",
-      "summary": "Google pediu desculpas pela publicação e afirmou que o texto não refletia as orientações oficiais da empresa sobre os efeitos da IA na Busca.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Fast Company Brasil",
+      "title": "B9 Grand Prix 2026: As melhores campanhas do ano",
+      "original_title": "B9 Grand Prix 2026: As melhores campanhas do ano",
+      "summary": "As 20 ideias mais criativas e relevantes do ano nas categorias Brasil e Internacional",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "B9",
       "published_date": "2026-12-23",
-      "url": "https://fastcompanybrasil.com/tech/google-admite-queda-cliques-sites-avanco-busca-ia/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Google-buscas-1.jpg"
-    },
-    {
-      "title": "Compras de Natal: 8 cuidados para evitar golpes na internet | Fast Company Brasil",
-      "original_title": "Compras de Natal: 8 cuidados para evitar golpes na internet | Fast Company Brasil",
-      "summary": "Ofertas falsas, páginas que imitam lojas conhecidas e mensagens suspeitas estão entre os riscos das compras online neste fim de ano.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
-      "category": "Cultura digital",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-23",
-      "url": "https://fastcompanybrasil.com/money/compras-natal-8-cuidados-evitar-golpes-internet/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/compras-natal.jpg"
+      "url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
+      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/B9-Grand-Prix-2026-Capa.png"
     },
     {
       "title": "Corona é nova cerveja oficial do Rock in Rio",
@@ -114,26 +125,15 @@
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
     },
     {
-      "title": "Fanta reforÃ§a linha Zero em meio Ã disparada do consumo sem aÃ§Ãºcar - Mundo do Marketing",
-      "original_title": "Fanta reforÃ§a linha Zero em meio Ã disparada do consumo sem aÃ§Ãºcar - Mundo do Marketing",
-      "summary": "Categoria cresce duas vezes mais rÃ¡pido que as versÃµes regulares no Brasil; lanÃ§amento de Fanta Uva Zero integra estratÃ©gia da Coca-Cola para ampliar opÃ§Ãµes e acompanhar novos hÃ¡bitos de consumo",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
-      "source": "Mundo do Marketing",
-      "published_date": "2026-12-21",
-      "url": "https://mundodomarketing.com.br/fanta-reforca-linha-zero-em-meio-a-disparada-do-consumo-sem-acucar",
-      "image_url": "https://framerusercontent.com/images/oZuzDoJaDn67RXxGANKUww3BXY.jpg?width=1920&height=1080"
-    },
-    {
-      "title": "Festival do Clube 2026 - Clube de Criação",
-      "original_title": "Festival do Clube 2026 - Clube de Criação",
-      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
+      "title": "Mundo do Marketing",
+      "original_title": "Mundo do Marketing",
+      "summary": "O Mundo do Marketing Ã© o principal portal de conteÃºdo para os profissionais da Ã¡rea com casos de sucesso, entrevistas, pesquisas, tendÃªncias, insights, estudos de mercado, notÃ­cias, lanÃ§amentos, artigos, ativaÃ§Ãµes e promoÃ§Ãµes.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
       "category": "Estratégia & negócios",
-      "source": "Clube de Criação",
+      "source": "Mundo do Marketing",
       "published_date": "2026-12-21",
-      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
+      "url": "https://mundodomarketing.com.br/",
+      "image_url": "https://framerusercontent.com/assets/zZ7K7Wran28O9hk37MEuSNvQ9g.png"
     }
   ]
 }
