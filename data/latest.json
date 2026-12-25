@@ -9,43 +9,43 @@
   "signals": [
     {
       "title": "Campanhas",
-      "description": "4 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Criatividade",
-      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Estratégia & negócios",
-      "description": "1 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Branding",
+      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
   "lead_url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
   "stories": [
     {
-      "title": "Nova série de Harry Potter estreia no Natal, mas J.K. Rowling divide os fãs",
-      "original_title": "Nova série de Harry Potter estreia no Natal, mas J.K. Rowling divide os fãs",
-      "summary": "Protestos, críticas do elenco e campanhas publicitárias controversas mostram os desafios da HBO na retomada de uma das maiores franquias do entretenimento.",
+      "title": "O que acontece quando fãs de Beyoncé, BTS e Anitta se unem por uma causa?",
+      "original_title": "O que acontece quando fãs de Beyoncé, BTS e Anitta se unem por uma causa?",
+      "summary": "Das campanhas de doação de sangue às mobilizações eleitorais, comunidades de fãs mostram que sua capacidade de organização ultrapassa o universo do entretenimento.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
       "category": "Campanhas",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-25",
-      "url": "https://fastcompanybrasil.com/creators-tech/serie-harry-potter-hbo-estreia-polemicas/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/harry-potter-hbo-jk-rowling-protestos.jpg"
+      "url": "https://fastcompanybrasil.com/impacto/fandoms-mobilizacao-social/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Fandons.jpg"
     },
     {
-      "title": "Férias do trabalho? Veja prompt para criar mensagem de ausência no Outlook | Fast Company Brasil",
-      "original_title": "Férias do trabalho? Veja prompt para criar mensagem de ausência no Outlook | Fast Company Brasil",
-      "summary": "A configuração permite definir o período de ausência e personalizar respostas para contatos internos e externos.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
+      "title": "Anotar as ansiedades ajuda a reduzir o estresse? Entenda | Fast Company Brasil",
+      "original_title": "Anotar as ansiedades ajuda a reduzir o estresse? Entenda | Fast Company Brasil",
+      "summary": "Registrar preocupações é uma das estratégias que podem ajudar a desacelerar os pensamentos e recuperar a calma.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-25",
-      "url": "https://fastcompanybrasil.com/ia/ferias-trabalho-veja-prompt-criar-mensagem-ausencia-outlook/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/ferias-prompt.jpg"
+      "url": "https://fastcompanybrasil.com/worklife/bem-estar/anotar-as-ansiedades-ajuda-a-reduzir-o-estresse-entenda/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/exercicios-ansiedade.jpg"
     },
     {
       "title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
@@ -70,26 +70,15 @@
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/carlos-muza-hpjSkU2UYSU-unsplash.webp"
     },
     {
-      "title": "This Year in Commerce Media: Six shifts that defined 2026",
-      "original_title": "This Year in Commerce Media: Six shifts that defined 2026",
-      "summary": "Commerce media networks expand beyond retail in 2026, reshaping advertising with AI agents, measurement challenges and the fight for brand budgets in a rapidly evolving landscape.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "The Drum",
-      "published_date": "2026-12-24",
-      "url": "https://www.thedrum.com/opinion/this-year-in-commerce-media-six-shifts-that-defined-2026",
-      "image_url": "https://thedrum-media.imgix.net/thedrum-user-assets-prod/s3/images/original/commerce-media-airport-cart.jpg?w=1280&ar=default&fit=crop&crop=faces&auto=format"
-    },
-    {
-      "title": "Judge of the Day: Bulletproof’s Mark Armstrong asks who paid the price for AI",
-      "original_title": "Judge of the Day: Bulletproof’s Mark Armstrong asks who paid the price for AI",
-      "summary": "Mark Armstrong helped establish all four of Bulletproof’s studios across Asia-Pacific, from Singapore to Shanghai. As executive creative director at the independent strategic br ...",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "The Drum",
-      "published_date": "2026-12-24",
-      "url": "https://www.thedrum.com/news/judge-of-the-day-bulletproof-s-mark-armstrong-asks-who-paid-the-price-for-ai",
-      "image_url": ""
+      "title": "Chalamet estrela animação Not Alone, da Illumination",
+      "original_title": "Chalamet estrela animação Not Alone, da Illumination",
+      "summary": "Novo trailer apresenta a comédia sci-fi que marca a estreia do ator em uma animação de longa-metragem, ao lado de Selena Gomez, com foco em foguetes movidos a plantas e alienígenas desastrados.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Update or Die!",
+      "published_date": "2026-12-23",
+      "url": "https://updateordie.com/2026/12/23/chalamet-estrela-animacao-not-alone-da-illumination/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-44.jpg"
     },
     {
       "title": "B9 Grand Prix 2026: As melhores campanhas do ano",
@@ -101,6 +90,17 @@
       "published_date": "2026-12-23",
       "url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
       "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/B9-Grand-Prix-2026-Capa.png"
+    },
+    {
+      "title": "A Arquitetura da Transmissão ao Vivo em Tempo Real: Como a Baixa Latência Transformou o Entretenimento Interativo Digital",
+      "original_title": "A Arquitetura da Transmissão ao Vivo em Tempo Real: Como a Baixa Latência Transformou o Entretenimento Interativo Digital",
+      "summary": "A evolução das redes de distribuição de conteúdo (CDNs) e dos protocolos de transmissão de vídeo redefiniu fundamentalmente…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
+      "category": "Cultura digital",
+      "source": "Update or Die!",
+      "published_date": "2026-12-23",
+      "url": "https://updateordie.com/2026/12/23/a-arquitetura-da-transmissao-ao-vivo-em-tempo-real-como-a-baixa-latencia-transformou-o-entretenimento-interativo-digital/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/arquitetura-transmissao-ao-vivo-tempo-real-baixa-latencia.webp"
     },
     {
       "title": "Corona é nova cerveja oficial do Rock in Rio",
@@ -125,15 +125,15 @@
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
     },
     {
-      "title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
-      "original_title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
-      "summary": "Sant Roch made its name on saunas and cold plunges. Now it has opened a café across the Tuileries Garden, at 194 rue Rivoli, on the corner of Saint-Roch.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
+      "title": "Festival do Clube 2026 - Clube de Criação",
+      "original_title": "Festival do Clube 2026 - Clube de Criação",
+      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Clube de Criação",
       "published_date": "2026-12-21",
-      "url": "https://coolhunting.com/design/sant-roch-opens-a-cafe-across-from-the-tuileries/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSF0473-scaled.jpg"
+      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
     }
   ]
 }
