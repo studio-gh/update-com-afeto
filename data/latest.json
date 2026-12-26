@@ -8,23 +8,34 @@
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Estratégia & negócios",
-      "description": "3 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Campanhas",
-      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Criatividade",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Branding",
       "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
+  "lead_url": "https://fastcompanybrasil.com/creators-tech/o-que-e-lore-marketing-marcas/",
   "stories": [
+    {
+      "title": "Por que marcas como Duolingo estão criando seus próprios universos",
+      "original_title": "Por que marcas como Duolingo estão criando seus próprios universos",
+      "summary": "Eleita palavra do ano nas redes sociais, lore descreve uma tendência que está mudando a forma como marcas criam histórias com seus fãs.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-26",
+      "url": "https://fastcompanybrasil.com/creators-tech/o-que-e-lore-marketing-marcas/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/lore-marketing-universos-narrativos.jpg"
+    },
     {
       "title": "5 dicas práticas para se desconectar durante as festas de fim de ano | Fast Company Brasil",
       "original_title": "5 dicas práticas para se desconectar durante as festas de fim de ano | Fast Company Brasil",
@@ -37,15 +48,26 @@
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/desconectar-celular.jpg"
     },
     {
-      "title": "Vale do Silício transforma brindes corporativos em artigos de moda | Fast Company Brasil",
-      "original_title": "Vale do Silício transforma brindes corporativos em artigos de moda | Fast Company Brasil",
-      "summary": "Em meio ao desgaste da imagem das empresas de IA, roupas e acessórios viram ferramentas para conquistar credibilidade e reconhecimento.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Fast Company Brasil",
+      "title": "Palavras, esboços, imagens? As 6 melhores formas de mostrar à IA o que você quer",
+      "original_title": "Palavras, esboços, imagens? As 6 melhores formas de mostrar à IA o que você quer",
+      "summary": "Palavras, esboços, imagens de inspiração, capturas anotadas e Figma. O designer Ayon revisou os 1.933 prompts que escreveu em um ano e mostra por que o trabalho começa antes da caixa de texto.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
       "published_date": "2026-12-26",
-      "url": "https://fastcompanybrasil.com/tech/os-melhores-lancamentos-do-vale-do-silicio-em-2026-os-colecionaveis-das-marcas/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/moda_Silicon-Valley.jpg"
+      "url": "https://updateordie.com/2026/12/26/6-formas-de-mostrar-a-ia-o-que-voce-quer-segundo-um-designer/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/6-formas-mostrar-ia-o-que-voce-quer-1100.webp"
+    },
+    {
+      "title": "“Essa sua ideia é ótima”: como fazer a IA parar de concordar com tudo",
+      "original_title": "“Essa sua ideia é ótima”: como fazer a IA parar de concordar com tudo",
+      "summary": "“Essa sua ideia é ótima.” Se um chat de IA já te disse isso, desconfie: ele provavelmente estava…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-26",
+      "url": "https://updateordie.com/2026/12/26/essa-sua-ideia-e-otima-como-fazer-a-ia-parar-de-concordar-com-tudo/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/conselho-de-ias-tapete-vermelho.webp"
     },
     {
       "title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
@@ -70,17 +92,6 @@
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/carlos-muza-hpjSkU2UYSU-unsplash.webp"
     },
     {
-      "title": "Chalamet estrela animação Not Alone, da Illumination",
-      "original_title": "Chalamet estrela animação Not Alone, da Illumination",
-      "summary": "Novo trailer apresenta a comédia sci-fi que marca a estreia do ator em uma animação de longa-metragem, ao lado de Selena Gomez, com foco em foguetes movidos a plantas e alienígenas desastrados.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Update or Die!",
-      "published_date": "2026-12-23",
-      "url": "https://updateordie.com/2026/12/23/chalamet-estrela-animacao-not-alone-da-illumination/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-44.jpg"
-    },
-    {
       "title": "B9 Grand Prix 2026: As melhores campanhas do ano",
       "original_title": "B9 Grand Prix 2026: As melhores campanhas do ano",
       "summary": "As 20 ideias mais criativas e relevantes do ano nas categorias Brasil e Internacional",
@@ -90,17 +101,6 @@
       "published_date": "2026-12-23",
       "url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
       "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/B9-Grand-Prix-2026-Capa.png"
-    },
-    {
-      "title": "A Arquitetura da Transmissão ao Vivo em Tempo Real: Como a Baixa Latência Transformou o Entretenimento Interativo Digital",
-      "original_title": "A Arquitetura da Transmissão ao Vivo em Tempo Real: Como a Baixa Latência Transformou o Entretenimento Interativo Digital",
-      "summary": "A evolução das redes de distribuição de conteúdo (CDNs) e dos protocolos de transmissão de vídeo redefiniu fundamentalmente…",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre cultura digital e suas implicações para marcas e comunicação.",
-      "category": "Cultura digital",
-      "source": "Update or Die!",
-      "published_date": "2026-12-23",
-      "url": "https://updateordie.com/2026/12/23/a-arquitetura-da-transmissao-ao-vivo-em-tempo-real-como-a-baixa-latencia-transformou-o-entretenimento-interativo-digital/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/arquitetura-transmissao-ao-vivo-tempo-real-baixa-latencia.webp"
     },
     {
       "title": "Corona é nova cerveja oficial do Rock in Rio",
@@ -125,15 +125,15 @@
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
     },
     {
-      "title": "Festival do Clube 2026 - Clube de Criação",
-      "original_title": "Festival do Clube 2026 - Clube de Criação",
-      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Clube de Criação",
+      "title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
+      "original_title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
+      "summary": "Sant Roch made its name on saunas and cold plunges. Now it has opened a café across the Tuileries Garden, at 194 rue Rivoli, on the corner of Saint-Roch.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
       "published_date": "2026-12-21",
-      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
-      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
+      "url": "https://coolhunting.com/design/sant-roch-opens-a-cafe-across-from-the-tuileries/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSF0473-scaled.jpg"
     }
   ]
 }
