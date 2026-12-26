@@ -1,20 +1,20 @@
 {
-  "edition_date": "2026-12-25",
+  "edition_date": "2026-12-26",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-19",
-  "window_end": "2026-12-25",
+  "window_start": "2026-12-20",
+  "window_end": "2026-12-26",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Campanhas",
-      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Estratégia & negócios",
+      "description": "3 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Estratégia & negócios",
-      "description": "3 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
@@ -26,26 +26,26 @@
   "lead_url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
   "stories": [
     {
-      "title": "O que acontece quando fãs de Beyoncé, BTS e Anitta se unem por uma causa?",
-      "original_title": "O que acontece quando fãs de Beyoncé, BTS e Anitta se unem por uma causa?",
-      "summary": "Das campanhas de doação de sangue às mobilizações eleitorais, comunidades de fãs mostram que sua capacidade de organização ultrapassa o universo do entretenimento.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
+      "title": "5 dicas práticas para se desconectar durante as festas de fim de ano | Fast Company Brasil",
+      "original_title": "5 dicas práticas para se desconectar durante as festas de fim de ano | Fast Company Brasil",
+      "summary": "Desconectar-se não exige abandonar a tecnologia, mas estabelecer momentos para deixar o celular de lado e aproveitar outras experiências.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
       "source": "Fast Company Brasil",
-      "published_date": "2026-12-25",
-      "url": "https://fastcompanybrasil.com/impacto/fandoms-mobilizacao-social/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Fandons.jpg"
+      "published_date": "2026-12-26",
+      "url": "https://fastcompanybrasil.com/worklife/5-dicas-praticas-desconectar-durante-festas-fim-de-ano/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/desconectar-celular.jpg"
     },
     {
-      "title": "Anotar as ansiedades ajuda a reduzir o estresse? Entenda | Fast Company Brasil",
-      "original_title": "Anotar as ansiedades ajuda a reduzir o estresse? Entenda | Fast Company Brasil",
-      "summary": "Registrar preocupações é uma das estratégias que podem ajudar a desacelerar os pensamentos e recuperar a calma.",
+      "title": "Vale do Silício transforma brindes corporativos em artigos de moda | Fast Company Brasil",
+      "original_title": "Vale do Silício transforma brindes corporativos em artigos de moda | Fast Company Brasil",
+      "summary": "Em meio ao desgaste da imagem das empresas de IA, roupas e acessórios viram ferramentas para conquistar credibilidade e reconhecimento.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
       "category": "Estratégia & negócios",
       "source": "Fast Company Brasil",
-      "published_date": "2026-12-25",
-      "url": "https://fastcompanybrasil.com/worklife/bem-estar/anotar-as-ansiedades-ajuda-a-reduzir-o-estresse-entenda/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/exercicios-ansiedade.jpg"
+      "published_date": "2026-12-26",
+      "url": "https://fastcompanybrasil.com/tech/os-melhores-lancamentos-do-vale-do-silicio-em-2026-os-colecionaveis-das-marcas/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/moda_Silicon-Valley.jpg"
     },
     {
       "title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
