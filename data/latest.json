@@ -8,18 +8,18 @@
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Campanhas",
-      "description": "3 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
       "title": "Criatividade",
-      "description": "3 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Branding",
       "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Estratégia & negócios",
+      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
@@ -48,15 +48,15 @@
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/neurociencia-estresse-resiliencia-2027.jpg"
     },
     {
-      "title": "BETC lança Peugeot E-208 GTi com trocadilhos visuais",
-      "original_title": "BETC lança Peugeot E-208 GTi com trocadilhos visuais",
-      "summary": "Em filme de 60 segundos dirigido por Torben Kjelstrup, ruas, cafés e varandas de Barcelona escondem referências ao automobilismo para quem entende o que significam as três letras.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
+      "title": "Urso da Coca escolhe Pepsi no Super Bowl",
+      "original_title": "Urso da Coca escolhe Pepsi no Super Bowl",
+      "summary": "Em \"The Choice\", dirigido por Taika Waititi, um urso polar de olhos vendados participa do Desafio Pepsi e entra em crise ao descobrir que prefere a rival.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
       "source": "Update or Die!",
-      "published_date": "2026-12-26",
-      "url": "https://updateordie.com/2026/12/26/betc-lanca-peugeot-e-208-gti-com-trocadilhos-visuais/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/p3.jpg"
+      "published_date": "2026-12-27",
+      "url": "https://updateordie.com/2026/12/27/urso-da-coca-escolhe-pepsi-no-super-bowl/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/urso-polar-pepsi-the-choice-super-bowl.webp"
     },
     {
       "title": "Urso da Coca escolhe Pepsi no Super Bowl",
@@ -65,8 +65,8 @@
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
       "source": "Update or Die!",
-      "published_date": "2026-12-26",
-      "url": "https://updateordie.com/2026/12/26/urso-da-coca-escolhe-pepsi-no-super-bowl/",
+      "published_date": "2026-12-27",
+      "url": "https://updateordie.com/2026/12/27/urso-da-coca-escolhe-pepsi-no-super-bowl/",
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/urso-polar-pepsi-the-choice-super-bowl.webp"
     },
     {
