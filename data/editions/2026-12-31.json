@@ -5,11 +5,11 @@
   "window_start": "2026-12-25",
   "window_end": "2026-12-31",
   "edition_name": "Update com Afeto",
-  "editor_letter": "Esta edição reúne 6 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "editor_letter": "Esta edição reúne 8 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
       "title": "Branding",
-      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "4 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
@@ -37,15 +37,37 @@
       "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/retrospectiva-2026-games.jpg"
     },
     {
-      "title": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia | Fast Company Brasil",
-      "original_title": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia | Fast Company Brasil",
-      "summary": "Uso de agentes de IA e novas aplicações científicas estão entre as tendências que podem ganhar espaço em 2027.",
+      "title": "Cadeia do livro cresce no Brasil e movimenta bilhões | Fast Company Brasil",
+      "original_title": "Cadeia do livro cresce no Brasil e movimenta bilhões | Fast Company Brasil",
+      "summary": "Estudo da Câmara Brasileira do Livro mostra a expansão do setor entre 2023 e 2025, com avanço do empreendedorismo e geração de empregos.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
       "category": "Comportamento",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-31",
-      "url": "https://fastcompanybrasil.com/ia/ia-2027-quatro-tendencias-podem-mudar-futuro-da-tecnologia/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/ia-2027.jpg"
+      "url": "https://fastcompanybrasil.com/money/cadeia-do-livro-cresce-no-brasil-e-movimenta-bilhoes-em-remuneracao/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/livros_mercado-livreiro-no-Brasil.jpg"
+    },
+    {
+      "title": "Congresso dos EUA convoca CEOs de Google, Meta e OpenAI para discutir regulação da IA",
+      "original_title": "Congresso dos EUA convoca CEOs de Google, Meta e OpenAI para discutir regulação da IA",
+      "summary": "Audiência marcada para fevereiro de 2027 também terá a participação de executivos da Anthropic e da SpaceX",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "propmark",
+      "published_date": "2026-12-30",
+      "url": "https://propmark.com.br/digital/congresso-dos-eua-convoca-ceos-de-google-meta-e-openai-para-discutir-regulacao-da-ia/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/louis-velazquez-XWW746i6WoM-unsplash.jpg"
+    },
+    {
+      "title": "Corinthians e Ademicon fecham acordo de patrocínio por três anos",
+      "original_title": "Corinthians e Ademicon fecham acordo de patrocínio por três anos",
+      "summary": "Marca ocupará espaço na camisa do time masculino a partir de janeiro de 2027; parceria também prevê lançamento de consórcio exclusivo",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "propmark",
+      "published_date": "2026-12-30",
+      "url": "https://propmark.com.br/anunciantes/corinthians-e-ademicon-fecham-acordo-de-patrocinio-por-tres-anos/",
+      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Screenshot_20261230_124843_Titan.webp"
     },
     {
       "title": "Inside Breezm’s NYC Flagship - COOL HUNTING®",
