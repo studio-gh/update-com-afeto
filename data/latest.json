@@ -1,139 +1,95 @@
 {
-  "edition_date": "2026-12-27",
+  "edition_date": "2026-12-31",
   "status": "published",
-  "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-27",
+  "notice": "Edição menor de fim de ano: as fontes publicaram menos nesta semana, então esta edição reúne só as matérias elegíveis encontradas, sem completar com conteúdo fora da janela.",
+  "window_start": "2026-12-25",
+  "window_end": "2026-12-31",
   "edition_name": "Update com Afeto",
-  "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "editor_letter": "Esta edição reúne 6 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
-    {
-      "title": "Criatividade",
-      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
     {
       "title": "Branding",
       "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
-      "title": "Estratégia & negócios",
-      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "title": "Criatividade",
+      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Comportamento",
+      "description": "1 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
+  "lead_url": "https://fastcompanybrasil.com/games/2026-o-ano-em-que-o-game-mais-esperado-finalmente-chegou/",
   "stories": [
     {
-      "title": "Dolly Parton disse não para o Elvis | Fast Company Brasil",
-      "original_title": "Dolly Parton disse não para o Elvis | Fast Company Brasil",
-      "summary": "A cantora mostrou que é possível construir uma marca pessoal forte sem abrir mão da identidade, dos valores e das próprias escolhas.",
+      "title": "2026: o ano em que o game mais esperado finalmente chegou | Fast Company Brasil",
+      "original_title": "2026: o ano em que o game mais esperado finalmente chegou | Fast Company Brasil",
+      "summary": "Da IA aos recordes de GTA VI, o ano foi marcado por mudanças tecnológicas e novas oportunidades de negócios na indústria de games.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
       "category": "Branding",
       "source": "Fast Company Brasil",
-      "published_date": "2026-12-27",
-      "url": "https://fastcompanybrasil.com/design/dolly-parton-disse-nao-para-o-elvis/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Dolly-Parton_Elvis-Presley.jpg"
+      "published_date": "2026-12-31",
+      "url": "https://fastcompanybrasil.com/games/2026-o-ano-em-que-o-game-mais-esperado-finalmente-chegou/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/retrospectiva-2026-games.jpg"
     },
     {
-      "title": "5 dicas da neurociência para lidar com o estresse em 2027",
-      "original_title": "5 dicas da neurociência para lidar com o estresse em 2027",
-      "summary": "Conheça cinco estratégias baseadas na neurociência para lidar com o estresse, desenvolver resiliência e trabalhar melhor em 2027.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
+      "title": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia | Fast Company Brasil",
+      "original_title": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia | Fast Company Brasil",
+      "summary": "Uso de agentes de IA e novas aplicações científicas estão entre as tendências que podem ganhar espaço em 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
       "source": "Fast Company Brasil",
-      "published_date": "2026-12-27",
-      "url": "https://fastcompanybrasil.com/worklife/bem-estar/neurociencia-estresse-resiliencia-2027/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/neurociencia-estresse-resiliencia-2027.jpg"
+      "published_date": "2026-12-31",
+      "url": "https://fastcompanybrasil.com/ia/ia-2027-quatro-tendencias-podem-mudar-futuro-da-tecnologia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/ia-2027.jpg"
     },
     {
-      "title": "Urso da Coca escolhe Pepsi no Super Bowl",
-      "original_title": "Urso da Coca escolhe Pepsi no Super Bowl",
-      "summary": "Em \"The Choice\", dirigido por Taika Waititi, um urso polar de olhos vendados participa do Desafio Pepsi e entra em crise ao descobrir que prefere a rival.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Update or Die!",
-      "published_date": "2026-12-27",
-      "url": "https://updateordie.com/2026/12/27/urso-da-coca-escolhe-pepsi-no-super-bowl/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/urso-polar-pepsi-the-choice-super-bowl.webp"
-    },
-    {
-      "title": "Urso da Coca escolhe Pepsi no Super Bowl",
-      "original_title": "Urso da Coca escolhe Pepsi no Super Bowl",
-      "summary": "Em \"The Choice\", dirigido por Taika Waititi, um urso polar de olhos vendados participa do Desafio Pepsi e entra em crise ao descobrir que prefere a rival.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Update or Die!",
-      "published_date": "2026-12-27",
-      "url": "https://updateordie.com/2026/12/27/urso-da-coca-escolhe-pepsi-no-super-bowl/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/urso-polar-pepsi-the-choice-super-bowl.webp"
-    },
-    {
-      "title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
-      "original_title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
-      "summary": "CEO Flavio Santos fala sobre objetivo ser conectar influência aos desafios dos negócios dos clientes e usar conteúdo como protagonista das campanhas",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "propmark",
-      "published_date": "2026-12-24",
-      "url": "https://propmark.com.br/agencias/mfield-propoe-inteligencia-estrategica-criatividade-curadoria-e-mensuracao/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Flavio-Santos_MField_-ALTA--e1797622042517.jpg"
-    },
-    {
-      "title": "71% dos líderes de marketing não sabem medir retorno de conteúdo",
-      "original_title": "71% dos líderes de marketing não sabem medir retorno de conteúdo",
-      "summary": "Pesquisa global da Tag, empresa do Grupo Dentsu, com 1.950 executivos em 14 mercados, aponta desafios na mensuração de resultados e na produção em escala",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "propmark",
-      "published_date": "2026-12-24",
-      "url": "https://propmark.com.br/mercado/71-dos-lideres-de-marketing-nao-sabem-medir-retorno-de-conteudo/",
-      "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/carlos-muza-hpjSkU2UYSU-unsplash.webp"
-    },
-    {
-      "title": "B9 Grand Prix 2026: As melhores campanhas do ano",
-      "original_title": "B9 Grand Prix 2026: As melhores campanhas do ano",
-      "summary": "As 20 ideias mais criativas e relevantes do ano nas categorias Brasil e Internacional",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "B9",
-      "published_date": "2026-12-23",
-      "url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
-      "image_url": "https://storage.ghost.io/c/b8/a4/b8a4ba23-e08d-42f7-b459-b1bcab5b8867/content/images/size/w1200/2026/12/B9-Grand-Prix-2026-Capa.png"
-    },
-    {
-      "title": "Corona é nova cerveja oficial do Rock in Rio",
-      "original_title": "Corona é nova cerveja oficial do Rock in Rio",
-      "summary": "Acordo de patrocínio entre a marca de cerveja da Ambev e a Rock World é válido inicialmente de 2028 a 2032",
+      "title": "Inside Breezm’s NYC Flagship - COOL HUNTING®",
+      "original_title": "Inside Breezm’s NYC Flagship - COOL HUNTING®",
+      "summary": "Breezm eyewear began in Seoul in 2016 when three founders set out to rethink eyewear using digital tools and 3D printing. The brand launched in 2018, and Breezm has built a strong presence across 1…",
       "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
       "category": "Branding",
-      "source": "Meio & Mensagem",
-      "published_date": "2026-12-22",
-      "url": "https://www.meioemensagem.com.br/marketing/corona-e-nova-cerveja-oficial-do-rock-in-rio",
-      "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/09/1280x852-rockinrio-cred-andre-luiz-moreira-shutterstock-320490218.jpg"
+      "source": "Cool Hunting",
+      "published_date": "2026-12-30",
+      "url": "https://coolhunting.com/uncategorized/inside-breezms-nyc-flagship/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/87C83D60-F766-488B-AEF2-5BC6A445B4D3_1_201_a-scaled.jpeg"
     },
     {
-      "title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
-      "original_title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
-      "summary": "We’ve had the pleasure of speaking with Dr. Bill Lumsden a number of times over the years, and he always finds a way to surprise us.",
+      "title": "Haven / Nanga Skyline Zip Jacket - COOL HUNTING®",
+      "original_title": "Haven / Nanga Skyline Zip Jacket - COOL HUNTING®",
+      "summary": "The HAVEN x NANGA Skyline Jacket cossets 860-fill Polish goose down in a 10-denier recycled nylon ripstop shell, quilted in gradient diamond baffles that give it street smarts. Underarm gussets kee…",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
       "source": "Cool Hunting",
-      "published_date": "2026-12-22",
-      "url": "https://coolhunting.com/food-drink/the-story-behind-glenmorangies-oldest-whisky/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
+      "published_date": "2026-12-30",
+      "url": "https://coolhunting.com/buy/haven-nanga-skyline-zip-jacket/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/HAVEN-NANGA-Skyline-Zip-Jacket-Black-2_cc0bb6c7-0ab2-48af-a686-c1a8522f4ffa.jpg"
     },
     {
-      "title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
-      "original_title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
-      "summary": "Sant Roch made its name on saunas and cold plunges. Now it has opened a café across the Tuileries Garden, at 194 rue Rivoli, on the corner of Saint-Roch.",
+      "title": "Samsung transforma a palavra “luz” em kits de presente para funcionários",
+      "original_title": "Samsung transforma a palavra “luz” em kits de presente para funcionários",
+      "summary": "O que você precisa saber 1 O projeto “Samsung Merch: I Brought the Light” criou dois kits de…",
       "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
       "category": "Criatividade",
-      "source": "Cool Hunting",
-      "published_date": "2026-12-21",
-      "url": "https://coolhunting.com/design/sant-roch-opens-a-cafe-across-from-the-tuileries/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSF0473-scaled.jpg"
+      "source": "Update or Die!",
+      "published_date": "2026-12-30",
+      "url": "https://updateordie.com/2026/12/30/samsung-transforma-a-palavra-luz-em-kits-de-presente-para-funcionarios/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/fabric_wrapped_gift-u_CkzV7wHX.webp"
+    },
+    {
+      "title": "NFL celebra a alegria de brincar em filme",
+      "original_title": "NFL celebra a alegria de brincar em filme",
+      "summary": "Criado pela 72andSunny a partir de uma ideia de estudantes da Universidade de Oregon, o filme \"Pure Joy\" mostra o entusiasmo de uma criança ao ser convidada para brincar.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-29",
+      "url": "https://updateordie.com/2026/12/29/nfl-celebra-a-alegria-de-brincar-em-filme/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/NFL5.jpg"
     }
   ]
 }

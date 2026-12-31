@@ -1,0 +1,95 @@
+{
+  "edition_date": "2026-12-31",
+  "status": "published",
+  "notice": "Edição menor de fim de ano: as fontes publicaram menos nesta semana, então esta edição reúne só as matérias elegíveis encontradas, sem completar com conteúdo fora da janela.",
+  "window_start": "2026-12-25",
+  "window_end": "2026-12-31",
+  "edition_name": "Update com Afeto",
+  "editor_letter": "Esta edição reúne 6 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
+  "signals": [
+    {
+      "title": "Branding",
+      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Criatividade",
+      "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Comportamento",
+      "description": "1 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    }
+  ],
+  "lead_url": "https://fastcompanybrasil.com/games/2026-o-ano-em-que-o-game-mais-esperado-finalmente-chegou/",
+  "stories": [
+    {
+      "title": "2026: o ano em que o game mais esperado finalmente chegou | Fast Company Brasil",
+      "original_title": "2026: o ano em que o game mais esperado finalmente chegou | Fast Company Brasil",
+      "summary": "Da IA aos recordes de GTA VI, o ano foi marcado por mudanças tecnológicas e novas oportunidades de negócios na indústria de games.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-31",
+      "url": "https://fastcompanybrasil.com/games/2026-o-ano-em-que-o-game-mais-esperado-finalmente-chegou/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/retrospectiva-2026-games.jpg"
+    },
+    {
+      "title": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia | Fast Company Brasil",
+      "original_title": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia | Fast Company Brasil",
+      "summary": "Uso de agentes de IA e novas aplicações científicas estão entre as tendências que podem ganhar espaço em 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
+      "category": "Comportamento",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-31",
+      "url": "https://fastcompanybrasil.com/ia/ia-2027-quatro-tendencias-podem-mudar-futuro-da-tecnologia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/ia-2027.jpg"
+    },
+    {
+      "title": "Inside Breezm’s NYC Flagship - COOL HUNTING®",
+      "original_title": "Inside Breezm’s NYC Flagship - COOL HUNTING®",
+      "summary": "Breezm eyewear began in Seoul in 2016 when three founders set out to rethink eyewear using digital tools and 3D printing. The brand launched in 2018, and Breezm has built a strong presence across 1…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-30",
+      "url": "https://coolhunting.com/uncategorized/inside-breezms-nyc-flagship/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/87C83D60-F766-488B-AEF2-5BC6A445B4D3_1_201_a-scaled.jpeg"
+    },
+    {
+      "title": "Haven / Nanga Skyline Zip Jacket - COOL HUNTING®",
+      "original_title": "Haven / Nanga Skyline Zip Jacket - COOL HUNTING®",
+      "summary": "The HAVEN x NANGA Skyline Jacket cossets 860-fill Polish goose down in a 10-denier recycled nylon ripstop shell, quilted in gradient diamond baffles that give it street smarts. Underarm gussets kee…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Cool Hunting",
+      "published_date": "2026-12-30",
+      "url": "https://coolhunting.com/buy/haven-nanga-skyline-zip-jacket/",
+      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/HAVEN-NANGA-Skyline-Zip-Jacket-Black-2_cc0bb6c7-0ab2-48af-a686-c1a8522f4ffa.jpg"
+    },
+    {
+      "title": "Samsung transforma a palavra “luz” em kits de presente para funcionários",
+      "original_title": "Samsung transforma a palavra “luz” em kits de presente para funcionários",
+      "summary": "O que você precisa saber 1 O projeto “Samsung Merch: I Brought the Light” criou dois kits de…",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-30",
+      "url": "https://updateordie.com/2026/12/30/samsung-transforma-a-palavra-luz-em-kits-de-presente-para-funcionarios/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/fabric_wrapped_gift-u_CkzV7wHX.webp"
+    },
+    {
+      "title": "NFL celebra a alegria de brincar em filme",
+      "original_title": "NFL celebra a alegria de brincar em filme",
+      "summary": "Criado pela 72andSunny a partir de uma ideia de estudantes da Universidade de Oregon, o filme \"Pure Joy\" mostra o entusiasmo de uma criança ao ser convidada para brincar.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
+      "category": "Campanhas",
+      "source": "Update or Die!",
+      "published_date": "2026-12-29",
+      "url": "https://updateordie.com/2026/12/29/nfl-celebra-a-alegria-de-brincar-em-filme/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/NFL5.jpg"
+    }
+  ]
+}

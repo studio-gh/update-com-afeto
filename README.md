@@ -28,7 +28,7 @@ A publicação do site está automatizada após cada push, mas a **curadoria di�
 - No máximo 2 matérias por fonte e pelo menos 6 fontes distintas.
 - Links diretos para a matéria, com data e fonte verificáveis.
 - Não inventar títulos, datas, resumos ou URLs.
-- Se a validação não encontrar 10 matérias elegíveis, não publicar silenciosamente uma edição incompleta.
+- Se a validação não encontrar 10 matérias elegíveis de pelo menos 6 fontes, publicar uma **edição menor** só com as matérias elegíveis validadas (fallback aprovado em 2026-12-31 para períodos de baixa publicação, como fim de ano), sinalizada no aviso da edição, sem inventar conteúdo e mantendo o teto de 2 por fonte. Se não houver nenhuma matéria elegível, preservar a edição anterior. Reversível: restaurar o erro em `choose_stories` volta à regra anterior.
 - Série A é oficial. Série B permanece candidata até aprovação explícita da Dani.
 - Foco: publicidade, campanhas, branding, experiências de marca, estratégia/negócios, comportamento e cultura digital, com humanidade e empatia como lentes editoriais.
 
