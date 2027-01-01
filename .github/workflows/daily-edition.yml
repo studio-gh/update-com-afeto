@@ -8,7 +8,7 @@ on:
       - "data/sources.json"
       - ".github/workflows/daily-edition.yml"
   schedule:
-    - cron: "7 8,10,12 * * *"
+    - cron: "7 8 * * *"
       timezone: "America/Sao_Paulo"
   workflow_dispatch:
 
