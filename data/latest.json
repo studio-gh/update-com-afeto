@@ -1,74 +1,30 @@
 {
-  "edition_date": "2026-12-27",
+  "edition_date": "2026-12-24",
   "status": "published",
   "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-27",
+  "window_start": "2026-12-18",
+  "window_end": "2026-12-24",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 10 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
-      "title": "Criatividade",
-      "description": "4 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
       "title": "Branding",
-      "description": "2 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Estratégia & negócios",
-      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Campanhas",
+      "description": "2 matéria(s) desta edição exploram campanhas. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     }
   ],
   "lead_url": "https://www.b9.com.br/b9-grand-prix-2026-melhores-campanhas-ano/",
   "stories": [
-    {
-      "title": "Dolly Parton disse não para o Elvis | Fast Company Brasil",
-      "original_title": "Dolly Parton disse não para o Elvis | Fast Company Brasil",
-      "summary": "A cantora mostrou que é possível construir uma marca pessoal forte sem abrir mão da identidade, dos valores e das próprias escolhas.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-27",
-      "url": "https://fastcompanybrasil.com/design/dolly-parton-disse-nao-para-o-elvis/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Dolly-Parton_Elvis-Presley.jpg"
-    },
-    {
-      "title": "5 dicas da neurociência para lidar com o estresse em 2027",
-      "original_title": "5 dicas da neurociência para lidar com o estresse em 2027",
-      "summary": "Conheça cinco estratégias baseadas na neurociência para lidar com o estresse, desenvolver resiliência e trabalhar melhor em 2027.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
-      "source": "Fast Company Brasil",
-      "published_date": "2026-12-27",
-      "url": "https://fastcompanybrasil.com/worklife/bem-estar/neurociencia-estresse-resiliencia-2027/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/neurociencia-estresse-resiliencia-2027.jpg"
-    },
-    {
-      "title": "Urso da Coca escolhe Pepsi no Super Bowl",
-      "original_title": "Urso da Coca escolhe Pepsi no Super Bowl",
-      "summary": "Em \"The Choice\", dirigido por Taika Waititi, um urso polar de olhos vendados participa do Desafio Pepsi e entra em crise ao descobrir que prefere a rival.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Update or Die!",
-      "published_date": "2026-12-27",
-      "url": "https://updateordie.com/2026/12/27/urso-da-coca-escolhe-pepsi-no-super-bowl/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/urso-polar-pepsi-the-choice-super-bowl.webp"
-    },
-    {
-      "title": "Urso da Coca escolhe Pepsi no Super Bowl",
-      "original_title": "Urso da Coca escolhe Pepsi no Super Bowl",
-      "summary": "Em \"The Choice\", dirigido por Taika Waititi, um urso polar de olhos vendados participa do Desafio Pepsi e entra em crise ao descobrir que prefere a rival.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Update or Die!",
-      "published_date": "2026-12-27",
-      "url": "https://updateordie.com/2026/12/27/urso-da-coca-escolhe-pepsi-no-super-bowl/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/urso-polar-pepsi-the-choice-super-bowl.webp"
-    },
     {
       "title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
       "original_title": "MField propõe inteligência estratégica, criatividade, curadoria e mensuração",
@@ -81,6 +37,17 @@
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/Flavio-Santos_MField_-ALTA--e1797622042517.jpg"
     },
     {
+      "title": "Mercado de trabalho em 2027: quais desafios devem ganhar força? | Fast Company Brasil",
+      "original_title": "Mercado de trabalho em 2027: quais desafios devem ganhar força? | Fast Company Brasil",
+      "summary": "Desaceleração econômica, informalidade e transformação digital estão entre os fatores que podem marcar o cenário profissional em 2027.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-24",
+      "url": "https://fastcompanybrasil.com/worklife/mercado-trabalho-2027-quais-desafios-devem-ganhar-forca/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/empregos-2027.jpg"
+    },
+    {
       "title": "71% dos líderes de marketing não sabem medir retorno de conteúdo",
       "original_title": "71% dos líderes de marketing não sabem medir retorno de conteúdo",
       "summary": "Pesquisa global da Tag, empresa do Grupo Dentsu, com 1.950 executivos em 14 mercados, aponta desafios na mensuração de resultados e na produção em escala",
@@ -90,6 +57,28 @@
       "published_date": "2026-12-24",
       "url": "https://propmark.com.br/mercado/71-dos-lideres-de-marketing-nao-sabem-medir-retorno-de-conteudo/",
       "image_url": "https://propmark.com.br/wp-content/uploads/2026/12/carlos-muza-hpjSkU2UYSU-unsplash.webp"
+    },
+    {
+      "title": "Seu chefe pode importar mais para sua felicidade do que a empresa onde você trabalha",
+      "original_title": "Seu chefe pode importar mais para sua felicidade do que a empresa onde você trabalha",
+      "summary": "O que décadas de pesquisas em psicologia ensinam sobre as verdadeiras fontes de satisfação e insatisfação profissional.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Fast Company Brasil",
+      "published_date": "2026-12-24",
+      "url": "https://fastcompanybrasil.com/worklife/felicidade-no-trabalho-o-que-diz-a-ciencia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/felicidade-no-trabalho-psicologia.jpg"
+    },
+    {
+      "title": "Chalamet estrela animação Not Alone, da Illumination",
+      "original_title": "Chalamet estrela animação Not Alone, da Illumination",
+      "summary": "Novo trailer apresenta a comédia sci-fi que marca a estreia do ator em uma animação de longa-metragem, ao lado de Selena Gomez, com foco em foguetes movidos a plantas e alienígenas desastrados.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Update or Die!",
+      "published_date": "2026-12-23",
+      "url": "https://updateordie.com/2026/12/23/chalamet-estrela-animacao-not-alone-da-illumination/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/maxresdefault-44.jpg"
     },
     {
       "title": "B9 Grand Prix 2026: As melhores campanhas do ano",
@@ -114,6 +103,17 @@
       "image_url": "https://www.meioemensagem.com.br/wp-content/uploads/2026/09/1280x852-rockinrio-cred-andre-luiz-moreira-shutterstock-320490218.jpg"
     },
     {
+      "title": "The Wayfinders: trailer da 2ª temporada",
+      "original_title": "The Wayfinders: trailer da 2ª temporada",
+      "summary": "Tamara Smart, a Thalia de Percy Jackson, volta como Oaklee Jones em teaser que eleva as apostas da fantasia da Angel Studios.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
+      "category": "Criatividade",
+      "source": "Update or Die!",
+      "published_date": "2026-12-22",
+      "url": "https://updateordie.com/2026/12/22/the-wayfinders-trailer-da-2a-temporada/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/woman_archer_interior_scene.webp"
+    },
+    {
       "title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
       "original_title": "The Story Behind Glenmorangie’s Oldest Whisky - COOL HUNTING®",
       "summary": "We’ve had the pleasure of speaking with Dr. Bill Lumsden a number of times over the years, and he always finds a way to surprise us.",
@@ -125,15 +125,15 @@
       "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Dr-Bill-Lumsden-Glenmorangie-50yo-7-scaled.jpeg"
     },
     {
-      "title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
-      "original_title": "Sant Roch Opens a Café Across From the Tuileries - COOL HUNTING®",
-      "summary": "Sant Roch made its name on saunas and cold plunges. Now it has opened a café across the Tuileries Garden, at 194 rue Rivoli, on the corner of Saint-Roch.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre criatividade e suas implicações para marcas e comunicação.",
-      "category": "Criatividade",
-      "source": "Cool Hunting",
+      "title": "Festival do Clube 2026 - Clube de Criação",
+      "original_title": "Festival do Clube 2026 - Clube de Criação",
+      "summary": "O painel “Como a arquitetura pode desenhar o futuro das cidades“, realizado no 14º Festival do Clube de Criação, reuniu especialistas para debater os desafios urbanísticos e a relação essencial entre os espaços construídos e a natureza. Com mediação de Priscila Ceolin, arquiteta, urbanista, analista de programas da ONU-Habitat e presidente do CAU-ES, a mesa […]",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
+      "source": "Clube de Criação",
       "published_date": "2026-12-21",
-      "url": "https://coolhunting.com/design/sant-roch-opens-a-cafe-across-from-the-tuileries/",
-      "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/DSF0473-scaled.jpg"
+      "url": "https://clubedecriacao.com.br/ultimas/festival-do-clube-2026-93/",
+      "image_url": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/FU1A9232-scaled.jpg"
     }
   ]
 }
