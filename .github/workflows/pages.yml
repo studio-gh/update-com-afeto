@@ -41,6 +41,7 @@ jobs:
           import json
           from collections import Counter
           from pathlib import Path
+          from urllib.parse import urlparse
           from zoneinfo import ZoneInfo
 
           data = json.loads(Path('data/latest.json').read_text(encoding='utf-8'))
@@ -49,8 +50,16 @@ jobs:
           status = data.get('status')
           stories = data.get('stories', [])
           source_counts = Counter(story.get('source') for story in stories if story.get('source'))
-          if len(stories) != 10 or len(source_counts) < 6 or any(count > 2 for count in source_counts.values()):
-              raise SystemExit('Not deploying: editorial criteria require 10 stories, 6 sources, and at most 2 per source.')
+          def story_key(story):
+              u = urlparse(story.get('url') or '')
+              return (u.hostname or '').lower().removeprefix('www.') + u.path.rstrip('/')
+          story_urls = [story_key(story) for story in stories]
+          story_titles = [' '.join(str(story.get('title') or '').split()).casefold() for story in stories]
+          if (len(stories) != 10 or len(source_counts) < 6 or
+                  any(count > 2 for count in source_counts.values()) or
+                  not all(story_urls) or len(set(story_urls)) != len(stories) or
+                  not all(story_titles) or len(set(story_titles)) != len(stories)):
+              raise SystemExit('Not deploying: editorial criteria require 10 unique stories, 6 sources, and at most 2 per source.')
           if edition_date != today or status != 'published':
               raise SystemExit('Not deploying: latest edition is ' + str(edition_date) + ' (' + str(status) + '), expected ' + today + ' published.')
           print('Validated fallback source: ' + today + ', ' + str(len(stories)) + ' stories.')
