@@ -17,7 +17,7 @@ Este repositório contém a primeira versão publicável do site do **Update com
 5. A URL do site aparecerá em **Settings → Pages**.
 
 ## Importante sobre a edição inicial
-No momento, a última edição validada é de 27/12/2026. As edições de 31/12 e 01/01, com 8 matérias de 4 fontes, foram marcadas como não publicadas e mantidas apenas no arquivo.
+A última edição que passa todos os critérios é a de 24/12/2026: 10 matérias únicas de 7 fontes. A edição de 27/12, embora tenha sido publicada na época, continha uma URL duplicada e não passa na regra de “sem duplicatas”; foi retirada do ponteiro público e preservada no arquivo para auditoria. As tentativas de 31/12 e 01/01 tinham 8 matérias de 4 fontes e não foram publicadas.
 
 ## Atualização diária: estado atual
 A curadoria diária usa RSS e valida URLs, datas e fontes nas páginas originais. Só atualiza `data/latest.json` e o arquivo datado quando encontra exatamente 10 matérias elegíveis de pelo menos 6 fontes distintas, com no máximo 2 por fonte. Se a validação falhar, a edição anterior permanece; não há publicação parcial nem preenchimento fora da janela. A rotina é agendada uma vez por dia, às 08:07 em `America/Sao_Paulo`, e também pode ser iniciada manualmente em Actions.
@@ -27,6 +27,7 @@ A curadoria diária usa RSS e valida URLs, datas e fontes nas páginas originais
 - Janela de publicação: últimos 7 dias corridos, incluindo a data da edição.
 - No máximo 2 matérias por fonte e pelo menos 6 fontes distintas.
 - Links diretos para a matéria, com data e fonte verificáveis.
+- Sem duplicatas: URLs e títulos repetidos não contam como matérias distintas.
 - Não inventar títulos, datas, resumos ou URLs.
 - Se a validação não encontrar exatamente 10 matérias elegíveis de pelo menos 6 fontes distintas, interromper a publicação e preservar a última edição validada. Não publicar edições incompletas nem ampliar a janela para preencher a meta.
 - Série A é oficial. Série B permanece candidata até aprovação explícita da Dani.
