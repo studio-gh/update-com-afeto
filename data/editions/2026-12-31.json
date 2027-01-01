@@ -1,7 +1,7 @@
 {
   "edition_date": "2026-12-31",
-  "status": "published",
-  "notice": "Edição menor de fim de ano: as fontes publicaram menos nesta semana, então esta edição reúne só as matérias elegíveis encontradas, sem completar com conteúdo fora da janela.",
+  "status": "not_published",
+  "notice": "Não publicada: não atingiu os mínimos editoriais de 10 matérias e 6 fontes distintas. A última edição validada foi preservada.",
   "window_start": "2026-12-25",
   "window_end": "2026-12-31",
   "edition_name": "Update com Afeto",
