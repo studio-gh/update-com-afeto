@@ -306,17 +306,25 @@ def choose_stories(stories, target=10, max_per_source=2, min_sources=6):
         return val
     ordered = sorted(stories, key=lambda s: (s["published_date"], score(s)), reverse=True)
     chosen, counts = [], {}
+    seen_urls, seen_titles = set(), set()
     for s in ordered:
+        parsed = urlparse(s.get("url", ""))
+        url_key = f"{(parsed.hostname or '').lower().removeprefix('www.')}{parsed.path.rstrip('/')}"
+        title_key = clean_text(s.get("title", "")).casefold()
+        if not url_key or not title_key or url_key in seen_urls or title_key in seen_titles:
+            continue
         if counts.get(s["source"], 0) >= max_per_source:
             continue
         chosen.append(s)
+        seen_urls.add(url_key)
+        seen_titles.add(title_key)
         counts[s["source"]] = counts.get(s["source"], 0) + 1
         if len(chosen) == target:
             break
-    # Fail closed: só publicar quando todos os mínimos editoriais forem atendidos.
+    # Fail closed: no publicar sem mínimos editoriais ou com duplicatas.
     if len(chosen) != target or len(counts) < min_sources:
         raise RuntimeError(
-            f"Edição não publicada: {len(chosen)} matérias de {len(counts)} fontes; "
+            f"Edição não publicada: {len(chosen)} matérias sem duplicatas de {len(counts)} fontes; "
             f"mínimo de {target} matérias e {min_sources} fontes distintas. "
             "Edição anterior preservada."
         )
