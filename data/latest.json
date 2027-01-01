@@ -9,43 +9,54 @@
   "signals": [
     {
       "title": "Branding",
-      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Estratégia & negócios",
-      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "4 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Criatividade",
       "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Estratégia & negócios",
+      "description": "1 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://fastcompanybrasil.com/worklife/12-perfis-comuns-encontrar-mercado-de-trabalho-voce-talvez-seja-um-deles/",
+  "lead_url": "https://updateordie.com/2027/01/01/os-13-redesigns-de-marca-que-marcaram-2026/",
   "stories": [
     {
-      "title": "12 perfis comuns de encontrar no mercado de trabalho que você talvez seja um deles | Fast Company Brasil",
-      "original_title": "12 perfis comuns de encontrar no mercado de trabalho que você talvez seja um deles | Fast Company Brasil",
-      "summary": "De profissionais mais organizados aos que preferem trabalhar em equipe, veja características comuns no ambiente corporativo.",
+      "title": "Os 13 redesigns de marca que marcaram 2026",
+      "original_title": "Os 13 redesigns de marca que marcaram 2026",
+      "summary": "Google, Coca-Cola, Instagram e YouTube estavam entre as marcas que mexeram na identidade visual em 2026. Algumas trocaram o logo, outras reorganizaram cores, letras e embalagens.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
+      "category": "Branding",
+      "source": "Update or Die!",
+      "published_date": "2027-01-01",
+      "url": "https://updateordie.com/2027/01/01/os-13-redesigns-de-marca-que-marcaram-2026/",
+      "image_url": "https://updateordie.com/wp-content/uploads/2027/01/redesigns-de-marca-2026-capa.webp"
+    },
+    {
+      "title": "Reserva financeira, férias e metas: prompts para organizar seu dinheiro com IA | Fast Company Brasil",
+      "original_title": "Reserva financeira, férias e metas: prompts para organizar seu dinheiro com IA | Fast Company Brasil",
+      "summary": "Planejamento financeiro com IA reúne estratégias para economizar, viajar e lidar melhor com as despesas; confira na íntegra.",
       "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
       "category": "Estratégia & negócios",
       "source": "Fast Company Brasil",
       "published_date": "2027-01-01",
-      "url": "https://fastcompanybrasil.com/worklife/12-perfis-comuns-encontrar-mercado-de-trabalho-voce-talvez-seja-um-deles/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/perfis-trabalho.jpg"
+      "url": "https://fastcompanybrasil.com/ia/reserva-financeira-ferias-metas-prompts-organizar-seu-dinheiro-ia/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/economia-2027.jpg"
     },
     {
-      "title": "Canetas emagrecedoras estão redesenhando diferentes mercados | Fast Company Brasil",
-      "original_title": "Canetas emagrecedoras estão redesenhando diferentes mercados | Fast Company Brasil",
-      "summary": "A popularização do GLP-1 acirrou a disputa entre farmacêuticas e levou empresas de alimentação, turismo e varejo a rever estratégias.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
-      "category": "Estratégia & negócios",
+      "title": "Quer mudar de emprego em 2027? Comece atualizando seu currículo | Fast Company Brasil",
+      "original_title": "Quer mudar de emprego em 2027? Comece atualizando seu currículo | Fast Company Brasil",
+      "summary": "Antes de enviar candidaturas, revise seus dados, organize as experiências e destaque suas competências; confira na íntegra.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre experiência de marca e suas implicações para marcas e comunicação.",
+      "category": "Experiência de marca",
       "source": "Fast Company Brasil",
-      "published_date": "2026-12-31",
-      "url": "https://fastcompanybrasil.com/worklife/bem-estar/como-as-canetas-emagrecedoras-estao-redesenhando-diferentes-mercados/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/retrospectiva-2026_canetas-emagrecedoras.jpg"
+      "published_date": "2027-01-01",
+      "url": "https://fastcompanybrasil.com/worklife/mudar-emprego-2027-comece-atualizando-seu-curriculo/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/emprego-2027.jpg"
     },
     {
       "title": "Congresso dos EUA convoca CEOs de Google, Meta e OpenAI para discutir regulação da IA",
@@ -101,17 +112,6 @@
       "published_date": "2026-12-30",
       "url": "https://updateordie.com/2026/12/30/samsung-transforma-a-palavra-luz-em-kits-de-presente-para-funcionarios/",
       "image_url": "https://updateordie.com/wp-content/uploads/2026/12/fabric_wrapped_gift-u_CkzV7wHX.webp"
-    },
-    {
-      "title": "NFL celebra a alegria de brincar em filme",
-      "original_title": "NFL celebra a alegria de brincar em filme",
-      "summary": "Criado pela 72andSunny a partir de uma ideia de estudantes da Universidade de Oregon, o filme \"Pure Joy\" mostra o entusiasmo de uma criança ao ser convidada para brincar.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre campanhas e suas implicações para marcas e comunicação.",
-      "category": "Campanhas",
-      "source": "Update or Die!",
-      "published_date": "2026-12-29",
-      "url": "https://updateordie.com/2026/12/29/nfl-celebra-a-alegria-de-brincar-em-filme/",
-      "image_url": "https://updateordie.com/wp-content/uploads/2026/12/NFL5.jpg"
     }
   ]
 }
