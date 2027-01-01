@@ -4,8 +4,8 @@ Este repositório contém a primeira versão publicável do site do **Update com
 
 ## O que já está incluído
 - `index.html`: protótipo aprovado como ponto de partida visual.
-- `data/sources.json`: as 12 fontes oficiais da Série A e seis candidatas da Série B, claramente separadas.
-- `data/latest.json`: contrato inicial para a edição atual.
+- `data/sources.json`: fontes monitoradas e regras editoriais da edição.
+- `data/latest.json`: última edição validada, usada pelo site.
 - `data/editions/`: arquivo de edições por data.
 - `.github/workflows/pages.yml`: publicação automática no GitHub Pages quando houver push na branch principal.
 
@@ -17,10 +17,10 @@ Este repositório contém a primeira versão publicável do site do **Update com
 5. A URL do site aparecerá em **Settings → Pages**.
 
 ## Importante sobre a edição inicial
-O HTML preserva o protótipo editorial e os cards usados na demonstração. Os títulos, datas e links dessas matérias ainda precisam de uma auditoria de publicação. O arquivo `data/latest.json` está marcado como `prototype` e não deve ser tratado como uma edição validada.
+No momento, a última edição validada é de 27/12/2026. As edições de 31/12 e 01/01, com 8 matérias de 4 fontes, foram marcadas como não publicadas e mantidas apenas no arquivo.
 
 ## Atualização diária: estado atual
-A publicação do site está automatizada após cada push, mas a **curadoria diária ainda não está ligada**. Não queremos fingir que uma edição foi apurada quando as fontes, as datas ou os links não foram verificados. O workflow `.github/workflows/daily-edition.yml` pesquisa as 12 fontes da Série A, valida URLs e datas nas páginas originais, usa `OPENAI_API_KEY` para seleção editorial e atualiza `data/latest.json` + arquivo datado. A rotina é agendada para 08:07 em `America/Sao_Paulo` e também pode ser executada manualmente em Actions. A chave nunca deve entrar no HTML nem no repositório.
+A curadoria diária usa RSS e valida URLs, datas e fontes nas páginas originais. Só atualiza `data/latest.json` e o arquivo datado quando encontra exatamente 10 matérias elegíveis de pelo menos 6 fontes distintas, com no máximo 2 por fonte. Se a validação falhar, a edição anterior permanece; não há publicação parcial nem preenchimento fora da janela. A rotina é agendada uma vez por dia, às 08:07 em `America/Sao_Paulo`, e também pode ser iniciada manualmente em Actions.
 
 ## Regras editoriais
 - Exatamente 10 matérias por edição.
@@ -34,4 +34,4 @@ A publicação do site está automatizada após cada push, mas a **curadoria di�
 
 ## Rotina sugerida
 - Edição diária desejada: 08:00, horário de Brasília (`America/Sao_Paulo`).
-- O agendamento da curadoria será configurado na etapa do pipeline diário; o workflow diário está configurado para 08:07, horário de Brasília; a primeira execução precisa terminar com sucesso antes de considerar a edição automatizada validada.
+- A curadoria está agendada uma vez ao dia, às 08:07, horário de Brasília (`America/Sao_Paulo`).
