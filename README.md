@@ -17,10 +17,10 @@ Este repositório contém a primeira versão publicável do site do **Update com
 5. A URL do site aparecerá em **Settings → Pages**.
 
 ## Importante sobre a edição inicial
-A última edição que passa todos os critérios é a de 24/12/2026: 10 matérias únicas de 7 fontes. A edição de 27/12, embora tenha sido publicada na época, continha uma URL duplicada e não passa na regra de “sem duplicatas”; foi retirada do ponteiro público e preservada no arquivo para auditoria. As tentativas de 31/12 e 01/01 tinham 8 matérias de 4 fontes e não foram publicadas.
+A edição completa de referência é a de 24/12/2026: 10 matérias únicas de 7 fontes. A edição de 27/12 continha uma URL duplicada e não passa na regra de “sem duplicatas”. Em 31/12/2026 o Gui aprovou o fallback de edição menor: em semanas de baixa publicação das fontes, publica-se edição menor só com matérias elegíveis validadas (sem duplicatas, teto de 2 por fonte, aviso na edição). As edições de 31/12/2026 e 01/01/2027 saíram nesse fallback, com 8 matérias de 4 fontes.
 
 ## Atualização diária: estado atual
-A curadoria diária usa RSS e valida URLs, datas e fontes nas páginas originais. Só atualiza `data/latest.json` e o arquivo datado quando encontra exatamente 10 matérias elegíveis de pelo menos 6 fontes distintas, com no máximo 2 por fonte. Se a validação falhar, a edição anterior permanece; não há publicação parcial nem preenchimento fora da janela. A rotina é agendada uma vez por dia, às 08:07 em `America/Sao_Paulo`, e também pode ser iniciada manualmente em Actions.
+A curadoria diária usa RSS e valida URLs, datas e fontes nas páginas originais. Atualiza `data/latest.json` e o arquivo datado com a edição completa (10 matérias, pelo menos 6 fontes, no máximo 2 por fonte) ou, no fallback aprovado em 31/12/2026, com edição menor só de matérias elegíveis validadas, sem duplicatas e sem preenchimento fora da janela. Se nenhuma matéria elegível for encontrada, a edição anterior permanece. A rotina é agendada uma vez por dia, às 08:07 em `America/Sao_Paulo`, e também pode ser iniciada manualmente em Actions.
 
 ## Regras editoriais
 - Exatamente 10 matérias por edição.
@@ -29,7 +29,7 @@ A curadoria diária usa RSS e valida URLs, datas e fontes nas páginas originais
 - Links diretos para a matéria, com data e fonte verificáveis.
 - Sem duplicatas: URLs e títulos repetidos não contam como matérias distintas.
 - Não inventar títulos, datas, resumos ou URLs.
-- Se a validação não encontrar exatamente 10 matérias elegíveis de pelo menos 6 fontes distintas, interromper a publicação e preservar a última edição validada. Não publicar edições incompletas nem ampliar a janela para preencher a meta.
+- Meta: exatamente 10 matérias elegíveis de pelo menos 6 fontes distintas. Fallback aprovado pelo Gui em 31/12/2026: sem matérias/fontes suficientes, publicar edição menor só com elegíveis validadas, sem duplicatas, teto de 2 por fonte e aviso na edição; nunca ampliar a janela nem inventar conteúdo. Zero elegíveis preserva a edição anterior.
 - Série A é oficial. Série B permanece candidata até aprovação explícita da Dani.
 - Foco: publicidade, campanhas, branding, experiências de marca, estratégia/negócios, comportamento e cultura digital, com humanidade e empatia como lentes editoriais.
 

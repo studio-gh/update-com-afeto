@@ -321,13 +321,15 @@ def choose_stories(stories, target=10, max_per_source=2, min_sources=6):
         counts[s["source"]] = counts.get(s["source"], 0) + 1
         if len(chosen) == target:
             break
-    # Fail closed: no publicar sem mínimos editoriais ou com duplicatas.
+    # Fallback de edição menor (aprovado por Gui em 2026-12-31, reversível):
+    # em períodos de baixa publicação das fontes (ex.: fim de ano), se não houver
+    # matérias/fontes suficientes para a edição completa, publica-se uma edição
+    # menor só com matérias elegíveis já validadas, sem duplicatas, sem inventar
+    # conteúdo e sem afrouxar o teto por fonte. Zero elegíveis preserva a anterior.
     if len(chosen) != target or len(counts) < min_sources:
-        raise RuntimeError(
-            f"Edição não publicada: {len(chosen)} matérias sem duplicatas de {len(counts)} fontes; "
-            f"mínimo de {target} matérias e {min_sources} fontes distintas. "
-            "Edição anterior preservada."
-        )
+        if not chosen:
+            raise RuntimeError("A pesquisa gratuita não encontrou nenhuma matéria elegível. Edição anterior preservada.")
+        print(f"Edição menor: {len(chosen)} matérias de {len(counts)} fontes (meta completa: {target} matérias, pelo menos {min_sources} fontes).")
     for s in chosen:
         s.pop("_description", None)
     return chosen
@@ -364,7 +366,7 @@ def main():
     edition = {
         "edition_date": TODAY.isoformat(),
         "status": "published",
-        "notice": "Curadoria automática gratuita baseada em RSS e metadados das fontes originais.",
+        "notice": ("Edição menor: as fontes publicaram menos nesta semana, então esta edição reúne só as matérias elegíveis encontradas, sem completar com conteúdo fora da janela." if len(stories) < target else "Curadoria automática gratuita baseada em RSS e metadados das fontes originais."),
         "window_start": MIN_DATE.isoformat(),
         "window_end": TODAY.isoformat(),
         "edition_name": config.get("edition_name", "Update com Afeto"),
