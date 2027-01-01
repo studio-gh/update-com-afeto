@@ -1,51 +1,51 @@
 {
-  "edition_date": "2026-12-31",
+  "edition_date": "2027-01-01",
   "status": "published",
   "notice": "Edição menor de fim de ano: as fontes publicaram menos nesta semana, então esta edição reúne só as matérias elegíveis encontradas, sem completar com conteúdo fora da janela.",
-  "window_start": "2026-12-25",
-  "window_end": "2026-12-31",
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-01",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 8 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
     {
       "title": "Branding",
-      "description": "4 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "description": "3 matéria(s) desta edição exploram branding. Veja como as marcas e a cultura estão se movimentando neste tema.",
+      "category": "SINAL EDITORIAL"
+    },
+    {
+      "title": "Estratégia & negócios",
+      "description": "2 matéria(s) desta edição exploram estratégia & negócios. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
     },
     {
       "title": "Criatividade",
       "description": "2 matéria(s) desta edição exploram criatividade. Veja como as marcas e a cultura estão se movimentando neste tema.",
       "category": "SINAL EDITORIAL"
-    },
-    {
-      "title": "Comportamento",
-      "description": "1 matéria(s) desta edição exploram comportamento. Veja como as marcas e a cultura estão se movimentando neste tema.",
-      "category": "SINAL EDITORIAL"
     }
   ],
-  "lead_url": "https://fastcompanybrasil.com/games/2026-o-ano-em-que-o-game-mais-esperado-finalmente-chegou/",
+  "lead_url": "https://fastcompanybrasil.com/worklife/12-perfis-comuns-encontrar-mercado-de-trabalho-voce-talvez-seja-um-deles/",
   "stories": [
     {
-      "title": "2026: o ano em que o game mais esperado finalmente chegou | Fast Company Brasil",
-      "original_title": "2026: o ano em que o game mais esperado finalmente chegou | Fast Company Brasil",
-      "summary": "Da IA aos recordes de GTA VI, o ano foi marcado por mudanças tecnológicas e novas oportunidades de negócios na indústria de games.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre branding e suas implicações para marcas e comunicação.",
-      "category": "Branding",
+      "title": "12 perfis comuns de encontrar no mercado de trabalho que você talvez seja um deles | Fast Company Brasil",
+      "original_title": "12 perfis comuns de encontrar no mercado de trabalho que você talvez seja um deles | Fast Company Brasil",
+      "summary": "De profissionais mais organizados aos que preferem trabalhar em equipe, veja características comuns no ambiente corporativo.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
       "source": "Fast Company Brasil",
-      "published_date": "2026-12-31",
-      "url": "https://fastcompanybrasil.com/games/2026-o-ano-em-que-o-game-mais-esperado-finalmente-chegou/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/retrospectiva-2026-games.jpg"
+      "published_date": "2027-01-01",
+      "url": "https://fastcompanybrasil.com/worklife/12-perfis-comuns-encontrar-mercado-de-trabalho-voce-talvez-seja-um-deles/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/perfis-trabalho.jpg"
     },
     {
-      "title": "Cadeia do livro cresce no Brasil e movimenta bilhões | Fast Company Brasil",
-      "original_title": "Cadeia do livro cresce no Brasil e movimenta bilhões | Fast Company Brasil",
-      "summary": "Estudo da Câmara Brasileira do Livro mostra a expansão do setor entre 2023 e 2025, com avanço do empreendedorismo e geração de empregos.",
-      "why_it_matters": "Vale observar o que esta publicação revela sobre comportamento e suas implicações para marcas e comunicação.",
-      "category": "Comportamento",
+      "title": "Canetas emagrecedoras estão redesenhando diferentes mercados | Fast Company Brasil",
+      "original_title": "Canetas emagrecedoras estão redesenhando diferentes mercados | Fast Company Brasil",
+      "summary": "A popularização do GLP-1 acirrou a disputa entre farmacêuticas e levou empresas de alimentação, turismo e varejo a rever estratégias.",
+      "why_it_matters": "Vale observar o que esta publicação revela sobre estratégia & negócios e suas implicações para marcas e comunicação.",
+      "category": "Estratégia & negócios",
       "source": "Fast Company Brasil",
       "published_date": "2026-12-31",
-      "url": "https://fastcompanybrasil.com/money/cadeia-do-livro-cresce-no-brasil-e-movimenta-bilhoes-em-remuneracao/",
-      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/livros_mercado-livreiro-no-Brasil.jpg"
+      "url": "https://fastcompanybrasil.com/worklife/bem-estar/como-as-canetas-emagrecedoras-estao-redesenhando-diferentes-mercados/",
+      "image_url": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/retrospectiva-2026_canetas-emagrecedoras.jpg"
     },
     {
       "title": "Congresso dos EUA convoca CEOs de Google, Meta e OpenAI para discutir regulação da IA",
