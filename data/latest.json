@@ -1,9 +1,9 @@
 {
-  "edition_date": "2027-01-01",
+  "edition_date": "2027-01-02",
   "status": "published",
   "notice": "Edição menor: as fontes publicaram menos nesta semana, então esta edição reúne só as matérias elegíveis encontradas, sem completar com conteúdo fora da janela.",
-  "window_start": "2026-12-26",
-  "window_end": "2027-01-01",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-02",
   "edition_name": "Update com Afeto",
   "editor_letter": "Esta edição reúne 8 histórias publicadas nos últimos sete dias, selecionadas entre as fontes do registro editorial unificado. A curadoria prioriza campanhas, marcas, estratégia, comportamento e cultura digital. Os resumos partem das descrições publicadas pelas próprias fontes; abra os links originais para ler o contexto completo.",
   "signals": [
