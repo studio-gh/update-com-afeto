@@ -321,15 +321,12 @@ def choose_stories(stories, target=10, max_per_source=2, min_sources=6):
         counts[s["source"]] = counts.get(s["source"], 0) + 1
         if len(chosen) == target:
             break
-    # Fallback de edição menor (aprovado por Gui em 2026-12-31, reversível):
-    # em períodos de baixa publicação das fontes (ex.: fim de ano), se não houver
-    # matérias/fontes suficientes para a edição completa, publica-se uma edição
-    # menor só com matérias elegíveis já validadas, sem duplicatas, sem inventar
-    # conteúdo e sem afrouxar o teto por fonte. Zero elegíveis preserva a anterior.
+    # Fail closed: never serialize or publish an incomplete edition.
     if len(chosen) != target or len(counts) < min_sources:
-        if not chosen:
-            raise RuntimeError("A pesquisa gratuita não encontrou nenhuma matéria elegível. Edição anterior preservada.")
-        print(f"Edição menor: {len(chosen)} matérias de {len(counts)} fontes (meta completa: {target} matérias, pelo menos {min_sources} fontes).")
+        raise RuntimeError(
+            f"Critérios editoriais não atendidos: {len(chosen)} matérias de {len(counts)} fontes. "
+            f"Necessárias {target} matérias e pelo menos {min_sources} fontes; edição anterior preservada."
+        )
     for s in chosen:
         s.pop("_description", None)
     return chosen
