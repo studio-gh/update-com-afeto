@@ -60,9 +60,24 @@ jobs:
                   not all(story_urls) or len(set(story_urls)) != len(stories) or
                   not all(story_titles) or len(set(story_titles)) != len(stories)):
               raise SystemExit('Not deploying: editorial criteria require 10 unique stories, 6 sources, and at most 2 per source.')
-          if edition_date != today or status != 'published':
-              raise SystemExit('Not deploying: latest edition is ' + str(edition_date) + ' (' + str(status) + '), expected ' + today + ' published.')
-          print('Validated fallback source: ' + today + ', ' + str(len(stories)) + ' stories.')
+          today_date = datetime.date.fromisoformat(today)
+          try:
+              issue_date = datetime.date.fromisoformat(str(edition_date))
+          except (TypeError, ValueError):
+              raise SystemExit('Not deploying: latest edition has an invalid issue date.')
+          if status != 'published' or issue_date > today_date:
+              raise SystemExit('Not deploying: latest edition is not a published issue dated on or before today.')
+          try:
+              published_dates = [datetime.date.fromisoformat(str(story.get('published_date') or '')) for story in stories]
+          except (TypeError, ValueError):
+              raise SystemExit('Not deploying: a story has an invalid publication date.')
+          window_start = issue_date - datetime.timedelta(days=7)
+          if any(day > issue_date or day < window_start for day in published_dates):
+              raise SystemExit('Not deploying: story dates fall outside the edition’s seven-day editorial window.')
+          if issue_date == today_date:
+              print('Validated current edition: ' + str(edition_date) + ', ' + str(len(stories)) + ' stories.')
+          else:
+              print('Preserving the last validated edition as fallback: ' + str(edition_date) + '; no compliant edition is available for ' + today + '.')
           PY
 
       - name: Configure Pages
