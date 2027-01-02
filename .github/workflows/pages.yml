@@ -49,13 +49,16 @@ jobs:
           edition_date = data.get('edition_date')
           status = data.get('status')
           stories = data.get('stories', [])
-          source_counts = Counter(story.get('source') for story in stories if story.get('source'))
+          story_sources = [str(story.get('source') or '').strip().casefold() for story in stories]
+          source_counts = Counter(source for source in story_sources if source)
           def story_key(story):
               u = urlparse(story.get('url') or '')
-              return (u.hostname or '').lower().removeprefix('www.') + u.path.rstrip('/')
+              if u.scheme not in ('http', 'https') or not u.hostname:
+                  return ''
+              return u.hostname.lower().removeprefix('www.') + u.path.rstrip('/')
           story_urls = [story_key(story) for story in stories]
           story_titles = [' '.join(str(story.get('title') or '').split()).casefold() for story in stories]
-          if (len(stories) != 10 or len(source_counts) < 6 or
+          if (len(stories) != 10 or len(source_counts) < 6 or not all(story_sources) or
                   any(count > 2 for count in source_counts.values()) or
                   not all(story_urls) or len(set(story_urls)) != len(stories) or
                   not all(story_titles) or len(set(story_titles)) != len(stories)):
