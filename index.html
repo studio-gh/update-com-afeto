@@ -145,6 +145,7 @@ document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',(
     const introEyebrow=$('.intro .eyebrow');
     if(introEyebrow) introEyebrow.textContent=isCurrentEdition?weekday(edition.edition_date)+' · Edição diária':'Última edição validada · '+weekday(edition.edition_date);
     const editionStrong=$('.edition strong'); if(editionStrong) editionStrong.textContent=day;
+    const editionLabel=$('.edition'); if(editionLabel && editionLabel.firstChild) editionLabel.firstChild.nodeValue=isCurrentEdition?'EDIÇÃO DO DIA':'ÚLTIMA EDIÇÃO VALIDADA';
     const editionSpan=$('.edition span'); if(editionSpan) editionSpan.textContent=isCurrentEdition?'10 histórias selecionadas · últimos 7 dias':'Edição de '+day+' · a edição de hoje ainda não atingiu os critérios editoriais.';
     const sectionEyebrow=$('.section-title .eyebrow'); if(sectionEyebrow) sectionEyebrow.textContent=isCurrentEdition?'A edição de hoje':'Última edição validada';
     const leadStory=stories.find(s=>s.url===edition.lead_url)||stories[0], lead=$('.lead');
