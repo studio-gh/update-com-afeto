@@ -119,7 +119,14 @@ document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',(
     const response=await fetch('./data/latest.json?live='+Date.now(),{cache:'no-store'});
     if(!response.ok) throw new Error('latest edition unavailable');
     const edition=await response.json();
-    const valid=edition && edition.status==='published' && Array.isArray(edition.stories) && edition.stories.length===10;
+    const storiesForValidation=Array.isArray(edition?.stories)?edition.stories:[];
+    const sourceCounts=new Map();
+    for(const story of storiesForValidation){const source=String(story?.source||'').trim().toLocaleLowerCase('pt-BR');if(source)sourceCounts.set(source,(sourceCounts.get(source)||0)+1);}
+    const normalizedUrls=storiesForValidation.map(story=>{try{const u=new URL(story?.url||'');return /^https?:$/.test(u.protocol)?u.hostname.toLowerCase().replace(/^www[.]/,'')+u.pathname.replace(/[/]+$/,''):'';}catch{return '';}});
+    const normalizedTitles=storiesForValidation.map(story=>String(story?.title||'').trim().split(' ').filter(Boolean).join(' ').toLocaleLowerCase('pt-BR'));
+    const issueTime=Date.parse(String(edition?.edition_date||'')+'T12:00:00-03:00');
+    const datesWithinIssueWindow=Number.isFinite(issueTime)&&storiesForValidation.every(story=>{const published=Date.parse(String(story?.published_date||'')+'T12:00:00-03:00');const age=(issueTime-published)/86400000;return Number.isFinite(published)&&age>=0&&age<=7;});
+    const valid=edition && edition.status==='published' && storiesForValidation.length===10 && sourceCounts.size>=6 && [...sourceCounts.values()].every(count=>count<=2) && normalizedUrls.every(Boolean) && new Set(normalizedUrls).size===10 && normalizedTitles.every(Boolean) && new Set(normalizedTitles).size===10 && datesWithinIssueWindow;
     if(!valid){
       const lead=$('.lead');
       if(lead) lead.innerHTML='<div class="lead-art"></div><div class="lead-copy"><div class="eyebrow">Edição em preparação</div><h2>A próxima edição está sendo apurada.</h2><p>As matérias só aparecem aqui depois da validação de datas, fontes e links originais.</p><div class="lead-foot"><span>UPDATE COM AFETO · INTELLIGENCE DESK</span><span class="pill">Validação editorial</span></div></div>';
@@ -131,12 +138,15 @@ document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',(
       return;
     }
     const stories=edition.stories, day=fullDate(edition.edition_date);
+    const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo'}).format(new Date());
+    const isCurrentEdition=edition.edition_date===today;
     const headerDate=$('.top-right > span:nth-child(2)');
     if(headerDate) headerDate.textContent=day.toLocaleUpperCase('pt-BR');
     const introEyebrow=$('.intro .eyebrow');
-    if(introEyebrow) introEyebrow.textContent=weekday(edition.edition_date)+' · Edição diária';
+    if(introEyebrow) introEyebrow.textContent=isCurrentEdition?weekday(edition.edition_date)+' · Edição diária':'Última edição validada · '+weekday(edition.edition_date);
     const editionStrong=$('.edition strong'); if(editionStrong) editionStrong.textContent=day;
-    const editionSpan=$('.edition span'); if(editionSpan) editionSpan.textContent='10 histórias selecionadas · últimos 7 dias';
+    const editionSpan=$('.edition span'); if(editionSpan) editionSpan.textContent=isCurrentEdition?'10 histórias selecionadas · últimos 7 dias':'Edição de '+day+' · a edição de hoje ainda não atingiu os critérios editoriais.';
+    const sectionEyebrow=$('.section-title .eyebrow'); if(sectionEyebrow) sectionEyebrow.textContent=isCurrentEdition?'A edição de hoje':'Última edição validada';
     const leadStory=stories.find(s=>s.url===edition.lead_url)||stories[0], lead=$('.lead');
     if(lead && leadStory){
       const img=safeUrl(leadStory.image_url);
@@ -153,7 +163,7 @@ document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',(
     const printTitle=$('.print-edition > h2'); if(printTitle) printTitle.textContent='O que merece atenção · '+day;
     const coverDate=$('.print-cover .print-head strong'); if(coverDate) coverDate.textContent=weekday(edition.edition_date).toLocaleUpperCase('pt-BR')+' · '+day.toLocaleUpperCase('pt-BR');
     const letter=$('.print-cover .letter'); if(letter && edition.editor_letter) letter.textContent=edition.editor_letter;
-    const printNote=$('.print-note'); if(printNote) printNote.textContent='Edição curada a partir do registro unificado de fontes. Matérias publicadas nos últimos 7 dias.';
+    const printNote=$('.print-note'); if(printNote) printNote.textContent=isCurrentEdition?'Edição curada a partir do registro unificado de fontes. Matérias publicadas nos últimos 7 dias.':'Edição anterior validada em '+day+'. A edição de hoje ainda não atingiu os critérios editoriais.';
   } catch(error) {
     console.warn('Não foi possível carregar a edição atualizada.',error);
   }
